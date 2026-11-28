@@ -64,6 +64,18 @@
    "changelog_en": "Naquadah ore added to the Mining dimension (y 70-240): naquadah had no source, which blocked the naquadah crystal and bee.",
    "date": "2026-11-28T07:05:25+00:00",
    "server": "135.125.189.10:25567"
+  },
+  {
+   "slug": "n-tech-modiverse-2",
+   "name": "N-Tech Modiverse 2",
+   "version": "1.0.0",
+   "mc": "26.1.2",
+   "summary": "",
+   "about": "",
+   "manifest": "packs/n-tech-modiverse-2.json",
+   "changelog": "Première version de N-Tech Modiverse 2 !\n\n474 mods pour Minecraft 26.1.2, avec tous nos mods maison :\n- Spawn dans une ville, portails vers le monde sauvage et un monde de minage\n- PackForge Resources : un seul minerai et un seul lingot par métal, liquides et matériaux unifiés\n- Domaines : un terrain par joueur ou équipe, dans le biome choisi\n- Livre de quêtes automatique (touche J), Guilde d'agents (touche H), Atlas des talents (touche K)\n- Stockage relié à un contrôleur, outils à matériaux, fermes, perks et rituels, construction\n- PackForge Boss : le Dragon, le Wither et le nouveau Gardien des profondeurs (qui remplace le Warden) deviennent de vrais combats, avec phases, attaques annoncées et butin",
+   "changelog_en": "First release of N-Tech Modiverse 2!\n\n474 mods for Minecraft 26.1.2, with all our in-house mods:\n- Spawn in a city, portals to the wild world and a mining world\n- PackForge Resources: one ore and one ingot per metal, unified fluids and materials\n- Domains: a plot of land per player or team, in the biome of your choice\n- Automatic quest book (J key), Agent Guild (H key), Talent Atlas (K key)\n- Storage linked to a controller, material tools, farms, perks and rituals, building\n- PackForge Boss: the Dragon, the Wither and the new Deep Guardian (replacing the Warden) become real fights, with phases, telegraphed attacks and loot",
+   "date": "2026-11-28T17:33:19+00:00"
   }
  ],
  "launcher": {
@@ -79,7 +91,8 @@
    "n-tech-industrie": 0,
    "n-tech-rockblock-3": 0,
    "n-tech-microverse": 0,
-   "n-tech-modiverse": 0
+   "n-tech-modiverse": 0,
+   "n-tech-modiverse-2": 0
   }
  }
 }
