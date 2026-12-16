@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.3",
+   "version": "1.0.4",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "- Les monstres tués par ton Morphe comptent comme les tiens (défi de la semaine, métiers, argent, butin, XP) quand tu es en ligne (PF Morphe 0.4.3).\n- La Crafting Table se fabrique à nouveau avec 4 planches.",
-   "changelog_en": "- Monsters killed by your Morph count as yours (weekly challenge, jobs, money, loot, XP) while you are online (PF Morph 0.4.3).\n- The Crafting Table is crafted from 4 planks again.",
-   "date": "2026-12-16T13:41:35+00:00",
+   "changelog": "- Artefact : en multijoueur, l'encodeur de patterns trouve à nouveau les recettes d'établi (PF Artifact 0.109.7).",
+   "changelog_en": "- Artifact: in multiplayer, the pattern encoder finds crafting recipes again (PF Artifact 0.109.7).",
+   "date": "2026-12-16T13:51:23+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
