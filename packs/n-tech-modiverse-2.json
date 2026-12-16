@@ -1,7 +1,7 @@
 {
  "slug": "n-tech-modiverse-2",
  "name": "N-Tech Modiverse 2",
- "version": "1.0.1",
+ "version": "1.0.2",
  "mc": "26.1.2",
  "loader": "neoforge-26.1.2.129",
  "summary": "",
@@ -3560,111 +3560,111 @@
  "own": [
   {
    "file": "packforge-0.82.0+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/packforge-0.82.0+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/packforge-0.82.0+mc26.1.2.jar",
    "sha1": "23028f64679f97137ffcd8fdaff06cf3ddf59490",
    "size": 7966626
   },
   {
    "file": "pfmachines-0.27.5+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pfmachines-0.27.5+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pfmachines-0.27.5+mc26.1.2.jar",
    "sha1": "5da79d5d23d988e6b529b882d0996e93cfad9a37",
    "size": 855606
   },
   {
    "file": "pftools-1.3.1+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pftools-1.3.1+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pftools-1.3.1+mc26.1.2.jar",
    "sha1": "9d2d11aa77148890da167c6998a0efd78c5c530b",
    "size": 972364
   },
   {
    "file": "pffarms-0.2.19+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pffarms-0.2.19+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pffarms-0.2.19+mc26.1.2.jar",
    "sha1": "fc443b19d42e9b1cd8c48ad6de1b827848fa01c3",
    "size": 842467
   },
   {
    "file": "pfstellar-0.10.14+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pfstellar-0.10.14+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pfstellar-0.10.14+mc26.1.2.jar",
    "sha1": "c4dcdcf80a8d1b3d030b61f3d80fe2a6fda7e912",
    "size": 1242051
   },
   {
    "file": "pfassembly-0.44.0+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pfassembly-0.44.0+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pfassembly-0.44.0+mc26.1.2.jar",
    "sha1": "af61d3efedaa8a5f1c927ab8049a37f9f723581e",
    "size": 4243546
   },
   {
    "file": "pfresources-0.6.4+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pfresources-0.6.4+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pfresources-0.6.4+mc26.1.2.jar",
    "sha1": "673a40744321dfcdab4bff47eb6aa7fc19078d66",
    "size": 1651775
   },
   {
    "file": "pfdomains-0.6.8+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pfdomains-0.6.8+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pfdomains-0.6.8+mc26.1.2.jar",
    "sha1": "09520a5c58286fe4df589e44e2d828a9e9df6782",
    "size": 81422
   },
   {
    "file": "pfbuilder-0.2.14+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pfbuilder-0.2.14+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pfbuilder-0.2.14+mc26.1.2.jar",
    "sha1": "85f258f37070c145922d947da9f45663422dc4bb",
    "size": 14092536
   },
   {
    "file": "pfquests-0.7.5+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pfquests-0.7.5+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pfquests-0.7.5+mc26.1.2.jar",
    "sha1": "5e45fd188ef07ed893f7efb02026063d40162ec8",
    "size": 578296
   },
   {
    "file": "pfstorage-0.9.1+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pfstorage-0.9.1+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pfstorage-0.9.1+mc26.1.2.jar",
    "sha1": "d2d625c6e393bbc1b55be4fb34618d34a4893e68",
    "size": 781485
   },
   {
    "file": "pfboss-0.3.1+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pfboss-0.3.1+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pfboss-0.3.1+mc26.1.2.jar",
    "sha1": "153d380365370d64e22b7d815f7f838c1969a82c",
    "size": 572778
   },
   {
    "file": "pfmining-0.1.3+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pfmining-0.1.3+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pfmining-0.1.3+mc26.1.2.jar",
    "sha1": "74f30b8e0bb6437093197d45d41bc31e89cb9bcb",
    "size": 453753
   },
   {
    "file": "pfcrafting-0.3.3+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pfcrafting-0.3.3+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pfcrafting-0.3.3+mc26.1.2.jar",
    "sha1": "642ad5841c1f6459e4331b81d89ed47e29a1c8e8",
    "size": 1394560
   },
   {
    "file": "pfmorph-0.4.2+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pfmorph-0.4.2+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pfmorph-0.4.2+mc26.1.2.jar",
    "sha1": "3d6a0f7a3ab547bc41fa75daffb5b76d75860cc4",
    "size": 161711
   },
   {
    "file": "pfprocedes-0.7.2+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pfprocedes-0.7.2+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pfprocedes-0.7.2+mc26.1.2.jar",
    "sha1": "92bad2363978de835581cafa4748056d08aeca37",
    "size": 4294218
   },
   {
-   "file": "pfartifact-0.109.5+mc26.1.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/pfartifact-0.109.5+mc26.1.2.jar",
-   "sha1": "5a329ad845cb1fc8a20e0427b0bcf34454d1fd3f",
-   "size": 1541225
+   "file": "pfartifact-0.109.6+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/pfartifact-0.109.6+mc26.1.2.jar",
+   "sha1": "2566b2342b630f2ce1ddbef6c58b016ddc3ebb13",
+   "size": 1541279
   }
  ],
  "overrides": {
-  "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.1/n-tech-modiverse-2-1.0.1-overrides.zip",
-  "sha1": "0de73c8a890d27c905236744097ddb9f1fa964fa",
-  "size": 17733122
+  "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.2/n-tech-modiverse-2-1.0.2-overrides.zip",
+  "sha1": "e51baefdaa40fd283e14df22eb8428736a3379cf",
+  "size": 17733342
  },
  "license": {
   "mods": [
