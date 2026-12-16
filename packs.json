@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "- Plus aucune restriction de craft : la table 3x3 (Minecraft et Artefact) et la grille 2x2 font toutes les recettes.\n- Le Chest en Expert accepte les Compressed Logs x1 de tous les bois.\n- Artefact : le « + » de JEI remplit bien la grille pour les recettes Expert (PF Artifact 0.109.8).\n- Le Morphe ne mine plus l'Inferium Ore (PF Morphe 0.4.4).",
-   "changelog_en": "- No more crafting restrictions: the 3x3 table (Minecraft and Artifact) and the 2x2 grid do every recipe.\n- The Expert Chest accepts Compressed Logs x1 of every wood.\n- Artifact: the JEI \"+\" fills the grid correctly for Expert recipes (PF Artifact 0.109.8).\n- The Morph no longer mines Inferium Ore (PF Morph 0.4.4).",
-   "date": "2026-12-16T15:21:14+00:00",
+   "changelog": "- Artefact : recherche du stockage prête à taper, clic droit pour effacer\n- Artefact : flèche de retour depuis une station\n- Morphe : zone de coupe fixe (clic sur la pousse)\n- PF Storage : recettes des coffres, barrels et drawers par palier",
+   "changelog_en": "- Artifact: storage search focused on open, right-click clears it\n- Artifact: back arrow from stations\n- Morph: fixed chopping zone (click the sapling)\n- PF Storage: tier recipes for chests, barrels and drawers",
+   "date": "2026-12-16T20:14:39+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
