@@ -1,0 +1,4030 @@
+{
+ "slug": "n-tech-modiverse-2",
+ "name": "N-Tech Modiverse 2",
+ "version": "1.0.0",
+ "mc": "26.1.2",
+ "loader": "neoforge-26.1.2.129",
+ "summary": "",
+ "about": "",
+ "ramGB": 8,
+ "mods": [
+  {
+   "name": "Accelerated Decay",
+   "file": "accelerated-decay-neoforge-26.1.2.5.jar",
+   "side": "both",
+   "sha1": "b85febeae71506f6ae1a6b903d0c8a6153135d60",
+   "size": 8384,
+   "url": "https://edge.forgecdn.net/files/10292/946/accelerated-decay-neoforge-26.1.2.5.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/accelerated-decay/files/10292946"
+  },
+  {
+   "name": "AdvancedAE",
+   "file": "AdvancedAE-26.1.7.jar",
+   "side": "both",
+   "sha1": "5a2eeeadcdfa33fb277bf1c2f21487fae1366771",
+   "size": 4804509,
+   "url": "https://edge.forgecdn.net/files/8603/81/AdvancedAE-26.1.7.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/advancedae/files/8603081"
+  },
+  {
+   "name": "Advancement Plaques [Neo/Forge]",
+   "file": "AdvancementPlaques-26.1.2-neoforge-1.7.1.jar",
+   "side": "client",
+   "sha1": "14c177d1e8c9ddab9660b8c4454277b8736dee2b",
+   "size": 196380,
+   "url": "https://edge.forgecdn.net/files/8308/382/AdvancementPlaques-26.1.2-neoforge-1.7.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/advancement-plaques/files/8308382"
+  },
+  {
+   "name": "AE2 Import Export Card",
+   "file": "ae2importexportcard-26.1.2-2.3.1.jar",
+   "side": "both",
+   "sha1": "bff68fd4ac4d6bff7a0e39cbe7857a73e7b9dd36",
+   "size": 480657,
+   "url": "https://edge.forgecdn.net/files/8961/643/ae2importexportcard-26.1.2-2.3.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ae2-import-export-card/files/8961643"
+  },
+  {
+   "name": "AE2 Network Analyser",
+   "file": "AE2NetworkAnalyzer-26.1-1.0.1-neoforge.jar",
+   "side": "both",
+   "sha1": "fcaaf943b9fd8dce825683d485bdc6111d2a57f0",
+   "size": 1687474,
+   "url": "https://edge.forgecdn.net/files/9790/822/AE2NetworkAnalyzer-26.1-1.0.1-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ae2-network-analyser/files/9790822"
+  },
+  {
+   "name": "AE2 Pattern Restocker",
+   "file": "ae2_pattern_restocker-neoforge-26.1-1.1.0.jar",
+   "side": "both",
+   "sha1": "e7636c0508628560aa8a03ead8dbc448434109cc",
+   "size": 10207,
+   "url": "https://edge.forgecdn.net/files/8121/307/ae2_pattern_restocker-neoforge-26.1-1.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ae2-pattern-restocker/files/8121307"
+  },
+  {
+   "name": "AEInfinityBooster",
+   "file": "aeinfinitybooster-neoforge-2.1.2-mc26.1.2.jar",
+   "side": "both",
+   "sha1": "dd720edad1169317ab1d55de0f806ed78f31de74",
+   "size": 43405,
+   "url": "https://edge.forgecdn.net/files/9483/403/aeinfinitybooster-neoforge-2.1.2-mc26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/aeinfinitybooster/files/9483403"
+  },
+  {
+   "name": "All Arrows Infinity Fix",
+   "file": "allarrowsinfinityfix-1.10-neoforge-mc26.3.jar",
+   "side": "both",
+   "sha1": "c0bb43f3451eac548887ffb77cb726ea4673f962",
+   "size": 6032,
+   "url": "https://edge.forgecdn.net/files/9215/990/allarrowsinfinityfix-1.10-neoforge-mc26.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/all-arrows-infinity-fix/files/9215990"
+  },
+  {
+   "name": "Ambient Environment",
+   "file": "AmbientEnvironment-neoforge-26.1.2-26.1.2.1.jar",
+   "side": "both",
+   "sha1": "7f938dd53c38503a58841a288603629c07a1a0ec",
+   "size": 50798,
+   "url": "https://edge.forgecdn.net/files/7911/750/AmbientEnvironment-neoforge-26.1.2-26.1.2.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ambient-environment/files/7911750"
+  },
+  {
+   "name": "Animus",
+   "file": "animusnv-26.1.2-5.2.22.jar",
+   "side": "both",
+   "sha1": "9f82c6fc874738cb220049c0e88ace1a61158079",
+   "size": 1853368,
+   "url": "https://edge.forgecdn.net/files/9544/84/animusnv-26.1.2-5.2.22.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/animus/files/9544084"
+  },
+  {
+   "name": "Another Config Manager",
+   "file": "another_config_manager-1.1.0.0.1-neoforge-26.1.2.jar",
+   "side": "both",
+   "sha1": "7c885c7deb0fa34e3389a6163840e5b3dcebdbef",
+   "size": 219249,
+   "url": "https://edge.forgecdn.net/files/9922/22/another_config_manager-1.1.0.0.1-neoforge-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/another-config-manager/files/9922022"
+  },
+  {
+   "name": "Apotheosis",
+   "file": "Apotheosis-26.1.2-9.1.0.jar",
+   "side": "both",
+   "sha1": "dd7be541992306e21919408ca0c6ad52291c39f0",
+   "size": 7150433,
+   "url": "https://edge.forgecdn.net/files/9054/740/Apotheosis-26.1.2-9.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/apotheosis/files/9054740"
+  },
+  {
+   "name": "Apothic Attributes",
+   "file": "ApothicAttributes-26.1.2-3.1.0.jar",
+   "side": "both",
+   "sha1": "9f1643988a4e30289d4e098e7643a125ac600451",
+   "size": 320305,
+   "url": "https://edge.forgecdn.net/files/9076/588/ApothicAttributes-26.1.2-3.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/apothic-attributes/files/9076588"
+  },
+  {
+   "name": "Apothic Enchanting",
+   "file": "ApothicEnchanting-26.1.2-2.1.0.jar",
+   "side": "both",
+   "sha1": "d2bf4ce3f341438184897dbdb30d548a7a3313fa",
+   "size": 5483711,
+   "url": "https://edge.forgecdn.net/files/9076/558/ApothicEnchanting-26.1.2-2.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/apothic-enchanting/files/9076558"
+  },
+  {
+   "name": "Apothic Spawners",
+   "file": "ApothicSpawners-26.1.2-2.0.1.jar",
+   "side": "both",
+   "sha1": "a8a70d6bad56e716055b6ef9f673412b59625785",
+   "size": 159150,
+   "url": "https://edge.forgecdn.net/files/8529/719/ApothicSpawners-26.1.2-2.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/apothic-spawners/files/8529719"
+  },
+  {
+   "name": "AppleSkin",
+   "file": "appleskin-neoforge-mc26.1-3.0.9.jar",
+   "side": "both",
+   "sha1": "a9837dd537524a4b6a78ec17be41f5af1fc59f92",
+   "size": 80560,
+   "url": "https://edge.forgecdn.net/files/7854/456/appleskin-neoforge-mc26.1-3.0.9.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/appleskin/files/7854456"
+  },
+  {
+   "name": "Applied Cooking",
+   "file": "appliedcooking-7.2.0.jar",
+   "side": "both",
+   "sha1": "3d865e3c16105991d9949dbbe26e49c4f8cef3ad",
+   "size": 279642,
+   "url": "https://edge.forgecdn.net/files/8527/899/appliedcooking-7.2.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/applied-cooking/files/8527899"
+  },
+  {
+   "name": "Applied Energistics 2",
+   "file": "appliedenergistics2-26.1.15-beta.jar",
+   "side": "both",
+   "sha1": "1764d427717782c3278d60355812e1947aa32897",
+   "size": 8405323,
+   "url": "https://edge.forgecdn.net/files/10145/46/appliedenergistics2-26.1.15-beta.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2/files/10145046"
+  },
+  {
+   "name": "Applied Energistics 2 Wireless Terminals",
+   "file": "ae2wtlib-26.1.4-beta.jar",
+   "side": "both",
+   "sha1": "e9d90739345d91e8c15f2f7c972246a48d655ce3",
+   "size": 248194,
+   "url": "https://edge.forgecdn.net/files/10237/431/ae2wtlib-26.1.4-beta.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2-wireless-terminals/files/10237431"
+  },
+  {
+   "name": "Applied Flow Analytics",
+   "file": "appliedflowanalytics-26.1.2-2.0.1.jar",
+   "side": "both",
+   "sha1": "f4368c1b208d0e0338b46dcac773eeeafc35eaa5",
+   "size": 1447775,
+   "url": "https://edge.forgecdn.net/files/9716/244/appliedflowanalytics-26.1.2-2.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/applied-flow-analytics/files/9716244"
+  },
+  {
+   "name": "Applied Flux",
+   "file": "AppliedFlux-26.1-1.1.1-neoforge.jar",
+   "side": "both",
+   "sha1": "50bc7bb7ef0389eb12b926177538738344b19c71",
+   "size": 464068,
+   "url": "https://edge.forgecdn.net/files/10325/816/AppliedFlux-26.1-1.1.1-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/applied-flux/files/10325816"
+  },
+  {
+   "name": "Applied Thaumaturge",
+   "file": "appliedthaumaturge-1.0.0.jar",
+   "side": "both",
+   "sha1": "e6f9cb1d198e7fbdf6d065a5f64c937119c72683",
+   "size": 1469452,
+   "url": "https://edge.forgecdn.net/files/9090/736/appliedthaumaturge-1.0.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/applied-thaumaturge/files/9090736"
+  },
+  {
+   "name": "Aquaculture 2",
+   "file": "Aquaculture-26.1.2-2.9.4.jar",
+   "side": "both",
+   "sha1": "47d6943bdf5041cdfecd72714d1fa525cffb89ca",
+   "size": 682093,
+   "url": "https://edge.forgecdn.net/files/9426/608/Aquaculture-26.1.2-2.9.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/aquaculture/files/9426608"
+  },
+  {
+   "name": "Architectury API",
+   "file": "architectury-neoforge-20.2.19.jar",
+   "side": "both",
+   "sha1": "fcc0085769b9fae7593ff45334063e0c00a734ed",
+   "size": 648821,
+   "url": "https://edge.forgecdn.net/files/9793/489/architectury-neoforge-20.2.19.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/architectury-api/files/9793489"
+  },
+  {
+   "name": "Armor Poser",
+   "file": "ArmorPoser-neoforge-26.1.2-14.1.0.jar",
+   "side": "both",
+   "sha1": "3e227462b366d4c1b180c1ccf23f313a6c995993",
+   "size": 182302,
+   "url": "https://edge.forgecdn.net/files/8040/7/ArmorPoser-neoforge-26.1.2-14.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/armor-poser/files/8040007"
+  },
+  {
+   "name": "Ars Magica: Legacy",
+   "file": "arsmagicalegacy-26.1.2-1.7.1.jar",
+   "side": "both",
+   "sha1": "f8ad7ad49a15935c1d366ad20b9516b07effb207",
+   "size": 19665162,
+   "url": "https://edge.forgecdn.net/files/9233/93/arsmagicalegacy-26.1.2-1.7.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ars-magica-legacy/files/9233093"
+  },
+  {
+   "name": "Artifacts",
+   "file": "artifacts-neoforge-15.1.3.jar",
+   "side": "both",
+   "sha1": "efef666f3cde19c755b044873eb30d961748d7a9",
+   "size": 1233255,
+   "url": "https://edge.forgecdn.net/files/8814/240/artifacts-neoforge-15.1.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/artifacts/files/8814240"
+  },
+  {
+   "name": "Athena",
+   "file": "athena-4.7.3.jar",
+   "side": "both",
+   "sha1": "2583e9a557cca800efb356a4ca17f5dce96f762a",
+   "size": 105020,
+   "url": "https://edge.forgecdn.net/files/7970/442/athena-4.7.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/athena/files/7970442"
+  },
+  {
+   "name": "ATi Structures",
+   "file": "ATi Structures V1.4.7.jar",
+   "side": "server",
+   "sha1": "9ee67dd3438b00c7b646d49e53c7cbcbbc31a044",
+   "size": 6566961,
+   "url": "https://edge.forgecdn.net/files/8984/311/ATi%20Structures%20V1.4.7.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ati-structures/files/8984311"
+  },
+  {
+   "name": "Atlas API",
+   "file": "atlas_api-26.1.2-1.2.0.jar",
+   "side": "both",
+   "sha1": "1cc3ae69add18d462e8d0a72a6bd195ccfa53f8b",
+   "size": 33311,
+   "url": "https://edge.forgecdn.net/files/8237/338/atlas_api-26.1.2-1.2.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/atlas-api/files/8237338"
+  },
+  {
+   "name": "AttributeFix",
+   "file": "AttributeFix-neoforge-MC26.1.2-26.1.2.3.jar",
+   "side": "both",
+   "sha1": "bba72608a77d6c046cb7edead875081cbe851694",
+   "size": 19294,
+   "url": "https://edge.forgecdn.net/files/8383/507/AttributeFix-neoforge-MC26.1.2-26.1.2.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/attributefix/files/8383507"
+  },
+  {
+   "name": "Auroral",
+   "file": "auroral-26.1.2-1.5.12.jar",
+   "side": "both",
+   "sha1": "d9dedb4b9ee643eba643449f1b4fec4620f88477",
+   "size": 1609561,
+   "url": "https://edge.forgecdn.net/files/9769/677/auroral-26.1.2-1.5.12.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/auroral/files/9769677"
+  },
+  {
+   "name": "Auth Me",
+   "file": "authme-neoforge-9.2.1+26.1.jar",
+   "side": "both",
+   "sha1": "6556dafe1035e5a311a6b03ff2ec550c8ebf22d5",
+   "size": 1527840,
+   "url": "https://edge.forgecdn.net/files/8241/599/authme-neoforge-9.2.1%2b26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/auth-me/files/8241599"
+  },
+  {
+   "name": "BaguetteLib",
+   "file": "baguettelib-26.1.2-NeoForge-2.0.7.jar",
+   "side": "both",
+   "sha1": "d289eb5c4e8c89742cb55c9ade4401f6c129bd22",
+   "size": 111750,
+   "url": "https://edge.forgecdn.net/files/8887/465/baguettelib-26.1.2-NeoForge-2.0.7.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/baguettelib/files/8887465"
+  },
+  {
+   "name": "Balm",
+   "file": "balm-neoforge-26.1.2-26.1.2.16.jar",
+   "side": "both",
+   "sha1": "7c9bc4c8a3b8623c91d672de83adff335e423352",
+   "size": 1073798,
+   "url": "https://edge.forgecdn.net/files/10032/237/balm-neoforge-26.1.2-26.1.2.16.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/balm/files/10032237"
+  },
+  {
+   "name": "Baubley Heart Canisters",
+   "file": "baubley-heart-canisters-26.1.2-1.9.0.jar",
+   "side": "both",
+   "sha1": "8efbf14b2d1a2b0e4599c96103cdffbd8691d015",
+   "size": 195503,
+   "url": "https://edge.forgecdn.net/files/9558/892/baubley-heart-canisters-26.1.2-1.9.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/baubley-heart-canisters/files/9558892"
+  },
+  {
+   "name": "BBL Core",
+   "file": "bblcore-26.1.2-12.6.12.jar",
+   "side": "both",
+   "sha1": "cd301413988df04f4f7917c8eb89e2619b2d822b",
+   "size": 231171,
+   "url": "https://edge.forgecdn.net/files/8940/984/bblcore-26.1.2-12.6.12.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/bbl-core/files/8940984"
+  },
+  {
+   "name": "BEER - Bookshelf Extended Enchanting Reach",
+   "file": "beer-26.1.2-1.4.4.jar",
+   "side": "both",
+   "sha1": "529fd5354644a63c464f704eb4ad3e17efea3c78",
+   "size": 72055,
+   "url": "https://edge.forgecdn.net/files/9081/441/beer-26.1.2-1.4.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/bookshelf-extended-enchanting-reach/files/9081441"
+  },
+  {
+   "name": "Better Advanced Tooltips",
+   "file": "better-advanced-tooltips-2601.1.0-build.11.jar",
+   "side": "both",
+   "sha1": "7a33bbd9fedb3de52ee18bbc492b285d4290d259",
+   "size": 38177,
+   "url": "https://edge.forgecdn.net/files/9148/547/better-advanced-tooltips-2601.1.0-build.11.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/better-advanced-tooltips/files/9148547"
+  },
+  {
+   "name": "Better Compatibility Checker",
+   "file": "better-compatability-checker-neoforge-26.1.2.1.jar",
+   "side": "both",
+   "sha1": "953fedde3b3910c97a9d65a23678bfd4588ce932",
+   "size": 30897,
+   "url": "https://edge.forgecdn.net/files/7905/240/better-compatability-checker-neoforge-26.1.2.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/better-compatibility-checker/files/7905240"
+  },
+  {
+   "name": "BetterF3",
+   "file": "BetterF3-18.0.2-NeoForge-26.1.jar",
+   "side": "both",
+   "sha1": "279aa10f2b59769f4b329d11d599c416934b0f25",
+   "size": 494981,
+   "url": "https://edge.forgecdn.net/files/8008/320/BetterF3-18.0.2-NeoForge-26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/betterf3/files/8008320"
+  },
+  {
+   "name": "Block Runner",
+   "file": "BlockRunner-v26.1.0-mc26.1.x-NeoForge.jar",
+   "side": "server",
+   "sha1": "6e3336a81bf4ff2bc950502647c9efb9c66b42a0",
+   "size": 74037,
+   "url": "https://edge.forgecdn.net/files/7997/396/BlockRunner-v26.1.0-mc26.1.x-NeoForge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/block-runner/files/7997396"
+  },
+  {
+   "name": "BloodMagic AE2 Addition(and NeoVitae)",
+   "file": "RBMAddon26.1.2-beta4.jar",
+   "side": "both",
+   "sha1": "d7946e3d2dc2349bae8388eb7366ca979442ba4a",
+   "size": 261367,
+   "url": "https://edge.forgecdn.net/files/9982/87/RBMAddon26.1.2-beta4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/bmaddon/files/9982087"
+  },
+  {
+   "name": "Bookshelf",
+   "file": "Bookshelf-neoforge-MC26.1.2-26.1.2.15.jar",
+   "side": "both",
+   "sha1": "a2be48d7efbfc0ba9ac16a50b5635a4d7921509f",
+   "size": 314563,
+   "url": "https://edge.forgecdn.net/files/8551/659/Bookshelf-neoforge-MC26.1.2-26.1.2.15.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/bookshelf/files/8551659"
+  },
+  {
+   "name": "Bow Infinity Fix (Forge/Fabric)",
+   "file": "bowinfinityfix-26.1-neo-3.2.0.jar",
+   "side": "both",
+   "sha1": "10091a7433329163c8e379e49238b143748b132d",
+   "size": 7119,
+   "url": "https://edge.forgecdn.net/files/7865/641/bowinfinityfix-26.1-neo-3.2.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/bow-infinity-fix/files/7865641"
+  },
+  {
+   "name": "Build Guide",
+   "file": "BuildGuide-26.1.2-0.4.9.jar",
+   "side": "client",
+   "sha1": "5b67de6f40ff6537e2f945d37b8f0c888dbc8764",
+   "size": 1690611,
+   "url": "https://edge.forgecdn.net/files/8457/869/BuildGuide-26.1.2-0.4.9.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/build-guide/files/8457869"
+  },
+  {
+   "name": "Building Gadgets",
+   "file": "buildinggadgets2-26.1.2.4.jar",
+   "side": "both",
+   "sha1": "dfa91ef82d28d5e1417a8c5b9393b0b0b59b92d3",
+   "size": 3876152,
+   "url": "https://edge.forgecdn.net/files/9964/568/buildinggadgets2-26.1.2.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/building-gadgets/files/9964568"
+  },
+  {
+   "name": "Cable Tiers",
+   "file": "cabletiers-neoforge-26.1.2-1.0.3.jar",
+   "side": "both",
+   "sha1": "17aeaf476a80a9d0bf671effeac3571d628899f2",
+   "size": 1388689,
+   "url": "https://edge.forgecdn.net/files/9115/770/cabletiers-neoforge-26.1.2-1.0.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/cable-tiers/files/9115770"
+  },
+  {
+   "name": "Carbon Config",
+   "file": "CarbonConfig-Neoforge-26.1.2-2.1.0.jar",
+   "side": "both",
+   "sha1": "d078711f501da45a5b1b0354b79feb3958651130",
+   "size": 1302287,
+   "url": "https://edge.forgecdn.net/files/10066/480/CarbonConfig-Neoforge-26.1.2-2.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/carbon-config/files/10066480"
+  },
+  {
+   "name": "Carry On",
+   "file": "carryon-neoforge-26.1.2-2.10.0.jar",
+   "side": "both",
+   "sha1": "d059b8583f2702a69e96d4d39122b7a087c27413",
+   "size": 374711,
+   "url": "https://edge.forgecdn.net/files/8554/262/carryon-neoforge-26.1.2-2.10.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/carry-on/files/8554262"
+  },
+  {
+   "name": "Carry On Extend",
+   "file": "carryonextend-neoforge-1.5.3-26.1.2.jar",
+   "side": "both",
+   "sha1": "5486bf6e45ad03d1724c1b7c1193f17462309a1d",
+   "size": 61041,
+   "url": "https://edge.forgecdn.net/files/9448/837/carryonextend-neoforge-1.5.3-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/carry-on-extend/files/9448837"
+  },
+  {
+   "name": "ChoiceTheorem's Overhauled Village",
+   "file": "Neoforge-ctov-26-1-4.0.1.jar",
+   "side": "server",
+   "sha1": "6b383a70808bd876040a7c6426adb82d4dd59a8e",
+   "size": 7241415,
+   "url": "https://edge.forgecdn.net/files/9435/499/Neoforge-ctov-26-1-4.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/choicetheorems-overhauled-village/files/9435499"
+  },
+  {
+   "name": "Chunk Sending",
+   "file": "chunksending-26.1-4.1.jar",
+   "side": "server",
+   "sha1": "35fd4a6bb9a202d0fb9dd18d4c16bc83b67bcf25",
+   "size": 27283,
+   "url": "https://edge.forgecdn.net/files/9051/342/chunksending-26.1-4.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/chunk-sending-forge-fabric/files/9051342"
+  },
+  {
+   "name": "Chunky (Forge/NeoForge)",
+   "file": "Chunky-NeoForge-1.5.116.jar",
+   "side": "both",
+   "sha1": "52fb976be37f0e88511dd7af307c539e411aaf8d",
+   "size": 450295,
+   "url": "https://edge.forgecdn.net/files/10240/924/Chunky-NeoForge-1.5.116.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator-forge/files/10240924"
+  },
+  {
+   "name": "Clean Swing Through Grass",
+   "file": "cleanswing-1.9-26.1.jar",
+   "side": "both",
+   "sha1": "8737d0f0f3fa73642ffa5697ee1fc6561712df8b",
+   "size": 8429,
+   "url": "https://edge.forgecdn.net/files/7934/502/cleanswing-1.9-26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/clean-swing-through-grass/files/7934502"
+  },
+  {
+   "name": "Clean View [NeoForge]",
+   "file": "cleanview 26.1 - 26.1.2 V2.jar",
+   "side": "client",
+   "sha1": "bfce3358c805519b5ff784575857b98343f189f5",
+   "size": 58920,
+   "url": "https://edge.forgecdn.net/files/9348/383/cleanview%2026.1%20-%2026.1.2%20V2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/clean-view/files/9348383"
+  },
+  {
+   "name": "Clickable advancements",
+   "file": "clickadv-26.1-3.9.jar",
+   "side": "both",
+   "sha1": "3d357fba5a2b6947d39eb63506131ae68517fce8",
+   "size": 17919,
+   "url": "https://edge.forgecdn.net/files/7886/368/clickadv-26.1-3.9.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/clickable-advancements/files/7886368"
+  },
+  {
+   "name": "Cloth Config API (Fabric/Forge/NeoForge)",
+   "file": "cloth-config-26.1.170.jar",
+   "side": "both",
+   "sha1": "fea2df5cd2b8377b66f1307f03811a0ec609192b",
+   "size": 1136818,
+   "url": "https://edge.forgecdn.net/files/10271/460/cloth-config-26.1.170.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/cloth-config/files/10271460"
+  },
+  {
+   "name": "Clumps",
+   "file": "Clumps-neoforge-26.1.2-26.1.2.1.jar",
+   "side": "both",
+   "sha1": "52d25d1022abe96b3b73ab6706558bff99338ada",
+   "size": 18775,
+   "url": "https://edge.forgecdn.net/files/7911/758/Clumps-neoforge-26.1.2-26.1.2.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/clumps/files/7911758"
+  },
+  {
+   "name": "Cobblegen Galore",
+   "file": "cobblegengalore-26.1.2-0.2.9.jar",
+   "side": "both",
+   "sha1": "40f14d6e0be12f4ed894dc8eee0b9c9910cf014e",
+   "size": 115220,
+   "url": "https://edge.forgecdn.net/files/8223/486/cobblegengalore-26.1.2-0.2.9.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/cobblegen-galore/files/8223486"
+  },
+  {
+   "name": "Collapsible Groups (JEI/EMI)",
+   "file": "collapsible_groups-neoforge-26.1.2-2.0.0-beta6.jar",
+   "side": "client",
+   "sha1": "96bd5c4d68060b4b91736eeb1165a25028ca45a6",
+   "size": 2033295,
+   "url": "https://edge.forgecdn.net/files/9409/284/collapsible_groups-neoforge-26.1.2-2.0.0-beta6.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/collapsible-groups/files/9409284"
+  },
+  {
+   "name": "Collective",
+   "file": "collective-26.1.2-8.99.jar",
+   "side": "both",
+   "sha1": "4b58da2777ab8241bf45a104ad686fa772d309c6",
+   "size": 1809220,
+   "url": "https://edge.forgecdn.net/files/10312/163/collective-26.1.2-8.99.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/collective/files/10312163"
+  },
+  {
+   "name": "ColorBlindness",
+   "file": "colorblindness-neoforge-26.1-5.0.0.2.jar",
+   "side": "both",
+   "sha1": "81c9b2e4f07f0e5a065ff98adc21688efac37213",
+   "size": 24515,
+   "url": "https://edge.forgecdn.net/files/8131/586/colorblindness-neoforge-26.1-5.0.0.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/colorblindness/files/8131586"
+  },
+  {
+   "name": "Colorful Hearts",
+   "file": "colorfulhearts-neoforge-26.1.2-26.1.2.0.jar",
+   "side": "client",
+   "sha1": "4fe93422510958b1bca27e0537d4ab63e903bed2",
+   "size": 161664,
+   "url": "https://edge.forgecdn.net/files/8240/566/colorfulhearts-neoforge-26.1.2-26.1.2.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/colorful-hearts/files/8240566"
+  },
+  {
+   "name": "Colossal Reactors",
+   "file": "colossal_reactors-2.6.0.1.2-neoforge-26.1.2.jar",
+   "side": "both",
+   "sha1": "ebf7c08aad1ca2a82fb523803020389f2ce88da5",
+   "size": 1783776,
+   "url": "https://edge.forgecdn.net/files/9693/457/colossal_reactors-2.6.0.1.2-neoforge-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/colossal-reactors/files/9693457"
+  },
+  {
+   "name": "Common Capabilities",
+   "file": "commoncapabilities-26.1.2-neoforge-2.11.8.jar",
+   "side": "both",
+   "sha1": "c24e162202ef1a35d68714bcc1eca0d6a60978ab",
+   "size": 292258,
+   "url": "https://edge.forgecdn.net/files/8247/192/commoncapabilities-26.1.2-neoforge-2.11.8.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/common-capabilities/files/8247192"
+  },
+  {
+   "name": "Configured Defaults",
+   "file": "configureddefaults-v26.1.1-mc26.1.x+neoforge.jar",
+   "side": "both",
+   "sha1": "aa9319369c4ea44c77a33895a9e25c20ecc091dc",
+   "size": 23018,
+   "url": "https://edge.forgecdn.net/files/8980/16/configureddefaults-v26.1.1-mc26.1.x%2bneoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/configured-defaults/files/8980016"
+  },
+  {
+   "name": "Connected Glass",
+   "file": "connectedglass-1.1.14-neoforge-mc26.1.jar",
+   "side": "both",
+   "sha1": "0818492ac6ea4a3d3ed20d0e5ca615be4c84337a",
+   "size": 829553,
+   "url": "https://edge.forgecdn.net/files/8393/832/connectedglass-1.1.14-neoforge-mc26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/connected-glass/files/8393832"
+  },
+  {
+   "name": "Construction Wand - KOTS",
+   "file": "constructionwand-kots-26.1.2-2.17.6.jar",
+   "side": "both",
+   "sha1": "b225e697d40741cef78facbb3354cc5a35c445e8",
+   "size": 207036,
+   "url": "https://edge.forgecdn.net/files/8478/663/constructionwand-kots-26.1.2-2.17.6.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/construction-wand-kots/files/8478663"
+  },
+  {
+   "name": "Context Matters",
+   "file": "context-matters-0.9.1.jar",
+   "side": "both",
+   "sha1": "39f1f6ca38e8f372194d70642327d220ed498067",
+   "size": 437431,
+   "url": "https://edge.forgecdn.net/files/8200/830/context-matters-0.9.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/context-matters/files/8200830"
+  },
+  {
+   "name": "Controlling",
+   "file": "Controlling-neoforge-26.1.2-26.1.2.7.jar",
+   "side": "both",
+   "sha1": "d63391a9343d7e7d1fe7448830197bff6faa37de",
+   "size": 78627,
+   "url": "https://edge.forgecdn.net/files/8925/599/Controlling-neoforge-26.1.2-26.1.2.7.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/controlling/files/8925599"
+  },
+  {
+   "name": "Cooking for Blockheads",
+   "file": "cookingforblockheads-neoforge-26.1.2-26.1.2.8.jar",
+   "side": "both",
+   "sha1": "590b1abe8abb9a1158b3a0ec60d5a4b6d94952e1",
+   "size": 1693304,
+   "url": "https://edge.forgecdn.net/files/10031/593/cookingforblockheads-neoforge-26.1.2-26.1.2.8.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads/files/10031593"
+  },
+  {
+   "name": "Corpse",
+   "file": "corpse-neoforge-1.1.22+26.1.2.jar",
+   "side": "both",
+   "sha1": "7b9e4b8e47b3d823bf5ddc6b96ccadfa67334386",
+   "size": 257903,
+   "url": "https://edge.forgecdn.net/files/9289/330/corpse-neoforge-1.1.22%2b26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/corpse/files/9289330"
+  },
+  {
+   "name": "Crafting Tweaks",
+   "file": "craftingtweaks-neoforge-26.1.2-26.1.2.4.jar",
+   "side": "both",
+   "sha1": "80f990c760a0ddb3dc5c93d2beaf63a992bcd4db",
+   "size": 266972,
+   "url": "https://edge.forgecdn.net/files/9423/830/craftingtweaks-neoforge-26.1.2-26.1.2.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/crafting-tweaks/files/9423830"
+  },
+  {
+   "name": "Crash Utilities",
+   "file": "crashutilities-10.0.1.jar",
+   "side": "both",
+   "sha1": "f8401d692108c2799a1fedec80a5e494ef1fdd6d",
+   "size": 232222,
+   "url": "https://edge.forgecdn.net/files/7923/31/crashutilities-10.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/crash-utilities/files/7923031"
+  },
+  {
+   "name": "CreativeCore",
+   "file": "CreativeCore_NEOFORGE_v2.14.16_mc26.1.2.jar",
+   "side": "both",
+   "sha1": "92efc0a1cbc70477cc0b23f0a39cf982f64cc5c4",
+   "size": 1345477,
+   "url": "https://edge.forgecdn.net/files/8127/306/CreativeCore_NEOFORGE_v2.14.16_mc26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/creativecore/files/8127306"
+  },
+  {
+   "name": "Cristel Lib",
+   "file": "cristellib-neoforge-26.1.2-3.1.13.jar",
+   "side": "both",
+   "sha1": "83cc67cca4c899f225e9842654699af4dbada1e5",
+   "size": 581554,
+   "url": "https://edge.forgecdn.net/files/8921/443/cristellib-neoforge-26.1.2-3.1.13.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/cristel-lib/files/8921443"
+  },
+  {
+   "name": "CTM Lib",
+   "file": "ctm-26.1.2.14.jar",
+   "side": "both",
+   "sha1": "eaf77fbef827e1a3ed626d839db6cca559a65130",
+   "size": 352975,
+   "url": "https://edge.forgecdn.net/files/9517/231/ctm-26.1.2.14.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ctm-lib/files/9517231"
+  },
+  {
+   "name": "Cucumber Library",
+   "file": "Cucumber-26.1.2-9.0.8.jar",
+   "side": "both",
+   "sha1": "3f1bede8ea278e0f6da4f971fc36d1387b28d510",
+   "size": 272589,
+   "url": "https://edge.forgecdn.net/files/9459/215/Cucumber-26.1.2-9.0.8.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/cucumber/files/9459215"
+  },
+  {
+   "name": "Cupboard",
+   "file": "cupboard-26.1-4.1.jar",
+   "side": "both",
+   "sha1": "97b0fdb0ae517d35e7f8fb32202c06bb1d18e950",
+   "size": 34197,
+   "url": "https://edge.forgecdn.net/files/8749/797/cupboard-26.1-4.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/cupboard/files/8749797"
+  },
+  {
+   "name": "Curios API",
+   "file": "curios-neoforge-15.0.1-26.1.2.jar",
+   "side": "both",
+   "sha1": "07da274bf5693af86c392dc5e233ab1b51b90e64",
+   "size": 441840,
+   "url": "https://edge.forgecdn.net/files/10293/228/curios-neoforge-15.0.1-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/curios/files/10293228"
+  },
+  {
+   "name": "Cyclops Core",
+   "file": "cyclopscore-26.1.2-neoforge-1.31.7.jar",
+   "side": "both",
+   "sha1": "641eb230c71db9e9e5a27b39a35c867f27f0c10e",
+   "size": 1074636,
+   "url": "https://edge.forgecdn.net/files/10274/723/cyclopscore-26.1.2-neoforge-1.31.7.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/cyclops-core/files/10274723"
+  },
+  {
+   "name": "Dark Utilities",
+   "file": "DarkUtilities-neoforge-MC26.1.2-26.1.2.2.jar",
+   "side": "both",
+   "sha1": "0aba984d788a2b02d08cb1dbe67b02fb8a98044f",
+   "size": 242282,
+   "url": "https://edge.forgecdn.net/files/8339/342/DarkUtilities-neoforge-MC26.1.2-26.1.2.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/dark-utilities/files/8339342"
+  },
+  {
+   "name": "Default Options",
+   "file": "defaultoptions-neoforge-26.1.2-26.1.2.2.jar",
+   "side": "client",
+   "sha1": "7f8ad08bcdaedfdf8ffab8d25427213c6511be63",
+   "size": 110211,
+   "url": "https://edge.forgecdn.net/files/8498/224/defaultoptions-neoforge-26.1.2-26.1.2.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/default-options/files/8498224"
+  },
+  {
+   "name": "Default Server Properties",
+   "file": "default-server-properties-neoforge-26.1.0.2.jar",
+   "side": "server",
+   "sha1": "7c432ef54f4d6906585074359df6f68f51328ae8",
+   "size": 6153,
+   "url": "https://edge.forgecdn.net/files/8598/585/default-server-properties-neoforge-26.1.0.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/default-server-properties/files/8598585"
+  },
+  {
+   "name": "Deimos Lib",
+   "file": "deimos-26.1.2-neoforge-2.9.jar",
+   "side": "both",
+   "sha1": "b083aa0776ab4b3e575c562a72e141c5ee19d174",
+   "size": 49061,
+   "url": "https://edge.forgecdn.net/files/10042/923/deimos-26.1.2-neoforge-2.9.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/deimos-fabric-forge-neoforge/files/10042923"
+  },
+  {
+   "name": "DimStorage",
+   "file": "DimStorage-26.1.2-10.0.2.jar",
+   "side": "both",
+   "sha1": "7b5636f3c10453d5af2ed79fc5831a0431844bd3",
+   "size": 185739,
+   "url": "https://edge.forgecdn.net/files/9354/980/DimStorage-26.1.2-10.0.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/dimstorage/files/9354980"
+  },
+  {
+   "name": "Director's Camera",
+   "file": "directorscamera-26.1.2-1.0.2.jar",
+   "side": "both",
+   "sha1": "0393d7037ece7e6f01643d2a82626bddf3b5988f",
+   "size": 314926,
+   "url": "https://edge.forgecdn.net/files/9455/350/directorscamera-26.1.2-1.0.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/directors-camera/files/9455350"
+  },
+  {
+   "name": "Disconnect Packet Fix",
+   "file": "disconnect-packet-fix-neoforge-2.1.1.jar",
+   "side": "server",
+   "sha1": "bbaa93d92016fc43a335e2eecbe216d239701ca4",
+   "size": 6413,
+   "url": "https://edge.forgecdn.net/files/8173/380/disconnect-packet-fix-neoforge-2.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/disconnect-packet-fix/files/8173380"
+  },
+  {
+   "name": "DnT Ancient City Overhaul",
+   "file": "DnT-ancient-city-overhaul-3.3 [NeoForge].jar",
+   "side": "server",
+   "sha1": "ce023f02f9ded7201508218f02ba86b053374c88",
+   "size": 1103533,
+   "url": "https://edge.forgecdn.net/files/7816/640/DnT-ancient-city-overhaul-3.3%20%5bNeoForge%5d.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/dnt-ancient-city-overhaul/files/7816640"
+  },
+  {
+   "name": "Double Doors",
+   "file": "doubledoors-26.1.2-7.5.jar",
+   "side": "server",
+   "sha1": "e749128132be99edf1ca80e394f87c4105696d22",
+   "size": 71448,
+   "url": "https://edge.forgecdn.net/files/9355/728/doubledoors-26.1.2-7.5.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/double-doors/files/9355728"
+  },
+  {
+   "name": "Dragon Egg Respawns",
+   "file": "dragon-egg-respawns-v2.0.1.jar",
+   "side": "both",
+   "sha1": "82f249aac90abe73dde7ba990d9c9595e2476237",
+   "size": 28093,
+   "url": "https://edge.forgecdn.net/files/10142/232/dragon-egg-respawns-v2.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/dragon-egg-respawns/files/10142232"
+  },
+  {
+   "name": "Dungeon Crawl",
+   "file": "DungeonCrawl-NeoForge-26.1-2.3.17.jar",
+   "side": "both",
+   "sha1": "0a3e36aeb698e272559dfa89b1e3d6701bc14034",
+   "size": 729506,
+   "url": "https://edge.forgecdn.net/files/7887/378/DungeonCrawl-NeoForge-26.1-2.3.17.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/dungeon-crawl/files/7887378"
+  },
+  {
+   "name": "Durability Tooltip",
+   "file": "durabilitytooltip-1.2.0-neoforge-mc26.1.jar",
+   "side": "both",
+   "sha1": "63e82519c6f5c00fd9a3d9d4bee18a048d3e7627",
+   "size": 20759,
+   "url": "https://edge.forgecdn.net/files/8830/225/durabilitytooltip-1.2.0-neoforge-mc26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/durability-tooltip/files/8830225"
+  },
+  {
+   "name": "Easy NPC: Core",
+   "file": "easy_npc-neoforge-26.1.2-7.22.2.jar",
+   "side": "both",
+   "sha1": "707ab97db383b29fc12dd8601772ffe9168b4e98",
+   "size": 3272086,
+   "url": "https://edge.forgecdn.net/files/10068/506/easy_npc-neoforge-26.1.2-7.22.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/easy-npc-core/files/10068506"
+  },
+  {
+   "name": "Easy Piglins",
+   "file": "easy-piglins-neoforge-1.1.9-26.1.2.jar",
+   "side": "both",
+   "sha1": "b71c56a39b643c1948775d6dcb9aba877fdb981f",
+   "size": 251122,
+   "url": "https://edge.forgecdn.net/files/10241/52/easy-piglins-neoforge-1.1.9-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/easy-piglins/files/10241052"
+  },
+  {
+   "name": "Easy Villagers",
+   "file": "easy-villagers-neoforge-1.1.42+26.1.2.jar",
+   "side": "both",
+   "sha1": "51ac85c4a6518f01ceb2d614d3ce9b14b642d1a5",
+   "size": 487186,
+   "url": "https://edge.forgecdn.net/files/8066/810/easy-villagers-neoforge-1.1.42%2b26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/easy-villagers/files/8066810"
+  },
+  {
+   "name": "Eccentric Tome",
+   "file": "eccentrictome-1.2.1.jar",
+   "side": "both",
+   "sha1": "e3361de8fe422333e2845d3a1315255fb8c86ff8",
+   "size": 50723,
+   "url": "https://edge.forgecdn.net/files/7880/947/eccentrictome-1.2.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/eccentric-tome/files/7880947"
+  },
+  {
+   "name": "EclipseUI",
+   "file": "EclipseUI-neoforge-1.0.4+mc26.1.jar",
+   "side": "both",
+   "sha1": "9f52b0f45f0290f258728b16842aa9efa50cdd60",
+   "size": 1511348,
+   "url": "https://edge.forgecdn.net/files/7966/553/EclipseUI-neoforge-1.0.4%2bmc26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/eclipseui/files/7966553"
+  },
+  {
+   "name": "EdivadLib",
+   "file": "EdivadLib-26.1.2-4.0.1.jar",
+   "side": "both",
+   "sha1": "029f4cb7a2269f9bbd6a80d985480788abd14095",
+   "size": 10847,
+   "url": "https://edge.forgecdn.net/files/7961/578/EdivadLib-26.1.2-4.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/edivadlib/files/7961578"
+  },
+  {
+   "name": "Emojiful",
+   "file": "Emojiful-Neoforge-26.1.2-5.3.3.jar",
+   "side": "both",
+   "sha1": "204afa8d608f9510ef307b4399c0b0974bbb916b",
+   "size": 242216,
+   "url": "https://edge.forgecdn.net/files/9816/843/Emojiful-Neoforge-26.1.2-5.3.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/emojiful/files/9816843"
+  },
+  {
+   "name": "Enchantment Descriptions",
+   "file": "EnchantmentDescriptions-neoforge-MC26.1.2-26.1.2.6.jar",
+   "side": "client",
+   "sha1": "ccb1352eb8de6e1b5402aaa5768c5da212cb07b6",
+   "size": 80711,
+   "url": "https://edge.forgecdn.net/files/8692/947/EnchantmentDescriptions-neoforge-MC26.1.2-26.1.2.6.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions/files/8692947"
+  },
+  {
+   "name": "Ender IO",
+   "file": "enderio-9.0.8-alpha.jar",
+   "side": "both",
+   "sha1": "b3438c2e5336865d7127624db52cadc6532583ac",
+   "size": 6591440,
+   "url": "https://edge.forgecdn.net/files/10311/245/enderio-9.0.8-alpha.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ender-io/files/10311245"
+  },
+  {
+   "name": "Ender IO Endergy",
+   "file": "enderio_endergy-9.0.1-alpha.jar",
+   "side": "both",
+   "sha1": "ab860f79d9e2c18e6e137a6f0873fa0155b28e01",
+   "size": 118302,
+   "url": "https://edge.forgecdn.net/files/8017/163/enderio_endergy-9.0.1-alpha.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ender-io-endergy/files/8017163"
+  },
+  {
+   "name": "Ender IO: Conduit Optimizer",
+   "file": "enderio_conduit_opt-1.0.2-26.1.2.jar",
+   "side": "both",
+   "sha1": "540025ca4b7a2cc28754814062b88ccc80c2dc14",
+   "size": 92822,
+   "url": "https://edge.forgecdn.net/files/9521/266/enderio_conduit_opt-1.0.2-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ender-io-conduit-optimizer/files/9521266"
+  },
+  {
+   "name": "Ender IO: Evolution",
+   "file": "enderio_evolution-4.1.1-NeoForge-26.1.2.jar",
+   "side": "both",
+   "sha1": "b18235d71a0dbefac8707782a7407f1ba0a87f54",
+   "size": 861457,
+   "url": "https://edge.forgecdn.net/files/9807/676/enderio_evolution-4.1.1-NeoForge-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/enderio-evolution/files/9807676"
+  },
+  {
+   "name": "EnderDrives",
+   "file": "enderdrives-neoforge-26.1.2-1.5.23.jar",
+   "side": "both",
+   "sha1": "347274823dcdb7b2a2b5bfc12803a84494af1a0e",
+   "size": 552042,
+   "url": "https://edge.forgecdn.net/files/8607/944/enderdrives-neoforge-26.1.2-1.5.23.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/enderdrives/files/8607944"
+  },
+  {
+   "name": "Energized Power",
+   "file": "energizedpower-3.0.13-26.1.x-neoforge.jar",
+   "side": "both",
+   "sha1": "c8a427fbf07ad3d8cf95229b57c428fe1ea22a65",
+   "size": 6458675,
+   "url": "https://edge.forgecdn.net/files/10118/801/energizedpower-3.0.13-26.1.x-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/energized-power/files/10118801"
+  },
+  {
+   "name": "EpheroLib",
+   "file": "epherolib-neoforge-26.1-1.3.0.jar",
+   "side": "both",
+   "sha1": "ad08ab39e5ecb5da862bdeedb75ffd5049119d91",
+   "size": 744105,
+   "url": "https://edge.forgecdn.net/files/7937/982/epherolib-neoforge-26.1-1.3.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/epherolib/files/7937982"
+  },
+  {
+   "name": "Euphoria Patches",
+   "file": "EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
+   "side": "client",
+   "sha1": "3fba01a41d084248dd77c7f38a01804000b389b1",
+   "size": 4077885,
+   "url": "https://edge.forgecdn.net/files/10204/692/EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/euphoria-patches/files/10204692"
+  },
+  {
+   "name": "EvilCraft",
+   "file": "evilcraft-26.1.2-neoforge-1.2.114.jar",
+   "side": "both",
+   "sha1": "3f65b04bb6570036119dbb5d6908c9d07cef7368",
+   "size": 3056190,
+   "url": "https://edge.forgecdn.net/files/10274/167/evilcraft-26.1.2-neoforge-1.2.114.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/evilcraft/files/10274167"
+  },
+  {
+   "name": "ExoConfig",
+   "file": "ExoConfig-26.1.2-neoforge-0.3.6.jar",
+   "side": "both",
+   "sha1": "7d903ac4854a9c6652a58bf219421c58f88c4e0a",
+   "size": 79226,
+   "url": "https://edge.forgecdn.net/files/9221/341/ExoConfig-26.1.2-neoforge-0.3.6.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/exoconfig/files/9221341"
+  },
+  {
+   "name": "Explorer's Compass",
+   "file": "ExplorersCompass-26.1-3.3.0-neoforge.jar",
+   "side": "both",
+   "sha1": "627a497a478e99193185438eab0f92c8b3bc488c",
+   "size": 171903,
+   "url": "https://edge.forgecdn.net/files/7808/575/ExplorersCompass-26.1-3.3.0-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/explorers-compass/files/7808575"
+  },
+  {
+   "name": "Explorify – Dungeons & Structures",
+   "file": "Explorify-v1.6.6.mod.jar",
+   "side": "server",
+   "sha1": "d7b21626ad33d898536634764cec6c9a8cd55063",
+   "size": 775401,
+   "url": "https://edge.forgecdn.net/files/9509/145/Explorify-v1.6.6.mod.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/explorify/files/9509145"
+  },
+  {
+   "name": "Explosive Enhancement: Reforged",
+   "file": "explosiveenhancement-neoforge-26.1.0-1.1.2.jar",
+   "side": "both",
+   "sha1": "2d6c41aeee2f2e356d2525c8e336b6fc268a8567",
+   "size": 94846,
+   "url": "https://edge.forgecdn.net/files/7955/534/explosiveenhancement-neoforge-26.1.0-1.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/explosive-enhancement-reforged/files/7955534"
+  },
+  {
+   "name": "ExtendedAE",
+   "file": "ExtendedAE-26.1-1.1.3-neoforge.jar",
+   "side": "both",
+   "sha1": "00b82ec9b064256d181d3c93a8963724444e4704",
+   "size": 6455915,
+   "url": "https://edge.forgecdn.net/files/10325/403/ExtendedAE-26.1-1.1.3-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ex-pattern-provider/files/10325403"
+  },
+  {
+   "name": "Extra Disks",
+   "file": "ExtraDisks-26.1.1.jar",
+   "side": "both",
+   "sha1": "0cc162614afd9a69f2bb731203f8e41d4b54e2a0",
+   "size": 291414,
+   "url": "https://edge.forgecdn.net/files/8123/218/ExtraDisks-26.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/extra-disks/files/8123218"
+  },
+  {
+   "name": "ExtraStorage",
+   "file": "ExtraStorage-26.1.2-6.1.0.jar",
+   "side": "both",
+   "sha1": "a46a27c99ed6b9c4ef4a7a07ba3603486ab22eac",
+   "size": 435240,
+   "url": "https://edge.forgecdn.net/files/9221/294/ExtraStorage-26.1.2-6.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/extrastorage/files/9221294"
+  },
+  {
+   "name": "Extreme sound muffler - (Neo)Forge",
+   "file": "ExtremeSoundMuffler-4.04_NeoForge-26.1.jar",
+   "side": "client",
+   "sha1": "f66a9d498418a60294e2361cb7499207c261d7fd",
+   "size": 223025,
+   "url": "https://edge.forgecdn.net/files/8945/23/ExtremeSoundMuffler-4.04_NeoForge-26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler/files/8945023"
+  },
+  {
+   "name": "Fast IP Ping",
+   "file": "fast-ip-ping-v1.0.13-mc26.1.2.jar",
+   "side": "client",
+   "sha1": "79a942fc7deb96521f0947e4617d359404335890",
+   "size": 11322,
+   "url": "https://edge.forgecdn.net/files/10221/486/fast-ip-ping-v1.0.13-mc26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/fast-ip-ping/files/10221486"
+  },
+  {
+   "name": "FastFurnace",
+   "file": "FastFurnace-26.1.2-10.0.0.jar",
+   "side": "both",
+   "sha1": "4c7aa4d342aa18fdee72eb3ef701eb824846cf40",
+   "size": 4547,
+   "url": "https://edge.forgecdn.net/files/8262/840/FastFurnace-26.1.2-10.0.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/fastfurnace/files/8262840"
+  },
+  {
+   "name": "FastWorkbench",
+   "file": "FastWorkbench-26.1.2-10.0.0.jar",
+   "side": "both",
+   "sha1": "89ae845448305df0f1ba69d507b3b6254cfbe182",
+   "size": 27680,
+   "url": "https://edge.forgecdn.net/files/8171/4/FastWorkbench-26.1.2-10.0.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/fastworkbench/files/8171004"
+  },
+  {
+   "name": "FerriteCore ((Neo)Forge)",
+   "file": "ferritecore-9.0.0-neoforge.jar",
+   "side": "both",
+   "sha1": "b8bfb14ba6ce7068aae08c3a132ca40bda6bd143",
+   "size": 71947,
+   "url": "https://edge.forgecdn.net/files/7806/39/ferritecore-9.0.0-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/7806039"
+  },
+  {
+   "name": "FindMe",
+   "file": "findme-4.0.0-neoforge.jar",
+   "side": "both",
+   "sha1": "5ecdf1c24f4f5c5c4d2350c5c0a557a17fdf01ed",
+   "size": 36769,
+   "url": "https://edge.forgecdn.net/files/8282/363/findme-4.0.0-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/findme/files/8282363"
+  },
+  {
+   "name": "Flat Bedrock (Forge / Fabric)",
+   "file": "flatbedrock-neoforge-99.0.0.jar",
+   "side": "both",
+   "sha1": "136619d012262097114c0de08ac00e085bf3995a",
+   "size": 5753,
+   "url": "https://edge.forgecdn.net/files/7830/436/flatbedrock-neoforge-99.0.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/flat-bedrock/files/7830436"
+  },
+  {
+   "name": "FlickerFix",
+   "file": "flickerfix-26.1-7.0.0.jar",
+   "side": "client",
+   "sha1": "18eb66ac44b6ea347398d41328105426c2e29914",
+   "size": 4461,
+   "url": "https://edge.forgecdn.net/files/7808/426/flickerfix-26.1-7.0.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/flickerfix/files/7808426"
+  },
+  {
+   "name": "Flower Patch",
+   "file": "FlowerPatch-neoforge-26.1.2-14.1.1.jar",
+   "side": "both",
+   "sha1": "fbc82cf8d628530ddae5a60b25b51c457b400198",
+   "size": 160212,
+   "url": "https://edge.forgecdn.net/files/9300/662/FlowerPatch-neoforge-26.1.2-14.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/flower-patch/files/9300662"
+  },
+  {
+   "name": "Flux Network Recreated",
+   "file": "FluxNetworks-26.1.2-8.1.0.jar",
+   "side": "both",
+   "sha1": "57cfa768734cbe2384fb465e3dc8b317550a296e",
+   "size": 403217,
+   "url": "https://edge.forgecdn.net/files/9562/229/FluxNetworks-26.1.2-8.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/flux-network-recreated/files/9562229"
+  },
+  {
+   "name": "Forbidden and Arcanus",
+   "file": "forbidden_arcanus-26.1.2-2.8.0.jar",
+   "side": "both",
+   "sha1": "94ceffaa059a755a6c6da96cfc2c49589f2fceaa",
+   "size": 3710487,
+   "url": "https://edge.forgecdn.net/files/9774/18/forbidden_arcanus-26.1.2-2.8.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/forbidden-arcanus/files/9774018"
+  },
+  {
+   "name": "Forge Config API Port",
+   "file": "ForgeConfigAPIPort-v26.1.5-mc26.1.x-NeoForge.jar",
+   "side": "both",
+   "sha1": "2f99b14a8243bde17bebcb8ab460ff0c42d45ef2",
+   "size": 80987,
+   "url": "https://edge.forgecdn.net/files/8218/662/ForgeConfigAPIPort-v26.1.5-mc26.1.x-NeoForge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port/files/8218662"
+  },
+  {
+   "name": "ForgeEndertech",
+   "file": "forgeendertech-26.1.0.0-neoforge-26.1.2-build.0046.jar",
+   "side": "both",
+   "sha1": "45199eacd5291bb5b4d262420399f7048de32b7b",
+   "size": 547180,
+   "url": "https://edge.forgecdn.net/files/7910/63/forgeendertech-26.1.0.0-neoforge-26.1.2-build.0046.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/forgeendertech/files/7910063"
+  },
+  {
+   "name": "Fragmentum 🧩 NeoForge",
+   "file": "fragmentum-neoforge-26.1-4.1.0.jar",
+   "side": "both",
+   "sha1": "0a9401a922af1d2a204c4d69260c7ef9cecd5c22",
+   "size": 1376047,
+   "url": "https://edge.forgecdn.net/files/8145/20/fragmentum-neoforge-26.1-4.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/fragmentum-neoforge/files/8145020"
+  },
+  {
+   "name": "FramedBlocks",
+   "file": "FramedBlocks-11.4.0.jar",
+   "side": "both",
+   "sha1": "92402555bba5423cd96aaf23262e320c00d8b845",
+   "size": 5180818,
+   "url": "https://edge.forgecdn.net/files/8750/384/FramedBlocks-11.4.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/framedblocks/files/8750384"
+  },
+  {
+   "name": "Framework",
+   "file": "framework-neoforge-26.1.2-0.13.23.jar",
+   "side": "both",
+   "sha1": "cfd15b80a72a499f964f12b6ee6f03bef4bf0aab",
+   "size": 514297,
+   "url": "https://edge.forgecdn.net/files/7964/506/framework-neoforge-26.1.2-0.13.23.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/framework/files/7964506"
+  },
+  {
+   "name": "FTB Backups 3",
+   "file": "ftb-backups-3-26.1.2.3.jar",
+   "side": "both",
+   "sha1": "67d42f9635d0ad1da2b07d55d01aaedaaf4af7f1",
+   "size": 93034,
+   "url": "https://edge.forgecdn.net/files/9572/182/ftb-backups-3-26.1.2.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-backups-3/files/9572182"
+  },
+  {
+   "name": "FTB Chunks (NeoForge)",
+   "file": "ftb-chunks-neoforge-26.1.2.11.jar",
+   "side": "both",
+   "sha1": "8c9e95bc73d23323fe862f6842d6a6962787a0b4",
+   "size": 746683,
+   "url": "https://edge.forgecdn.net/files/9572/524/ftb-chunks-neoforge-26.1.2.11.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge/files/9572524"
+  },
+  {
+   "name": "FTB Essentials (Forge & Fabric)",
+   "file": "ftb-essentials-neoforge-26.1.2.5.jar",
+   "side": "both",
+   "sha1": "36a50cc40eea5cfde484c1fbbc60788fabbf9083",
+   "size": 220218,
+   "url": "https://edge.forgecdn.net/files/9068/345/ftb-essentials-neoforge-26.1.2.5.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-essentials/files/9068345"
+  },
+  {
+   "name": "FTB Library (NeoForge)",
+   "file": "ftb-library-neoforge-26.1.2.12.jar",
+   "side": "both",
+   "sha1": "a877b361308cdf6a1e3c6db96ebe43c9218d74e8",
+   "size": 1844731,
+   "url": "https://edge.forgecdn.net/files/9456/5/ftb-library-neoforge-26.1.2.12.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge/files/9456005"
+  },
+  {
+   "name": "FTB Ranks (NeoForge)",
+   "file": "ftb-ranks-neoforge-26.1.2.5.jar",
+   "side": "both",
+   "sha1": "7b550964a851bc919dfe97fab3f9505ecacd3138",
+   "size": 139794,
+   "url": "https://edge.forgecdn.net/files/10218/584/ftb-ranks-neoforge-26.1.2.5.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-ranks-forge/files/10218584"
+  },
+  {
+   "name": "FTB Teams (NeoForge)",
+   "file": "ftb-teams-neoforge-26.1.2.5.jar",
+   "side": "both",
+   "sha1": "3f4bed22e6e6e56e588c27c2dfc6697561b065e5",
+   "size": 356139,
+   "url": "https://edge.forgecdn.net/files/9405/340/ftb-teams-neoforge-26.1.2.5.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge/files/9405340"
+  },
+  {
+   "name": "FTB Ultimine (NeoForge)",
+   "file": "ftb-ultimine-neoforge-26.1.2.7.jar",
+   "side": "both",
+   "sha1": "9522c6fdd9f668e9f25656f75a2ed608a8f5af73",
+   "size": 193005,
+   "url": "https://edge.forgecdn.net/files/9455/53/ftb-ultimine-neoforge-26.1.2.7.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine-forge/files/9455053"
+  },
+  {
+   "name": "FTB XMod Compat",
+   "file": "ftb-xmod-compat-neoforge-26.1.2.6.jar",
+   "side": "both",
+   "sha1": "29f00e923b39db28939d4088d8c97560935f0642",
+   "size": 161041,
+   "url": "https://edge.forgecdn.net/files/9456/174/ftb-xmod-compat-neoforge-26.1.2.6.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat/files/9456174"
+  },
+  {
+   "name": "Fusion (Connected Textures)",
+   "file": "fusion-1.3.17.1-neoforge-mc26.1.jar",
+   "side": "both",
+   "sha1": "50a04d3de203f569643e60066a8b1e7fda38b3b2",
+   "size": 940380,
+   "url": "https://edge.forgecdn.net/files/10314/576/fusion-1.3.17.1-neoforge-mc26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures/files/10314576"
+  },
+  {
+   "name": "Fzzy Config",
+   "file": "fzzy_config-0.7.7+26.1+neoforge.jar",
+   "side": "both",
+   "sha1": "502c2fa5d567f7a238a8990c9b0483c10ad36eaf",
+   "size": 2348328,
+   "url": "https://edge.forgecdn.net/files/8883/534/fzzy_config-0.7.7%2b26.1%2bneoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/fzzy-config/files/8883534"
+  },
+  {
+   "name": "Gateways to Eternity",
+   "file": "GatewaysToEternity-26.1.2-6.0.2.jar",
+   "side": "both",
+   "sha1": "8772849d2cb9e13cce256f57cfb8a4f19d524cef",
+   "size": 674427,
+   "url": "https://edge.forgecdn.net/files/8502/258/GatewaysToEternity-26.1.2-6.0.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/gateways-to-eternity/files/8502258"
+  },
+  {
+   "name": "GeckoLib",
+   "file": "geckolib-neoforge-26.1.2-5.5.3.jar",
+   "side": "both",
+   "sha1": "75d6b0ba7fff196719f0205e6e607b3c43609f7d",
+   "size": 663162,
+   "url": "https://edge.forgecdn.net/files/9770/647/geckolib-neoforge-26.1.2-5.5.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/geckolib/files/9770647"
+  },
+  {
+   "name": "Generator Galore",
+   "file": "generatorgalore-26.1.2-1.8.0.jar",
+   "side": "both",
+   "sha1": "e589e7bfb0ebbd3f233774dd95aacd092d7b1981",
+   "size": 406565,
+   "url": "https://edge.forgecdn.net/files/9036/723/generatorgalore-26.1.2-1.8.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/generatorgalore/files/9036723"
+  },
+  {
+   "name": "Get It Together, Drops!",
+   "file": "getittogetherdrops-neoforge-26.1.1-1.5.jar",
+   "side": "both",
+   "sha1": "4111f2116a5a8ea29e9ad2d799f000eedb8bf5b3",
+   "size": 81618,
+   "url": "https://edge.forgecdn.net/files/7884/707/getittogetherdrops-neoforge-26.1.1-1.5.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/get-it-together-drops/files/7884707"
+  },
+  {
+   "name": "Glassential Renewed",
+   "file": "Glassential-renewed-26.1.2-5.0.2.jar",
+   "side": "both",
+   "sha1": "30a155868912ca94d42b103e59146be37490bed1",
+   "size": 700223,
+   "url": "https://edge.forgecdn.net/files/8871/702/Glassential-renewed-26.1.2-5.0.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/glassential-renewed/files/8871702"
+  },
+  {
+   "name": "GlitchCore",
+   "file": "GlitchCore-neoforge-26.1.2-26.1.2.0.2.jar",
+   "side": "both",
+   "sha1": "6b033b0dea4cf3fc72d8c1f47cab4758fa97aaf5",
+   "size": 97820,
+   "url": "https://edge.forgecdn.net/files/8109/770/GlitchCore-neoforge-26.1.2-26.1.2.0.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/glitchcore/files/8109770"
+  },
+  {
+   "name": "Glodium",
+   "file": "Glodium-26.1-1.2-neoforge.jar",
+   "side": "both",
+   "sha1": "d2703560e45d20c6ab4152d9a0ed38f238d5bb36",
+   "size": 77175,
+   "url": "https://edge.forgecdn.net/files/8196/173/Glodium-26.1-1.2-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/glodium/files/8196173"
+  },
+  {
+   "name": "Goblin Traders",
+   "file": "goblintraders-neoforge-26.1.2-1.12.0.jar",
+   "side": "both",
+   "sha1": "a193e2288e5de324f7454b16a05d8b6bce2b8ca0",
+   "size": 538398,
+   "url": "https://edge.forgecdn.net/files/7943/154/goblintraders-neoforge-26.1.2-1.12.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/goblin-traders/files/7943154"
+  },
+  {
+   "name": "Graveless",
+   "file": "graveless-neoforge-26.1.2-1.5.0.jar",
+   "side": "both",
+   "sha1": "23bd9346e3cae848ac4fae292b21ba93d126b087",
+   "size": 285691,
+   "url": "https://edge.forgecdn.net/files/10254/19/graveless-neoforge-26.1.2-1.5.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/graveless/files/10254019"
+  },
+  {
+   "name": "Growth Accelerator Tiers",
+   "file": "growthacceleratortiers-2.0.0+26.1.2.jar",
+   "side": "both",
+   "sha1": "6f7c780c88bf2b7bed38d5a000f17ffefdd2e860",
+   "size": 150923,
+   "url": "https://edge.forgecdn.net/files/8846/882/growthacceleratortiers-2.0.0%2b26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/growth-accelerator-tiers/files/8846882"
+  },
+  {
+   "name": "GuideME",
+   "file": "guideme-26.1.17-beta.jar",
+   "side": "both",
+   "sha1": "856a13f4373cfb6edd97a1c5959f5a0010e4eec5",
+   "size": 5213112,
+   "url": "https://edge.forgecdn.net/files/9366/331/guideme-26.1.17-beta.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/guideme/files/9366331"
+  },
+  {
+   "name": "Heads",
+   "file": "Heads-26.1.2-4.0.1.jar",
+   "side": "both",
+   "sha1": "8efa2add3526f33e477a4f9939e129cb2a8e86d8",
+   "size": 260193,
+   "url": "https://edge.forgecdn.net/files/10047/481/Heads-26.1.2-4.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/heads/files/10047481"
+  },
+  {
+   "name": "Hopo Better Underwater Ruins",
+   "file": "HopoBetterUnderwaterRuins-[26.1]-1.2.7.jar",
+   "side": "server",
+   "sha1": "f75c49d5cb4da23c6825e1e10fbd90a2075c29cd",
+   "size": 738547,
+   "url": "https://edge.forgecdn.net/files/7845/611/HopoBetterUnderwaterRuins-%5b26.1%5d-1.2.7.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/hopo-better-underwater-ruins/files/7845611"
+  },
+  {
+   "name": "Horsing Around",
+   "file": "HorsingAround-26.1.2-0.3.2.jar",
+   "side": "both",
+   "sha1": "d1d39d0f175607719c72c0c92d89031683feb4ab",
+   "size": 71795,
+   "url": "https://edge.forgecdn.net/files/8247/5/HorsingAround-26.1.2-0.3.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/horsing-around/files/8247005"
+  },
+  {
+   "name": "HPSlib",
+   "file": "hpslib-26.1.2-neoforge-1.6.1.jar",
+   "side": "both",
+   "sha1": "9dff5381abaaea89e9b30ac45a06404ffccc9861",
+   "size": 222193,
+   "url": "https://edge.forgecdn.net/files/10184/1/hpslib-26.1.2-neoforge-1.6.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/hpslib/files/10184001"
+  },
+  {
+   "name": "Huge Structure Blocks [Fabric & Forge]",
+   "file": "huge-structure-blocks-neoforge-1.1.9.jar",
+   "side": "both",
+   "sha1": "c69cf6f33d9d46eee4cf6fd30d9a1550be972556",
+   "size": 99754,
+   "url": "https://edge.forgecdn.net/files/8114/783/huge-structure-blocks-neoforge-1.1.9.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/huge-structure-blocks/files/8114783"
+  },
+  {
+   "name": "IceAndFire Community Edition",
+   "file": "IceAndFireCE-2.2.2-26.1.2-neoforge.jar",
+   "side": "both",
+   "sha1": "9a9932b5ba22952902519450837ff36686fd05e2",
+   "size": 21484783,
+   "url": "https://edge.forgecdn.net/files/9784/995/IceAndFireCE-2.2.2-26.1.2-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/iceandfire-ce/files/9784995"
+  },
+  {
+   "name": "Iceberg [Neo/Forge]",
+   "file": "Iceberg-26.1.2-neoforge-1.4.1.2.jar",
+   "side": "both",
+   "sha1": "38be55c4feed2cbf633a38e0d48b9bb942852f23",
+   "size": 178629,
+   "url": "https://edge.forgecdn.net/files/8954/869/Iceberg-26.1.2-neoforge-1.4.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/iceberg/files/8954869"
+  },
+  {
+   "name": "ImmediatelyFast",
+   "file": "ImmediatelyFast-NeoForge-1.15.4-26.1.jar",
+   "side": "client",
+   "sha1": "bdba8227d22d7d5bc103e59a7534f57bc908c362",
+   "size": 327473,
+   "url": "https://edge.forgecdn.net/files/10309/772/ImmediatelyFast-NeoForge-1.15.4-26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/immediatelyfast/files/10309772"
+  },
+  {
+   "name": "In World Recipes",
+   "file": "inworldrecipes-26.1.2-2.6.4.jar",
+   "side": "both",
+   "sha1": "3c75b67892c771bcbe13b254a4b6d2fe383ba74d",
+   "size": 237304,
+   "url": "https://edge.forgecdn.net/files/9350/970/inworldrecipes-26.1.2-2.6.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/in-world-recipes/files/9350970"
+  },
+  {
+   "name": "Industrial Contraptions (by FTB)",
+   "file": "ftb-industrial-contraptions-26.1.2.21.jar",
+   "side": "both",
+   "sha1": "de60d0b640700c8aee51782b11fff3b95416e24d",
+   "size": 3955646,
+   "url": "https://edge.forgecdn.net/files/10284/455/ftb-industrial-contraptions-26.1.2.21.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-industrial-contraptions-forge/files/10284455"
+  },
+  {
+   "name": "Infinity Cave",
+   "file": "infinity-cave-0.9-neoforge.jar",
+   "side": "both",
+   "sha1": "0354e76c08be8437f28adcca3ffb4f8a9d7eafb2",
+   "size": 7902740,
+   "url": "https://edge.forgecdn.net/files/8248/170/infinity-cave-0.9-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/infinity-cave/files/8248170"
+  },
+  {
+   "name": "Integrated Crafting",
+   "file": "integratedcrafting-26.1.2-neoforge-1.8.3.jar",
+   "side": "both",
+   "sha1": "25ca76a480e50762bcc11266704e18ac9b20f74e",
+   "size": 565730,
+   "url": "https://edge.forgecdn.net/files/10275/691/integratedcrafting-26.1.2-neoforge-1.8.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/integrated-crafting/files/10275691"
+  },
+  {
+   "name": "Integrated Dynamics",
+   "file": "integrateddynamics-26.1.2-neoforge-1.37.2.jar",
+   "side": "both",
+   "sha1": "66d78291569c342943fd8f5aa17747b7ee48e1f6",
+   "size": 5283755,
+   "url": "https://edge.forgecdn.net/files/10274/866/integrateddynamics-26.1.2-neoforge-1.37.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics/files/10274866"
+  },
+  {
+   "name": "Integrated Terminals",
+   "file": "integratedterminals-26.1.2-neoforge-1.11.4.jar",
+   "side": "both",
+   "sha1": "52280824200497c6a9c93cd646098d49c6c839a5",
+   "size": 917399,
+   "url": "https://edge.forgecdn.net/files/10276/961/integratedterminals-26.1.2-neoforge-1.11.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/integrated-terminals/files/10276961"
+  },
+  {
+   "name": "Integrated Tunnels",
+   "file": "integratedtunnels-26.1.2-neoforge-1.13.3.jar",
+   "side": "both",
+   "sha1": "4cac9983bd898960c6a70babb419b97aa2fa9aa3",
+   "size": 793709,
+   "url": "https://edge.forgecdn.net/files/9494/578/integratedtunnels-26.1.2-neoforge-1.13.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels/files/9494578"
+  },
+  {
+   "name": "Interdimensional Wireless Transmitter",
+   "file": "interdimensionalwirelesstransmitter-neoforge-26.1.2-1.0.1.jar",
+   "side": "both",
+   "sha1": "02a599791412dc305a7d4dbacc85e8780c532aa0",
+   "size": 141141,
+   "url": "https://edge.forgecdn.net/files/8037/707/interdimensionalwirelesstransmitter-neoforge-26.1.2-1.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/interdimensional-wireless-transmitter/files/8037707"
+  },
+  {
+   "name": "Inventory Essentials",
+   "file": "inventoryessentials-neoforge-26.1.2-26.1.2.8.jar",
+   "side": "both",
+   "sha1": "b5e091b7e0145bf6d6af7d04605ee0b5cccae804",
+   "size": 207890,
+   "url": "https://edge.forgecdn.net/files/10034/51/inventoryessentials-neoforge-26.1.2-26.1.2.8.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/inventory-essentials/files/10034051"
+  },
+  {
+   "name": "Inventory Sorter",
+   "file": "inventorysorter-26.1.2-24.0.31.jar",
+   "side": "both",
+   "sha1": "8370e88f67de8b8d7956bed06e1f82f72abb62fb",
+   "size": 53751,
+   "url": "https://edge.forgecdn.net/files/7940/779/inventorysorter-26.1.2-24.0.31.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/inventory-sorter/files/7940779"
+  },
+  {
+   "name": "Inventory Totem",
+   "file": "inventorytotem-26.1.2-3.7.jar",
+   "side": "server",
+   "sha1": "211cf6ad43c4338a99969a89acacb97f4c837710",
+   "size": 35973,
+   "url": "https://edge.forgecdn.net/files/10173/852/inventorytotem-26.1.2-3.7.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/inventory-totem/files/10173852"
+  },
+  {
+   "name": "Iris Shaders",
+   "file": "iris-neoforge-1.11.4+mc26.1.2.jar",
+   "side": "client",
+   "sha1": "15ac52fe7b35c66bb799f0f13021f549bf302c3c",
+   "size": 2756643,
+   "url": "https://edge.forgecdn.net/files/8868/960/iris-neoforge-1.11.4%2bmc26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/irisshaders/files/8868960"
+  },
+  {
+   "name": "Iron Furnaces",
+   "file": "ironfurnaces-neoforge-26.1.2-4.4.2.jar",
+   "side": "both",
+   "sha1": "66810f86067a6ad60b7d5969a925d1d343788f33",
+   "size": 593857,
+   "url": "https://edge.forgecdn.net/files/8321/123/ironfurnaces-neoforge-26.1.2-4.4.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/iron-furnaces/files/8321123"
+  },
+  {
+   "name": "Iron Jetpacks",
+   "file": "IronJetpacks-26.1.2-9.0.4.jar",
+   "side": "both",
+   "sha1": "b230b22a2ea941c7e9e69cb2816e43258d68102a",
+   "size": 155759,
+   "url": "https://edge.forgecdn.net/files/10125/853/IronJetpacks-26.1.2-9.0.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/iron-jetpacks/files/10125853"
+  },
+  {
+   "name": "Iron's Arms 'n Artifice",
+   "file": "irons_artifice-26.1.2-1.2.0.jar",
+   "side": "both",
+   "sha1": "f2cb475c8e2c7487c8fb5f21b60c842003683000",
+   "size": 1549119,
+   "url": "https://edge.forgecdn.net/files/9618/960/irons_artifice-26.1.2-1.2.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/irons-artifice/files/9618960"
+  },
+  {
+   "name": "Iron's Gems 'n Jewelry",
+   "file": "irons_jewelry-26.1.2-2.0.2.1.jar",
+   "side": "both",
+   "sha1": "1ad7655d2f258cff287b79cf7acedbcb02ea9805",
+   "size": 745157,
+   "url": "https://edge.forgecdn.net/files/8432/928/irons_jewelry-26.1.2-2.0.2.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/irons-jewelry/files/8432928"
+  },
+  {
+   "name": "Iron's Lib",
+   "file": "irons_lib-26.1.2-2.4.0.jar",
+   "side": "both",
+   "sha1": "581076d46a89da5aed075613dcd375419c51681b",
+   "size": 420821,
+   "url": "https://edge.forgecdn.net/files/9687/940/irons_lib-26.1.2-2.4.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/irons-lib/files/9687940"
+  },
+  {
+   "name": "Iskandert's Library",
+   "file": "iska_lib-1.14.0.2.0-neoforge-26.1.2.jar",
+   "side": "both",
+   "sha1": "f8c36c67d8d8f8bf3f28e125dddfe1e6f73111a2",
+   "size": 559332,
+   "url": "https://edge.forgecdn.net/files/9693/46/iska_lib-1.14.0.2.0-neoforge-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/iskanderts-library/files/9693046"
+  },
+  {
+   "name": "Item Borders [Neo/Forge]",
+   "file": "ItemBorders-26.1.2-neoforge-1.3.1.jar",
+   "side": "client",
+   "sha1": "92ef2f1722c532e50fa82caa2cb9cf64741beb91",
+   "size": 23198,
+   "url": "https://edge.forgecdn.net/files/8308/367/ItemBorders-26.1.2-neoforge-1.3.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/item-borders/files/8308367"
+  },
+  {
+   "name": "Item Collectors",
+   "file": "itemcollectors-1.1.12a-neoforge-mc26.1.jar",
+   "side": "both",
+   "sha1": "9a1ca25f2cf5cb4ac5ab10035298e0a0f5aa6286",
+   "size": 105252,
+   "url": "https://edge.forgecdn.net/files/8393/515/itemcollectors-1.1.12a-neoforge-mc26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/item-collectors/files/8393515"
+  },
+  {
+   "name": "Item Highlighter [Neo/Forge]",
+   "file": "Highlighter-26.1.2-neoforge-1.2.1.jar",
+   "side": "client",
+   "sha1": "706e90f6a9be49edacd8806280a9a17c816f6307",
+   "size": 29765,
+   "url": "https://edge.forgecdn.net/files/8308/358/Highlighter-26.1.2-neoforge-1.2.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/item-highlighter/files/8308358"
+  },
+  {
+   "name": "Jade 🔍",
+   "file": "Jade-mc26.1-NeoForge-26.1.12.jar",
+   "side": "both",
+   "sha1": "dd6ed0c46f3a7291046c4582a5a67d1715196427",
+   "size": 1028720,
+   "url": "https://edge.forgecdn.net/files/9156/414/Jade-mc26.1-NeoForge-26.1.12.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/jade/files/9156414"
+  },
+  {
+   "name": "JamLib",
+   "file": "jamlib-neoforge-2.3.3-26.1.x.jar",
+   "side": "both",
+   "sha1": "d4da63042862acadc34c798c3d420177f94e4202",
+   "size": 270356,
+   "url": "https://edge.forgecdn.net/files/9633/217/jamlib-neoforge-2.3.3-26.1.x.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/jamlib/files/9633217"
+  },
+  {
+   "name": "JAWR: Forbidden Magic",
+   "file": "witchery_forbidden_magic-0.6.2-mc26.1.2.jar",
+   "side": "both",
+   "sha1": "234af673f0eaed56955c27568d7c9c0be2effea9",
+   "size": 1004424,
+   "url": "https://edge.forgecdn.net/files/10184/955/witchery_forbidden_magic-0.6.2-mc26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/jawr-forbidden-magic/files/10184955"
+  },
+  {
+   "name": "JourneyMap",
+   "file": "journeymap-neoforge-26.1.2-6.0.12.jar",
+   "side": "both",
+   "sha1": "9ba153917e906d668e7a04d954504c63dc9fc1ea",
+   "size": 4398701,
+   "url": "https://edge.forgecdn.net/files/10140/873/journeymap-neoforge-26.1.2-6.0.12.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/journeymap/files/10140873"
+  },
+  {
+   "name": "Jump Over Fences",
+   "file": "jumpoverfences-neoforge-26.1.2-1.7.0.jar",
+   "side": "client",
+   "sha1": "ca855b9edcd18b823def8e6e59c6d9fade1bf784",
+   "size": 24777,
+   "url": "https://edge.forgecdn.net/files/8647/741/jumpoverfences-neoforge-26.1.2-1.7.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/jump-over-fences-forge/files/8647741"
+  },
+  {
+   "name": "Jumpy Boats",
+   "file": "jumpboat-26.1.2-1.0.6.jar",
+   "side": "both",
+   "sha1": "cb7e7f0d9042ee4536e800451859f6a081aad147",
+   "size": 6462,
+   "url": "https://edge.forgecdn.net/files/7931/619/jumpboat-26.1.2-1.0.6.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/jumpy-boats/files/7931619"
+  },
+  {
+   "name": "Jupiter",
+   "file": "jupiter-2.4.3-26.1.2-universal.jar",
+   "side": "both",
+   "sha1": "6d867314e34a27607027f0db9f2e326dd13514b7",
+   "size": 275258,
+   "url": "https://edge.forgecdn.net/files/8621/734/jupiter-2.4.3-26.1.2-universal.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/jupiter/files/8621734"
+  },
+  {
+   "name": "Just Another Witchery Remake",
+   "file": "witchery-0.6.3-mc26.1.2.jar",
+   "side": "both",
+   "sha1": "aaf8bc14041ea6b91c2ca75e2a32de98753ca5ca",
+   "size": 13648901,
+   "url": "https://edge.forgecdn.net/files/10185/627/witchery-0.6.3-mc26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/just-another-witchery-remake/files/10185627"
+  },
+  {
+   "name": "Just Dire Fuels",
+   "file": "justdirefuels-1.1.0-26.1.jar",
+   "side": "both",
+   "sha1": "5d7f321b5580b1cd6936e3f9e77f0739400bd8a0",
+   "size": 29924,
+   "url": "https://edge.forgecdn.net/files/8506/926/justdirefuels-1.1.0-26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/just-dire-fuels/files/8506926"
+  },
+  {
+   "name": "Just Dire Things",
+   "file": "justdirethings-1.6.11.jar",
+   "side": "both",
+   "sha1": "0a22a97c3096160569a2f7b8cc8174112c45cd60",
+   "size": 2893945,
+   "url": "https://edge.forgecdn.net/files/8251/776/justdirethings-1.6.11.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/just-dire-things/files/8251776"
+  },
+  {
+   "name": "Just Enough Archaeology",
+   "file": "jearchaeology-26.1.2-1.3.0.jar",
+   "side": "both",
+   "sha1": "98ea24b9d7a324c99a6462284b70093b605809bf",
+   "size": 50302,
+   "url": "https://edge.forgecdn.net/files/8525/687/jearchaeology-26.1.2-1.3.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/just-enough-archaeology/files/8525687"
+  },
+  {
+   "name": "Just Enough Breeding (JEBr)",
+   "file": "justenoughbreeding-neoforge-26.1-3.4.1.jar",
+   "side": "both",
+   "sha1": "e130598cb5f505db427766732e4c989e2998e803",
+   "size": 629351,
+   "url": "https://edge.forgecdn.net/files/9115/717/justenoughbreeding-neoforge-26.1-3.4.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/justenoughbreeding/files/9115717"
+  },
+  {
+   "name": "Just Enough Items (JEI)",
+   "file": "jei-26.1.2-neoforge-29.54.0.123.jar",
+   "side": "both",
+   "sha1": "da81b6927bed70f9dd589d4bfce0edb550f74ca9",
+   "size": 7102428,
+   "url": "https://edge.forgecdn.net/files/9751/901/jei-26.1.2-neoforge-29.54.0.123.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/jei/files/9751901"
+  },
+  {
+   "name": "Just Enough Mekanism Multiblocks Version Locked",
+   "file": "JustEnoughMekanismMultiblocks-26.1.2-6.5-port5-atm11-0.9.0.jar",
+   "side": "both",
+   "sha1": "2cc21b506efc4a9eee8b14444d6c06408de52aeb",
+   "size": 152209,
+   "url": "https://edge.forgecdn.net/files/9169/608/JustEnoughMekanismMultiblocks-26.1.2-6.5-port5-atm11-0.9.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/just-enough-mekanism-multiblocks-unofficial-atm11/files/9169608"
+  },
+  {
+   "name": "Just Enough Professions (JEP)",
+   "file": "JustEnoughProfessions-neoforge-26.1.2-11.0.2.jar",
+   "side": "client",
+   "sha1": "99d1307e6f5f305c1710249ff906df7535902721",
+   "size": 25420,
+   "url": "https://edge.forgecdn.net/files/7966/706/JustEnoughProfessions-neoforge-26.1.2-11.0.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/just-enough-professions-jep/files/7966706"
+  },
+  {
+   "name": "Just Enough Recipe Sharing (JERS)",
+   "file": "justenoughrecipesharing-neoforge-26.1.2-1.1.3.jar",
+   "side": "both",
+   "sha1": "9685431573809ce6251d3df64ebc0b7c1a07ca96",
+   "size": 69613,
+   "url": "https://edge.forgecdn.net/files/9433/811/justenoughrecipesharing-neoforge-26.1.2-1.1.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/just-enough-recipe-sharing/files/9433811"
+  },
+  {
+   "name": "Just Enough Resources (JER)",
+   "file": "JustEnoughResources-NeoForge-26.1.2-1.10.1.56.jar",
+   "side": "client",
+   "sha1": "be373d66335c828960596c33a097d0af2738fe2e",
+   "size": 290608,
+   "url": "https://edge.forgecdn.net/files/9311/668/JustEnoughResources-NeoForge-26.1.2-1.10.1.56.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer/files/9311668"
+  },
+  {
+   "name": "Just Zoom",
+   "file": "justzoom_neoforge_3.1.0_MC_26.1.2.jar",
+   "side": "client",
+   "sha1": "9040c7c4dda429bb33b6ae576484081fae278ef4",
+   "size": 161893,
+   "url": "https://edge.forgecdn.net/files/9325/562/justzoom_neoforge_3.1.0_MC_26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/just-zoom/files/9325562"
+  },
+  {
+   "name": "KeyBind Bundles",
+   "file": "keybindbundles-2.1.1.jar",
+   "side": "client",
+   "sha1": "999eb15bf9147bea64162307e1011fadc09e538b",
+   "size": 98923,
+   "url": "https://edge.forgecdn.net/files/9426/935/keybindbundles-2.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/keybind-bundles/files/9426935"
+  },
+  {
+   "name": "KeybindsPurger",
+   "file": "KeybindsPurger-1.4.0-neoforge-26.1.2.jar",
+   "side": "client",
+   "sha1": "e99059cef9465edad6faac2638e40a0e3971525e",
+   "size": 40095,
+   "url": "https://edge.forgecdn.net/files/8432/717/KeybindsPurger-1.4.0-neoforge-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/keybindspurger/files/8432717"
+  },
+  {
+   "name": "Konkrete",
+   "file": "konkrete_neoforge_1.10.1_MC_26.1.1.jar",
+   "side": "both",
+   "sha1": "9d7c67fbb015296236dcc56816ae604815721379",
+   "size": 612182,
+   "url": "https://edge.forgecdn.net/files/7891/762/konkrete_neoforge_1.10.1_MC_26.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/konkrete/files/7891762"
+  },
+  {
+   "name": "Kotlin for Forge",
+   "file": "kotlinforforge-6.6.0-all.jar",
+   "side": "both",
+   "sha1": "96ed834b627e3957f27b78627d16c5f88fc6aa73",
+   "size": 7305822,
+   "url": "https://edge.forgecdn.net/files/10182/188/kotlinforforge-6.6.0-all.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge/files/10182188"
+  },
+  {
+   "name": "KotlinLangForge",
+   "file": "KotlinLangForge-2.20.2-k2.5.0-3.1-neoforge.jar",
+   "side": "both",
+   "sha1": "2c761024256ebdc4423da3c6d74da449294577ae",
+   "size": 8429876,
+   "url": "https://edge.forgecdn.net/files/10146/579/KotlinLangForge-2.20.2-k2.5.0-3.1-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/kotlinlangforge/files/10146579"
+  },
+  {
+   "name": "Laser Bridges & Doors [Fabric/Forge/NeoForge]",
+   "file": "laserbridges-26.1.2-neoforge-6.3.jar",
+   "side": "both",
+   "sha1": "aca31005cc24b7bcfb89130d4786226dea49e647",
+   "size": 212233,
+   "url": "https://edge.forgecdn.net/files/9384/580/laserbridges-26.1.2-neoforge-6.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/laser-bridges-doors/files/9384580"
+  },
+  {
+   "name": "LaserIO",
+   "file": "laserio-1.10.2.jar",
+   "side": "both",
+   "sha1": "3fbb3465278a30ac8fd5534451e2d95d54f79888",
+   "size": 1283962,
+   "url": "https://edge.forgecdn.net/files/8030/110/laserio-1.10.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/laserio/files/8030110"
+  },
+  {
+   "name": "LibTooltips",
+   "file": "libtooltips-4.0-NEOFORGE-26.1.2.jar",
+   "side": "both",
+   "sha1": "8cde426ba72afd11098f9b86481788f33a4090cd",
+   "size": 98909,
+   "url": "https://edge.forgecdn.net/files/10224/999/libtooltips-4.0-NEOFORGE-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/libtooltips/files/10224999"
+  },
+  {
+   "name": "LimaCore",
+   "file": "limacore-26.1.2-2.13.0.jar",
+   "side": "both",
+   "sha1": "3cb7cac980ce94bd84d23d64529e64d17fbfe5ec",
+   "size": 550402,
+   "url": "https://edge.forgecdn.net/files/10314/262/limacore-26.1.2-2.13.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/limacore/files/10314262"
+  },
+  {
+   "name": "Lithostitched",
+   "file": "lithostitched-1.8.1-neoforge-26.1.jar",
+   "side": "both",
+   "sha1": "d75234f094b08e0d11a4ac6ade43f01c33a659a9",
+   "size": 1069275,
+   "url": "https://edge.forgecdn.net/files/9170/254/lithostitched-1.8.1-neoforge-26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/lithostitched/files/9170254"
+  },
+  {
+   "name": "Loot Integrations",
+   "file": "lootintegrations-26.1-4.9.jar",
+   "side": "server",
+   "sha1": "b6856e8f71d6ec5848fe2861c479b0522b735f83",
+   "size": 38660,
+   "url": "https://edge.forgecdn.net/files/9593/878/lootintegrations-26.1-4.9.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/loot-integrations/files/9593878"
+  },
+  {
+   "name": "Loot Integrations: ChoiceTheorem's Overhauled Village & Immersive Structures",
+   "file": "lootintegrations_ctov-1.6.jar",
+   "side": "server",
+   "sha1": "72a941618b0296597c238fc9d3397a9e21b98c1c",
+   "size": 4839,
+   "url": "https://edge.forgecdn.net/files/8922/88/lootintegrations_ctov-1.6.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/loot-integrations-choicetheorems-overhauled/files/8922088"
+  },
+  {
+   "name": "Lootr (Forge & NeoForge)",
+   "file": "lootr-neoforge-26.1.2-1.23.38.123.jar",
+   "side": "both",
+   "sha1": "ac88bb101870900189beefa3d6b18be36bdef423",
+   "size": 1514826,
+   "url": "https://edge.forgecdn.net/files/8977/39/lootr-neoforge-26.1.2-1.23.38.123.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/lootr/files/8977039"
+  },
+  {
+   "name": "LTX Industries",
+   "file": "ltxi-26.1.2-2.7.0.jar",
+   "side": "both",
+   "sha1": "6f84d7afe3e8f01f01e9e7613eb3c250d8477206",
+   "size": 3074820,
+   "url": "https://edge.forgecdn.net/files/10315/390/ltxi-26.1.2-2.7.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/ltx-industries/files/10315390"
+  },
+  {
+   "name": "Macaw's Furniture",
+   "file": "mcw-furniture-3.4.2-mc26.1neoforge.jar",
+   "side": "both",
+   "sha1": "284997aa5653c4179e5fbe08812a958dfcb5d652",
+   "size": 2271355,
+   "url": "https://edge.forgecdn.net/files/7809/936/mcw-furniture-3.4.2-mc26.1neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/macaws-furniture/files/7809936"
+  },
+  {
+   "name": "Magnum Torch",
+   "file": "MagnumTorch-v26.1.0-mc26.1.x-NeoForge.jar",
+   "side": "both",
+   "sha1": "a4497bf580b5738a1758c5891926416eca7e864d",
+   "size": 94503,
+   "url": "https://edge.forgecdn.net/files/8004/736/MagnumTorch-v26.1.0-mc26.1.x-NeoForge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/magnum-torch/files/8004736"
+  },
+  {
+   "name": "Mahou Tsukai",
+   "file": "mahoutsukai-26.1.2-v1.36.38.jar",
+   "side": "both",
+   "sha1": "c9fe2da3e9e6f1a04466c143108e5c04a280755b",
+   "size": 5656122,
+   "url": "https://edge.forgecdn.net/files/10126/557/mahoutsukai-26.1.2-v1.36.38.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mahou-tsukai/files/10126557"
+  },
+  {
+   "name": "Max Health Fix",
+   "file": "MaxHealthFix-neoforge-MC26.1.2-26.1.2.3.jar",
+   "side": "both",
+   "sha1": "4d33d7845333872ea67f46759522fc0f32e7af17",
+   "size": 18315,
+   "url": "https://edge.forgecdn.net/files/8269/733/MaxHealthFix-neoforge-MC26.1.2-26.1.2.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/max-health-fix/files/8269733"
+  },
+  {
+   "name": "McJtyLib",
+   "file": "mcjtylib-26.1.2-10.0.4.jar",
+   "side": "both",
+   "sha1": "659d3b24c36b0c290b6a0543b4fec36d60f85183",
+   "size": 723108,
+   "url": "https://edge.forgecdn.net/files/9752/903/mcjtylib-26.1.2-10.0.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mcjtylib/files/9752903"
+  },
+  {
+   "name": "ME Infinity Cell",
+   "file": "meinfinitycell-26.1-1.1.0.jar",
+   "side": "both",
+   "sha1": "ab2efc28744eb78f7f0238135e33ff2bf831b8c9",
+   "size": 41268,
+   "url": "https://edge.forgecdn.net/files/9604/711/meinfinitycell-26.1-1.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/me-infinity-cell/files/9604711"
+  },
+  {
+   "name": "ME Requester",
+   "file": "merequester-neoforge-26.1.2-1.5.2.jar",
+   "side": "both",
+   "sha1": "7ed0f6cd851e13e8a3aa5c0b2c2f8f81f164db5c",
+   "size": 187542,
+   "url": "https://edge.forgecdn.net/files/9714/194/merequester-neoforge-26.1.2-1.5.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/merequester/files/9714194"
+  },
+  {
+   "name": "Mekanism: Generators Version Locked",
+   "file": "MekanismGenerators-Version-Locked-26.1.2-1.0.jar",
+   "side": "both",
+   "sha1": "98d04c9e4465e80d8e4fcc650d49a8719b4592e2",
+   "size": 3001588,
+   "url": "https://edge.forgecdn.net/files/8991/759/MekanismGenerators-Version-Locked-26.1.2-1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mekanism-generators-version-locked/files/8991759"
+  },
+  {
+   "name": "Mekanism: Version Locked",
+   "file": "Mekanism-Version-Locked-26.1.2-2.11.jar",
+   "side": "both",
+   "sha1": "678485aeedbfd3007d3a93e1720c831c480a95dc",
+   "size": 25891905,
+   "url": "https://edge.forgecdn.net/files/9267/959/Mekanism-Version-Locked-26.1.2-2.11.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mekanism-version-locked/files/9267959"
+  },
+  {
+   "name": "Melody",
+   "file": "melody_neoforge_1.0.16_MC_26.1.1.jar",
+   "side": "both",
+   "sha1": "293746acacd4bab10a429d157f248116872b2b5c",
+   "size": 47054,
+   "url": "https://edge.forgecdn.net/files/7875/755/melody_neoforge_1.0.16_MC_26.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/melody/files/7875755"
+  },
+  {
+   "name": "MES - Moog's End Structures",
+   "file": "MoogsEndStructures-universal-1.21-2.2.1.jar",
+   "side": "server",
+   "sha1": "add5fd8b7d9ddcbf37b3cdc84c818b198843beb7",
+   "size": 3362389,
+   "url": "https://edge.forgecdn.net/files/10171/327/MoogsEndStructures-universal-1.21-2.2.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/moogs-end-structures/files/10171327"
+  },
+  {
+   "name": "MezzConfig",
+   "file": "mezz_config-26.1.2-neoforge-0.7.4-standalone.jar",
+   "side": "both",
+   "sha1": "e0ea2ed6b57d8af4c3767522811cf0c8e3f7420c",
+   "size": 347863,
+   "url": "https://edge.forgecdn.net/files/10304/558/mezz_config-26.1.2-neoforge-0.7.4-standalone.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mezzconfig/files/10304558"
+  },
+  {
+   "name": "MezzConfigGUI",
+   "file": "mezz_config_gui-26.1.2-neoforge-mc26.1.2-0.8.1.jar",
+   "side": "both",
+   "sha1": "8c5d8b76c8bccd0db90e3c025e2c466fc3920322",
+   "size": 871513,
+   "url": "https://edge.forgecdn.net/files/9700/426/mezz_config_gui-26.1.2-neoforge-mc26.1.2-0.8.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mezzconfiggui/files/9700426"
+  },
+  {
+   "name": "MNS - Moog's Nether Structures",
+   "file": "MoogsNetherStructures-universal-1.21-3.2.1.jar",
+   "side": "server",
+   "sha1": "32c386788f921117cd5a5683248350ed78b0384b",
+   "size": 5048648,
+   "url": "https://edge.forgecdn.net/files/10217/180/MoogsNetherStructures-universal-1.21-3.2.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mns-moogs-nether-structures/files/10217180"
+  },
+  {
+   "name": "ModernFix",
+   "file": "modernfix-neoforge-5.27.27-mc26.1.2.jar",
+   "side": "both",
+   "sha1": "e224f563c793230efda088367d4ec63bb2fc882e",
+   "size": 529390,
+   "url": "https://edge.forgecdn.net/files/9467/433/modernfix-neoforge-5.27.27-mc26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/modernfix/files/9467433"
+  },
+  {
+   "name": "Modified Biome Source",
+   "file": "modifiedbiomesource-neoforge-0.0.6-26.1.jar",
+   "side": "server",
+   "sha1": "e55dfa36cb26efa169974b5f86d1270d355c108b",
+   "size": 567567,
+   "url": "https://edge.forgecdn.net/files/10169/449/modifiedbiomesource-neoforge-0.0.6-26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/modifiedbiomesource/files/10169449"
+  },
+  {
+   "name": "Modonomicon",
+   "file": "modonomicon-26.1.2-neoforge-2.25.0.jar",
+   "side": "both",
+   "sha1": "a15fafe1477b4eee72eb961e23578e46d50df27d",
+   "size": 3558788,
+   "url": "https://edge.forgecdn.net/files/10120/571/modonomicon-26.1.2-neoforge-2.25.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/modonomicon/files/10120571"
+  },
+  {
+   "name": "Modular Drones",
+   "file": "drones-neoforge-26.1.2-1.3.2.jar",
+   "side": "both",
+   "sha1": "faea0c4ff4f056f87b71fbfb9e55ed963840230c",
+   "size": 674574,
+   "url": "https://edge.forgecdn.net/files/8319/522/drones-neoforge-26.1.2-1.3.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/modular-drones/files/8319522"
+  },
+  {
+   "name": "Modular Force Field Systems (MFFS)",
+   "file": "mffs-5.8.39.jar",
+   "side": "both",
+   "sha1": "8dd0e01003c564e9eace094cfb38bc7e7eeeeb26",
+   "size": 3123186,
+   "url": "https://edge.forgecdn.net/files/8886/302/mffs-5.8.39.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mffs/files/8886302"
+  },
+  {
+   "name": "Moog's Structure Lib (moogs_structures)",
+   "file": "MoogsStructureLib-neoforge-26.1.2-4.1.1.jar",
+   "side": "server",
+   "sha1": "3feccc61674afbeda5a5aead2e28733df5ae7fa9",
+   "size": 1185192,
+   "url": "https://edge.forgecdn.net/files/10171/695/MoogsStructureLib-neoforge-26.1.2-4.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/moogs-structure-lib/files/10171695"
+  },
+  {
+   "name": "Moonlight Lib",
+   "file": "moonlight-26.1.2-4.4.5-neoforge.jar",
+   "side": "both",
+   "sha1": "55e91660558f9f9a44f9d00accfeb2b478014c4f",
+   "size": 2249046,
+   "url": "https://edge.forgecdn.net/files/10258/815/moonlight-26.1.2-4.4.5-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/selene/files/10258815"
+  },
+  {
+   "name": "More Dragon Eggs",
+   "file": "moredragoneggs-6.0.jar",
+   "side": "both",
+   "sha1": "348320883ab92a9c7a56ae9cd51314e60188d7ef",
+   "size": 6274,
+   "url": "https://edge.forgecdn.net/files/7945/781/moredragoneggs-6.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/more-dragon-eggs/files/7945781"
+  },
+  {
+   "name": "MoreCulling",
+   "file": "moreculling-neoforge-26.1.2-1.7.4.jar",
+   "side": "client",
+   "sha1": "b1060a3fd35da959ef7af3c936ba5fa1df780e8f",
+   "size": 353843,
+   "url": "https://edge.forgecdn.net/files/9398/847/moreculling-neoforge-26.1.2-1.7.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/moreculling/files/9398847"
+  },
+  {
+   "name": "Mouse Tweaks",
+   "file": "MouseTweaks-neoforge-mc26.1-2.31.jar",
+   "side": "client",
+   "sha1": "e171c7b91ab9ab3b0f7b63aa5b0337f578588b5c",
+   "size": 74445,
+   "url": "https://edge.forgecdn.net/files/7840/778/MouseTweaks-neoforge-mc26.1-2.31.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks/files/7840778"
+  },
+  {
+   "name": "MSS - Moog's Soaring Structures",
+   "file": "MoogsSoaringStructures-universal-1.21-2.3.1.jar",
+   "side": "server",
+   "sha1": "4f36782548d2337466e42c7bce33d220206eccb6",
+   "size": 5073317,
+   "url": "https://edge.forgecdn.net/files/10171/328/MoogsSoaringStructures-universal-1.21-2.3.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mss-moogs-soaring-structures/files/10171328"
+  },
+  {
+   "name": "MTR - Moog's Temples Reimagined",
+   "file": "MoogsTemplesReimagined-universal-1.21-2.1.1.jar",
+   "side": "server",
+   "sha1": "bad31ba1622a2ec1363152f304c3a52e63f335b8",
+   "size": 1785905,
+   "url": "https://edge.forgecdn.net/files/10171/323/MoogsTemplesReimagined-universal-1.21-2.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mtr-moogs-temples-reimagined/files/10171323"
+  },
+  {
+   "name": "Mutant Monsters",
+   "file": "mutantmonsters-v26.1.4-mc26.1.x-neoforge.jar",
+   "side": "both",
+   "sha1": "eeae3e4dfc20319916ae1a0a54bd4fd030ebd815",
+   "size": 1368353,
+   "url": "https://edge.forgecdn.net/files/10073/629/mutantmonsters-v26.1.4-mc26.1.x-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mutant-monsters/files/10073629"
+  },
+  {
+   "name": "MVS - Moog's Voyager Structures",
+   "file": "MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+   "side": "server",
+   "sha1": "95c33c5f4f0463031beba5aa810fd330126a7bd9",
+   "size": 2346700,
+   "url": "https://edge.forgecdn.net/files/10171/333/MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/moogs-voyager-structures/files/10171333"
+  },
+  {
+   "name": "Mystical Agradditions",
+   "file": "MysticalAgradditions-26.1.2-9.0.5.jar",
+   "side": "both",
+   "sha1": "cc9f4fcbe97fd14d2fad7fc5bc851e59cae3c3b2",
+   "size": 336611,
+   "url": "https://edge.forgecdn.net/files/10129/665/MysticalAgradditions-26.1.2-9.0.5.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mystical-agradditions/files/10129665"
+  },
+  {
+   "name": "Mystical Agriculture",
+   "file": "MysticalAgriculture-26.1.2-9.0.12.jar",
+   "side": "both",
+   "sha1": "06f9feb73c031ddda18ab3e20ebedc1e6184a2e7",
+   "size": 2490669,
+   "url": "https://edge.forgecdn.net/files/10120/402/MysticalAgriculture-26.1.2-9.0.12.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mystical-agriculture/files/10120402"
+  },
+  {
+   "name": "Mystical Automation",
+   "file": "MysticalAutomation-26.1.2-2.0.8.jar",
+   "side": "both",
+   "sha1": "84efdfaa2a827315bc88aa5975f718b8c87defa5",
+   "size": 285721,
+   "url": "https://edge.forgecdn.net/files/9455/13/MysticalAutomation-26.1.2-2.0.8.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mystical-automation/files/9455013"
+  },
+  {
+   "name": "Mystical Customization",
+   "file": "MysticalCustomization-26.1.2-7.0.0.jar",
+   "side": "both",
+   "sha1": "9879e1d42e1bd0445cfc6e6f31a7e8cfea8c3699",
+   "size": 49473,
+   "url": "https://edge.forgecdn.net/files/8078/687/MysticalCustomization-26.1.2-7.0.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/mystical-customization/files/8078687"
+  },
+  {
+   "name": "Nanite Library",
+   "file": "nanite-library-neoforge-26.1.2.7.jar",
+   "side": "both",
+   "sha1": "10a70d2d6ee611c49009999a4df90b70e2591628",
+   "size": 131423,
+   "url": "https://edge.forgecdn.net/files/8989/885/nanite-library-neoforge-26.1.2.7.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/nanite-library/files/8989885"
+  },
+  {
+   "name": "Natural Sizes (Mob Scale Randomizer)",
+   "file": "naturalsizes-1.2-neoforge-26.1.2.jar",
+   "side": "both",
+   "sha1": "3a30b0cfcb900ed63361dcf74f2875038fb2a969",
+   "size": 6493,
+   "url": "https://edge.forgecdn.net/files/8903/712/naturalsizes-1.2-neoforge-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/natural-sizes/files/8903712"
+  },
+  {
+   "name": "Nature's Compass",
+   "file": "NaturesCompass-26.1-3.3.0-neoforge.jar",
+   "side": "both",
+   "sha1": "012493d8d90a14ff00f6d680af2ff2d5160c4930",
+   "size": 225441,
+   "url": "https://edge.forgecdn.net/files/7808/597/NaturesCompass-26.1-3.3.0-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/natures-compass/files/7808597"
+  },
+  {
+   "name": "Nautec 2",
+   "file": "nautec-26.1.2-NeoForge-2.0.34.jar",
+   "side": "both",
+   "sha1": "6f704f73274151916c0e1f074b48f16300ae7062",
+   "size": 5958237,
+   "url": "https://edge.forgecdn.net/files/10312/584/nautec-26.1.2-NeoForge-2.0.34.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/nautec-2/files/10312584"
+  },
+  {
+   "name": "Neat",
+   "file": "Neat-26.1.2-48-NEOFORGE.jar",
+   "side": "client",
+   "sha1": "b49c06511ddd7a20d39a78f4c88a93f1c54184b7",
+   "size": 117232,
+   "url": "https://edge.forgecdn.net/files/8281/757/Neat-26.1.2-48-NEOFORGE.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/neat/files/8281757"
+  },
+  {
+   "name": "Neo Vitae",
+   "file": "neovitae-26.1.2-1.1.55.jar",
+   "side": "both",
+   "sha1": "8c9bb93ff4ee6a6310bfb8c356f3c917d18e7d20",
+   "size": 13570974,
+   "url": "https://edge.forgecdn.net/files/10025/661/neovitae-26.1.2-1.1.55.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/neovitae/files/10025661"
+  },
+  {
+   "name": "NeoSync",
+   "file": "NeoSync-26.1.2-1.7.9.jar",
+   "side": "both",
+   "sha1": "edffe167fdee706d2033f47ea26b2b7ea11059c2",
+   "size": 546921,
+   "url": "https://edge.forgecdn.net/files/10292/419/NeoSync-26.1.2-1.7.9.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/neosync/files/10292419"
+  },
+  {
+   "name": "NetherPortalFix",
+   "file": "netherportalfix-neoforge-26.1-26.1.0.1.jar",
+   "side": "server",
+   "sha1": "2d544163ed3bafe207a8b5cdf03e9d5bc0d30f5f",
+   "size": 212898,
+   "url": "https://edge.forgecdn.net/files/7812/877/netherportalfix-neoforge-26.1-26.1.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/netherportalfix/files/7812877"
+  },
+  {
+   "name": "Network Tool Plus",
+   "file": "network_tool_plus-26.1.3.jar",
+   "side": "both",
+   "sha1": "70897a1d676a6a3c6e6ac9ce575195cbfd9fdb07",
+   "size": 61103,
+   "url": "https://edge.forgecdn.net/files/8751/220/network_tool_plus-26.1.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/network-tool-plus/files/8751220"
+  },
+  {
+   "name": "NoMoreCraters",
+   "file": "nomorecraters-1.0.0.jar",
+   "side": "both",
+   "sha1": "2c321a46fe5daabed231fe81cf8be044795e7fa3",
+   "size": 6235,
+   "url": "https://edge.forgecdn.net/files/8048/925/nomorecraters-1.0.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/nomorecraters/files/8048925"
+  },
+  {
+   "name": "Not Enough Recipe Book [NERB]",
+   "file": "nerb-neoforge-0.6.2-26.1.2.jar",
+   "side": "both",
+   "sha1": "a0a82e3533f2541a36fb600168a4ecbe9d7c6a80",
+   "size": 40421,
+   "url": "https://edge.forgecdn.net/files/9563/465/nerb-neoforge-0.6.2-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/notenoughrecipebook/files/9563465"
+  },
+  {
+   "name": "Nullscape",
+   "file": "Nullscape_26.1.2_v1.2.20.jar",
+   "side": "both",
+   "sha1": "a03b0ca25523b1fd9366b26d27c4e82298dca62c",
+   "size": 346778,
+   "url": "https://edge.forgecdn.net/files/8394/599/Nullscape_26.1.2_v1.2.20.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/nullscape/files/8394599"
+  },
+  {
+   "name": "Nutritional",
+   "file": "nutritional-26.1.2-1.3.1.jar",
+   "side": "both",
+   "sha1": "7a6b9b2cc8e9a902be5970ace5e4235985e613bc",
+   "size": 429823,
+   "url": "https://edge.forgecdn.net/files/10292/583/nutritional-26.1.2-1.3.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/nutritional/files/10292583"
+  },
+  {
+   "name": "Nyctography",
+   "file": "Nyctography-neoforge-MC26.1.2-26.1.2.3.jar",
+   "side": "both",
+   "sha1": "be0038be4038fa39ddd40ea81409bac84347d180",
+   "size": 55792,
+   "url": "https://edge.forgecdn.net/files/8269/775/Nyctography-neoforge-MC26.1.2-26.1.2.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/nyctography/files/8269775"
+  },
+  {
+   "name": "Occult Cooking",
+   "file": "occultcooking-2.0.0.jar",
+   "side": "both",
+   "sha1": "af37b5a0a822c440da8b8b59d17ab1fe59cfea72",
+   "size": 118400,
+   "url": "https://edge.forgecdn.net/files/8549/699/occultcooking-2.0.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/occult-cooking/files/8549699"
+  },
+  {
+   "name": "Occulted Jars",
+   "file": "occultedjars-26.1.2-1.1.0.jar",
+   "side": "both",
+   "sha1": "c5e3e786d9dd7a2faf1c41477297d3299f6e19b3",
+   "size": 48759,
+   "url": "https://edge.forgecdn.net/files/9792/111/occultedjars-26.1.2-1.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/occulted-jars/files/9792111"
+  },
+  {
+   "name": "Occultism",
+   "file": "occultism-26.1.2-neoforge-1.268.1.jar",
+   "side": "both",
+   "sha1": "3a2d120131de01fbb64b4ba52e8130d89285f652",
+   "size": 9273714,
+   "url": "https://edge.forgecdn.net/files/10302/953/occultism-26.1.2-neoforge-1.268.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/occultism/files/10302953"
+  },
+  {
+   "name": "Oh The Trees You'll Grow",
+   "file": "ohthetreesyoullgrow-neoforge-26.1.2-10.1.5.jar",
+   "side": "both",
+   "sha1": "2b68df09e3405824c29c7e2b1f86e74cfcf82208",
+   "size": 154947,
+   "url": "https://edge.forgecdn.net/files/9467/839/ohthetreesyoullgrow-neoforge-26.1.2-10.1.5.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/oh-the-trees-youll-grow/files/9467839"
+  },
+  {
+   "name": "OpenBlocks Elevator",
+   "file": "elevatorid-neoforge-26.1.2-1.16.4.jar",
+   "side": "both",
+   "sha1": "71c5bcd2b56b95203f187ff49e1852cdb2e630b3",
+   "size": 193434,
+   "url": "https://edge.forgecdn.net/files/9738/49/elevatorid-neoforge-26.1.2-1.16.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator/files/9738049"
+  },
+  {
+   "name": "Oracle Index",
+   "file": "oracle_index-neoforge-2.0.1.jar",
+   "side": "client",
+   "sha1": "8e419eab72d8e251449f7e7b30f1e6ca3cb8c288",
+   "size": 29672208,
+   "url": "https://edge.forgecdn.net/files/9506/812/oracle_index-neoforge-2.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/oracle-index/files/9506812"
+  },
+  {
+   "name": "Overflowing Bars",
+   "file": "OverflowingBars-v26.1.0-mc26.1.x-NeoForge.jar",
+   "side": "client",
+   "sha1": "e28372a3b27330ca553f5ed64bbff3b28bb5446d",
+   "size": 86474,
+   "url": "https://edge.forgecdn.net/files/8004/645/OverflowingBars-v26.1.0-mc26.1.x-NeoForge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/overflowing-bars/files/8004645"
+  },
+  {
+   "name": "Overloaded Armor Bar",
+   "file": "overloadedarmorbar-neoforge-26.1-0.jar",
+   "side": "client",
+   "sha1": "9a14d423d3afb666cf51172c826e81b5fd22b653",
+   "size": 20189,
+   "url": "https://edge.forgecdn.net/files/7829/609/overloadedarmorbar-neoforge-26.1-0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/overloaded-armor-bar/files/7829609"
+  },
+  {
+   "name": "Pantry for Blockheads",
+   "file": "pantryforblockheads-neoforge-26.1.2-26.1.2.8.jar",
+   "side": "both",
+   "sha1": "c541915796fef63593e5f7d6983b0e7a544416ff",
+   "size": 557169,
+   "url": "https://edge.forgecdn.net/files/8645/611/pantryforblockheads-neoforge-26.1.2-26.1.2.8.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/pantry-for-blockheads/files/8645611"
+  },
+  {
+   "name": "Paragliders",
+   "file": "Paraglider-neoforge-26.1.4.jar",
+   "side": "both",
+   "sha1": "f8277027e9f74166300c403cbc9478a79a26e965",
+   "size": 651978,
+   "url": "https://edge.forgecdn.net/files/9840/447/Paraglider-neoforge-26.1.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/paragliders/files/9840447"
+  },
+  {
+   "name": "Patchful",
+   "file": "patchful-26.1.2-1.1.0.jar",
+   "side": "client",
+   "sha1": "6589f663968cd9d168b1a073e737409063ba5dca",
+   "size": 7789,
+   "url": "https://edge.forgecdn.net/files/9164/686/patchful-26.1.2-1.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/patchful/files/9164686"
+  },
+  {
+   "name": "Patchouli",
+   "file": "patchouli-neoforge-26.1-94.jar",
+   "side": "both",
+   "sha1": "725b5cd66eb8a23325b74200bcb45c683bbe872c",
+   "size": 672884,
+   "url": "https://edge.forgecdn.net/files/8404/543/patchouli-neoforge-26.1-94.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/patchouli/files/8404543"
+  },
+  {
+   "name": "Peekaboo!",
+   "file": "peekaboo-1.0.0+26.1.1.jar",
+   "side": "both",
+   "sha1": "f4ca82885da7c965fc6ac36eabef0904acfe50a3",
+   "size": 80558,
+   "url": "https://edge.forgecdn.net/files/7878/307/peekaboo-1.0.0%2b26.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/peekaboo-disguises/files/7878307"
+  },
+  {
+   "name": "Pig Pen Cipher",
+   "file": "PigPen-neoforge-MC26.1.2-26.1.2.4.jar",
+   "side": "both",
+   "sha1": "d2c1258fd4d840388ea55a12f0aec85df83bebb4",
+   "size": 44738,
+   "url": "https://edge.forgecdn.net/files/8269/779/PigPen-neoforge-MC26.1.2-26.1.2.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/pig-pen-cipher/files/8269779"
+  },
+  {
+   "name": "Pipe Graph",
+   "file": "pipe-graph-0.9.1.jar",
+   "side": "both",
+   "sha1": "210daec3a6a4cbe73daf1c279e193cdce06419e9",
+   "size": 1235035,
+   "url": "https://edge.forgecdn.net/files/8200/833/pipe-graph-0.9.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/pipe-graph/files/8200833"
+  },
+  {
+   "name": "Pipez",
+   "file": "pipez-neoforge-1.2.31+26.1.2.jar",
+   "side": "both",
+   "sha1": "3c84fb0a8d7e746f1dc2a6fa738e39f3ec58a575",
+   "size": 455657,
+   "url": "https://edge.forgecdn.net/files/8351/634/pipez-neoforge-1.2.31%2b26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/pipez/files/8351634"
+  },
+  {
+   "name": "Pipez Optimizer",
+   "file": "pipez_optimizer-1.0.1-26.1.2.jar",
+   "side": "both",
+   "sha1": "e08759e54c8c562bb6a0080c5b01cf1585f5ed43",
+   "size": 128955,
+   "url": "https://edge.forgecdn.net/files/9525/383/pipez_optimizer-1.0.1-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/pipez-optimizer/files/9525383"
+  },
+  {
+   "name": "Placebo",
+   "file": "Placebo-26.1.2-10.0.2.jar",
+   "side": "both",
+   "sha1": "1a822d3ea3f16b8f5a44cafb40942df65380b1d2",
+   "size": 363015,
+   "url": "https://edge.forgecdn.net/files/8502/256/Placebo-26.1.2-10.0.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/placebo/files/8502256"
+  },
+  {
+   "name": "Plonk",
+   "file": "plonk-26.1.2-10.0.10-neo.jar",
+   "side": "both",
+   "sha1": "4c8d57969618899ad01a7f182a680245070bcd7d",
+   "size": 165780,
+   "url": "https://edge.forgecdn.net/files/8572/541/plonk-26.1.2-10.0.10-neo.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/plonk/files/8572541"
+  },
+  {
+   "name": "PolyLib",
+   "file": "polylib-neoforge-26.1.2-2.0.11.jar",
+   "side": "both",
+   "sha1": "7edb8d0552d2007c0aeb73b8d91e1bbcfe15413c",
+   "size": 1397122,
+   "url": "https://edge.forgecdn.net/files/8596/523/polylib-neoforge-26.1.2-2.0.11.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/polylib/files/8596523"
+  },
+  {
+   "name": "Potentials",
+   "file": "potentials-neoforge-26.1.2-0.11.2.jar",
+   "side": "both",
+   "sha1": "6e77a0b502a1f1a518cdd735ea878dc556915adf",
+   "size": 108394,
+   "url": "https://edge.forgecdn.net/files/9979/103/potentials-neoforge-26.1.2-0.11.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/potentials/files/9979103"
+  },
+  {
+   "name": "Potions Master",
+   "file": "potionsmaster-26.1.2.122-2.0.3.jar",
+   "side": "both",
+   "sha1": "be545ad237abb1174fb089eb3e3123154c2c6584",
+   "size": 221291,
+   "url": "https://edge.forgecdn.net/files/9500/337/potionsmaster-26.1.2.122-2.0.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/potionsmaster/files/9500337"
+  },
+  {
+   "name": "Powah! (Rearchitected)",
+   "file": "Powah-7.0.4-alpha.jar",
+   "side": "both",
+   "sha1": "be3142e30305d4992d3569d966f42d684d7f54af",
+   "size": 2707967,
+   "url": "https://edge.forgecdn.net/files/8025/339/Powah-7.0.4-alpha.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/powah-rearchitected/files/8025339"
+  },
+  {
+   "name": "Prickle",
+   "file": "PrickleMC-neoforge-MC26.1.2-26.1.2.6.jar",
+   "side": "both",
+   "sha1": "de90da5cefea67e6781e0bc3f3908752368e1dcf",
+   "size": 82327,
+   "url": "https://edge.forgecdn.net/files/8397/189/PrickleMC-neoforge-MC26.1.2-26.1.2.6.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/prickle/files/8397189"
+  },
+  {
+   "name": "Prism [Neo/Forge]",
+   "file": "Prism-26.1.2-neoforge-1.1.1.jar",
+   "side": "client",
+   "sha1": "ab9fa08cef645b3b63f04eda2a7ceb002dae59dd",
+   "size": 61217,
+   "url": "https://edge.forgecdn.net/files/8308/350/Prism-26.1.2-neoforge-1.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/prism-lib/files/8308350"
+  },
+  {
+   "name": "Productive Farming",
+   "file": "productivefarming-26.1.2-0.14.1.jar",
+   "side": "both",
+   "sha1": "1046fc07a66af04d18e8f33fd2e98de52980c8dc",
+   "size": 3887071,
+   "url": "https://edge.forgecdn.net/files/9629/705/productivefarming-26.1.2-0.14.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/productivefarming/files/9629705"
+  },
+  {
+   "name": "Productive Metalworks",
+   "file": "productivemetalworks-26.1.2-1.18.1.jar",
+   "side": "both",
+   "sha1": "18f566fc295253f9ed0b0359189f47c4cdfbca93",
+   "size": 1373869,
+   "url": "https://edge.forgecdn.net/files/9629/687/productivemetalworks-26.1.2-1.18.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/productive-metalworks/files/9629687"
+  },
+  {
+   "name": "Puzzles Lib",
+   "file": "puzzleslib-v26.1.16-mc26.1.x+neoforge.jar",
+   "side": "both",
+   "sha1": "45b246435cdba69afa2312c7fa8c757e212685de",
+   "size": 1077103,
+   "url": "https://edge.forgecdn.net/files/9129/960/puzzleslib-v26.1.16-mc26.1.x%2bneoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/puzzles-lib/files/9129960"
+  },
+  {
+   "name": "Pylons",
+   "file": "pylons-26.1-6.0.1.jar",
+   "side": "both",
+   "sha1": "429b958d32d9be5a2d766281d13fbd9b5bf74e02",
+   "size": 220513,
+   "url": "https://edge.forgecdn.net/files/7963/294/pylons-26.1-6.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/pylons/files/7963294"
+  },
+  {
+   "name": "Railcraft Reborn",
+   "file": "railcraft-reborn-26.1.2-1.4.15.jar",
+   "side": "both",
+   "sha1": "128d28fd40ea8d052acc9c5c8cf1bb20839d435f",
+   "size": 6102214,
+   "url": "https://edge.forgecdn.net/files/10306/839/railcraft-reborn-26.1.2-1.4.15.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/railcraft-reborn/files/10306839"
+  },
+  {
+   "name": "Random Bone Meal Flowers",
+   "file": "randombonemealflowers-26.1.2-5.0.jar",
+   "side": "server",
+   "sha1": "a5aec109577993adeb1d347478111fcd0bfd4e0a",
+   "size": 49373,
+   "url": "https://edge.forgecdn.net/files/9511/428/randombonemealflowers-26.1.2-5.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/random-bone-meal-flowers/files/9511428"
+  },
+  {
+   "name": "Rechiseled",
+   "file": "rechiseled-1.3.0-neoforge-mc26.1.jar",
+   "side": "both",
+   "sha1": "3be803128616e323e52b964b94ae84a27959c115",
+   "size": 13622445,
+   "url": "https://edge.forgecdn.net/files/10296/148/rechiseled-1.3.0-neoforge-mc26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/rechiseled/files/10296148"
+  },
+  {
+   "name": "Rechiseled: Applied Energistics 2",
+   "file": "rechiseledae-1.0.1-neoforge-mc26.1.jar",
+   "side": "both",
+   "sha1": "5b6bf9b7926bfbfa42727f9d7bcd0cd4c179cd60",
+   "size": 923465,
+   "url": "https://edge.forgecdn.net/files/8394/400/rechiseledae-1.0.1-neoforge-mc26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/rechiseled-applied-energistics-2/files/8394400"
+  },
+  {
+   "name": "Recursive AE2 Pattern Provider",
+   "file": "recursiveae2patternprovider-1.1.3.jar",
+   "side": "both",
+   "sha1": "5bcb502e4606548761e66d51b4509672fa9771b3",
+   "size": 110954,
+   "url": "https://edge.forgecdn.net/files/9730/826/recursiveae2patternprovider-1.1.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/recursive-ae2-pattern-provider/files/9730826"
+  },
+  {
+   "name": "Refined Cooking",
+   "file": "refinedcooking-neoforge-26.1.2-7.3.1.jar",
+   "side": "both",
+   "sha1": "12408931b61b660016dd6166069178ce6c1719ae",
+   "size": 273615,
+   "url": "https://edge.forgecdn.net/files/8531/227/refinedcooking-neoforge-26.1.2-7.3.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/refined-cooking/files/8531227"
+  },
+  {
+   "name": "Refined Flow Analytics",
+   "file": "refinedflowanalytics-neoforge-26.1.2-2.0.1.jar",
+   "side": "both",
+   "sha1": "ecc5211f2ce884a607049904a9de4dd343b86ce9",
+   "size": 605617,
+   "url": "https://edge.forgecdn.net/files/9716/242/refinedflowanalytics-neoforge-26.1.2-2.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/refined-flow-analytics/files/9716242"
+  },
+  {
+   "name": "Refined Fluid Substitution",
+   "file": "refinedfluidsubstitution-neoforge-26.1.2-1.0.2.jar",
+   "side": "both",
+   "sha1": "7ccf718d6e32a0c4788c6c922de53f44ab479aca",
+   "size": 50458,
+   "url": "https://edge.forgecdn.net/files/9717/189/refinedfluidsubstitution-neoforge-26.1.2-1.0.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/refined-fluid-substitution/files/9717189"
+  },
+  {
+   "name": "Refined Storage",
+   "file": "refinedstorage-neoforge-3.2.1.jar",
+   "side": "both",
+   "sha1": "1bd09d5e51f82418d8602dec1e8fc6883beb852d",
+   "size": 4538659,
+   "url": "https://edge.forgecdn.net/files/8211/383/refinedstorage-neoforge-3.2.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/refined-storage/files/8211383"
+  },
+  {
+   "name": "Refined Storage - Curios Integration",
+   "file": "refinedstorage-curios-integration-2.0.1.jar",
+   "side": "both",
+   "sha1": "3b01dc65ed8ddcefd8cca27116004497d9d655c6",
+   "size": 10638,
+   "url": "https://edge.forgecdn.net/files/7999/815/refinedstorage-curios-integration-2.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-curios-integration/files/7999815"
+  },
+  {
+   "name": "Refined Storage - JEI Integration",
+   "file": "refinedstorage-jei-integration-neoforge-2.0.1.jar",
+   "side": "both",
+   "sha1": "8f7202d23e98afc79063570a52da30cd5810164a",
+   "size": 59372,
+   "url": "https://edge.forgecdn.net/files/8175/469/refinedstorage-jei-integration-neoforge-2.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-jei-integration/files/8175469"
+  },
+  {
+   "name": "Refined Storage - Quartz Arsenal",
+   "file": "refinedstorage-quartz-arsenal-neoforge-2.0.6.jar",
+   "side": "both",
+   "sha1": "7f0945d127d6b261f7da1a13e337ac6c1a02e28e",
+   "size": 69216,
+   "url": "https://edge.forgecdn.net/files/8175/415/refinedstorage-quartz-arsenal-neoforge-2.0.6.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-quartz-arsenal/files/8175415"
+  },
+  {
+   "name": "Refined Types",
+   "file": "refined-types-26.1.2-1.0.3.jar",
+   "side": "both",
+   "sha1": "87b42aa97915e4cf96712f418f982d60edb3f31a",
+   "size": 612024,
+   "url": "https://edge.forgecdn.net/files/10303/504/refined-types-26.1.2-1.0.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/refined-types/files/10303504"
+  },
+  {
+   "name": "Refined Wireless Upgrades",
+   "file": "refinedwirelessupgrades-neoforge-26.1.2-3.0.2.jar",
+   "side": "both",
+   "sha1": "97ccb9ffbc0296dd7669efae0b7b0ecec9569237",
+   "size": 585746,
+   "url": "https://edge.forgecdn.net/files/9917/920/refinedwirelessupgrades-neoforge-26.1.2-3.0.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/refined-wireless-upgrades/files/9917920"
+  },
+  {
+   "name": "Reliquary Reincarnations",
+   "file": "reliquary-26.1.2-2.0.102.1602.jar",
+   "side": "both",
+   "sha1": "cebd2a6707b965d22283c4491f43d06aef803dc6",
+   "size": 2243221,
+   "url": "https://edge.forgecdn.net/files/9692/547/reliquary-26.1.2-2.0.102.1602.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/reliquary-reincarnations/files/9692547"
+  },
+  {
+   "name": "Repeatable Trial Vaults",
+   "file": "repeatable_trial_vaults-neoforge-26.1.2-1.0.3.jar",
+   "side": "both",
+   "sha1": "cb6e4c02a12f614f3b69bf7b1360d0b63a233d06",
+   "size": 13028,
+   "url": "https://edge.forgecdn.net/files/8444/64/repeatable_trial_vaults-neoforge-26.1.2-1.0.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/repeatable-trial-vaults/files/8444064"
+  },
+  {
+   "name": "Replication",
+   "file": "Replication-26.1.2-1.2.9.jar",
+   "side": "both",
+   "sha1": "5a16951190d37a4859025cf7e5743fc9b2cb0aeb",
+   "size": 843415,
+   "url": "https://edge.forgecdn.net/files/9627/792/Replication-26.1.2-1.2.9.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/replication/files/9627792"
+  },
+  {
+   "name": "Resettable Trial Vaults & Spawners",
+   "file": "resettable_trial_chambers-1.1.0-neoforge-26.1.x.jar",
+   "side": "both",
+   "sha1": "cecc8e0c1a1526a404bffa70d898992e7cc5afce",
+   "size": 195941,
+   "url": "https://edge.forgecdn.net/files/9277/250/resettable_trial_chambers-1.1.0-neoforge-26.1.x.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/resettable-trial-vaults-spawners/files/9277250"
+  },
+  {
+   "name": "Resourceful Config",
+   "file": "ResourcefulConfig-4.0.1.jar",
+   "side": "both",
+   "sha1": "f6ce04cca4601813962a12acbfd571f5286e3b32",
+   "size": 419772,
+   "url": "https://edge.forgecdn.net/files/7872/554/ResourcefulConfig-4.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/resourceful-config/files/7872554"
+  },
+  {
+   "name": "Resourceful Lib",
+   "file": "ResourcefulLib-4.0.2.jar",
+   "side": "both",
+   "sha1": "b7b1ad354cf0e566782da065061882510ea8e0cb",
+   "size": 447199,
+   "url": "https://edge.forgecdn.net/files/9358/32/ResourcefulLib-4.0.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/resourceful-lib/files/9358032"
+  },
+  {
+   "name": "RFTools Base",
+   "file": "rftoolsbase-26.1.2-7.0.4.jar",
+   "side": "both",
+   "sha1": "28a5421d392b31daa12a979b0e4825d58e41ba31",
+   "size": 487625,
+   "url": "https://edge.forgecdn.net/files/10108/430/rftoolsbase-26.1.2-7.0.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/rftools-base/files/10108430"
+  },
+  {
+   "name": "RFTools Builder",
+   "file": "rftoolsbuilder-26.1.2-8.0.3.jar",
+   "side": "both",
+   "sha1": "b20d939d917cacbff11806a238d87e690b371d5a",
+   "size": 1117385,
+   "url": "https://edge.forgecdn.net/files/9969/317/rftoolsbuilder-26.1.2-8.0.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/rftools-builder/files/9969317"
+  },
+  {
+   "name": "RFTools Power",
+   "file": "rftoolspower-26.1.2-8.0.5.jar",
+   "side": "both",
+   "sha1": "bf61dfcd1962d95e93593f195479b0bf42acedf5",
+   "size": 610278,
+   "url": "https://edge.forgecdn.net/files/9769/25/rftoolspower-26.1.2-8.0.5.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/rftools-power/files/9769025"
+  },
+  {
+   "name": "RFTools Utility",
+   "file": "rftoolsutility-26.1.2-8.0.3.jar",
+   "side": "both",
+   "sha1": "82c2757528c72827255c20a292845dd13a9b9165",
+   "size": 1484118,
+   "url": "https://edge.forgecdn.net/files/10009/796/rftoolsutility-26.1.2-8.0.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/rftools-utility/files/10009796"
+  },
+  {
+   "name": "RightClickHarvest",
+   "file": "rightclickharvest-neoforge-4.7.2-26.1.x.jar",
+   "side": "both",
+   "sha1": "139cbd7eb23618c0b748db0122efc1b45693fe57",
+   "size": 280631,
+   "url": "https://edge.forgecdn.net/files/9750/946/rightclickharvest-neoforge-4.7.2-26.1.x.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/rightclickharvest/files/9750946"
+  },
+  {
+   "name": "RSInfinityBooster",
+   "file": "rsinfinitybooster-neoforge-2.0.0+mc26.1.2.jar",
+   "side": "both",
+   "sha1": "38f77e0a953317ad49c9a9edfb3ab3413c9840a1",
+   "size": 42830,
+   "url": "https://edge.forgecdn.net/files/9295/495/rsinfinitybooster-neoforge-2.0.0%2bmc26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/rsinfinitybooster/files/9295495"
+  },
+  {
+   "name": "RSRequestify: Reforged",
+   "file": "rsrreforged-neoforge-26.1.2-1.0.3.jar",
+   "side": "both",
+   "sha1": "4a32b30e7196b04c45614c5dfefa7e6d6d9fc341",
+   "size": 135994,
+   "url": "https://edge.forgecdn.net/files/8154/686/rsrreforged-neoforge-26.1.2-1.0.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/rsrreforged/files/8154686"
+  },
+  {
+   "name": "Runelic",
+   "file": "Runelic-neoforge-MC26.1.2-26.1.2.3.jar",
+   "side": "both",
+   "sha1": "fb1e003c49ef8398674993c86b3d564e6b5ae07e",
+   "size": 64170,
+   "url": "https://edge.forgecdn.net/files/8269/795/Runelic-neoforge-MC26.1.2-26.1.2.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/runelic/files/8269795"
+  },
+  {
+   "name": "Scalable Cat's Force",
+   "file": "ScalableCatsForce-NeoForge-6.1.1-mc26.1.2-3.9.0-all.jar",
+   "side": "both",
+   "sha1": "dc0139447974dfb0ad70835b0c101f8f549ca3f6",
+   "size": 17582612,
+   "url": "https://edge.forgecdn.net/files/8954/492/ScalableCatsForce-NeoForge-6.1.1-mc26.1.2-3.9.0-all.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/scalable-cats-force/files/8954492"
+  },
+  {
+   "name": "Scannable Reforged",
+   "file": "ScannableReforged-MC26.1.2-neoforge-1.0.1.jar",
+   "side": "both",
+   "sha1": "c50fdcfa8bd38880cf87739c218a935a18492b42",
+   "size": 347275,
+   "url": "https://edge.forgecdn.net/files/8229/504/ScannableReforged-MC26.1.2-neoforge-1.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/scannable-reforged/files/8229504"
+  },
+  {
+   "name": "Scholar",
+   "file": "scholar-neoforge-26.1.2-1.2.5.jar",
+   "side": "both",
+   "sha1": "f7ec520274bb77d8d8929e4702579990b7b40140",
+   "size": 743683,
+   "url": "https://edge.forgecdn.net/files/8602/953/scholar-neoforge-26.1.2-1.2.5.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/scholar/files/8602953"
+  },
+  {
+   "name": "Searchables",
+   "file": "Searchables-neoforge-26.1.2-1.0.2.jar",
+   "side": "both",
+   "sha1": "1733d2af5cc00ff2eef566666a29ec5bfdca7407",
+   "size": 78262,
+   "url": "https://edge.forgecdn.net/files/8218/526/Searchables-neoforge-26.1.2-1.0.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/searchables/files/8218526"
+  },
+  {
+   "name": "ShatterLib | OctoLib",
+   "file": "shatterlib-neoforge-0.7.0.2-26.1.2.jar",
+   "side": "both",
+   "sha1": "3f7b95702f844e5970ff6e9aa098355832487b09",
+   "size": 416753,
+   "url": "https://edge.forgecdn.net/files/10054/109/shatterlib-neoforge-0.7.0.2-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/shatterbyte-lib/files/10054109"
+  },
+  {
+   "name": "Silent Gear",
+   "file": "silent-gear-26.1.2-neoforge-4.2.3.jar",
+   "side": "both",
+   "sha1": "f0e1d83ebb243990ffa3ceac22f807b016364fdf",
+   "size": 3270401,
+   "url": "https://edge.forgecdn.net/files/8735/808/silent-gear-26.1.2-neoforge-4.2.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/silent-gear/files/8735808"
+  },
+  {
+   "name": "Silent Gear Metalworks",
+   "file": "sgearmetalworks-26.1.2-1.6.1.jar",
+   "side": "both",
+   "sha1": "dd52f08ccc165f752d80c7c618fe2206129c3986",
+   "size": 652196,
+   "url": "https://edge.forgecdn.net/files/9635/273/sgearmetalworks-26.1.2-1.6.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/silent-gear-metalworks/files/9635273"
+  },
+  {
+   "name": "Silent Lib (silentlib)",
+   "file": "silent-lib-26.1.2-neoforge-11.2.0.jar",
+   "side": "both",
+   "sha1": "e0cd0425a2b230a575aa9433c350a6a49c861c9d",
+   "size": 277893,
+   "url": "https://edge.forgecdn.net/files/7936/2/silent-lib-26.1.2-neoforge-11.2.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/silent-lib/files/7936002"
+  },
+  {
+   "name": "Silent's Gems",
+   "file": "silentgems-26.1.2-neoforge-5.1.4.jar",
+   "side": "both",
+   "sha1": "c371d24fd71ea043a757e55ee26ac6e0eed2b670",
+   "size": 1483482,
+   "url": "https://edge.forgecdn.net/files/8103/909/silentgems-26.1.2-neoforge-5.1.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/silents-gems/files/8103909"
+  },
+  {
+   "name": "Simple Conveyor Belts",
+   "file": "belts-neoforge-2.0.0-exp1.jar",
+   "side": "both",
+   "sha1": "81b0ca410e07749011a6abbf53db8b30763653df",
+   "size": 131465,
+   "url": "https://edge.forgecdn.net/files/8535/880/belts-neoforge-2.0.0-exp1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/simple-conveyor-belts/files/8535880"
+  },
+  {
+   "name": "Simple Discord Rich Presence (Forge /  Fabric)",
+   "file": "SimpleDiscordRichPresence-neoforge-26.1.2.1.jar",
+   "side": "both",
+   "sha1": "c03d73c3b850492a1ae73d5f3f6b5a0e89e82cee",
+   "size": 76927,
+   "url": "https://edge.forgecdn.net/files/7958/434/SimpleDiscordRichPresence-neoforge-26.1.2.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/simple-discord-rich-presence/files/7958434"
+  },
+  {
+   "name": "Simple Magnets",
+   "file": "simplemagnets-1.1.13-neoforge-mc26.1.jar",
+   "side": "both",
+   "sha1": "8f44b1e9710b306d0a9b83dca4b901a44216e7a2",
+   "size": 155386,
+   "url": "https://edge.forgecdn.net/files/10328/484/simplemagnets-1.1.13-neoforge-mc26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/simple-magnets/files/10328484"
+  },
+  {
+   "name": "Simple Weather",
+   "file": "simple_weather-1.1.15.jar",
+   "side": "both",
+   "sha1": "2160bb5f5f0a91a8dbed35b74c04dfa5196e6601",
+   "size": 124297,
+   "url": "https://edge.forgecdn.net/files/8200/817/simple_weather-1.1.15.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/simple-weather/files/8200817"
+  },
+  {
+   "name": "Sky Aesthetics",
+   "file": "sky_aesthetics-neoforge-2.2.0.jar",
+   "side": "both",
+   "sha1": "246a55e33b838a43a849e66be8921ef1e8650bc7",
+   "size": 307360,
+   "url": "https://edge.forgecdn.net/files/9279/606/sky_aesthetics-neoforge-2.2.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/sky-aesthetics/files/9279606"
+  },
+  {
+   "name": "SmartBrainLib (Forge/Fabric/Quilt)",
+   "file": "smartbrainlib-neoforge-26.1.2-2.0.3.jar",
+   "side": "both",
+   "sha1": "c095528a46ce734a0004a56a2ef9e330fb7c883c",
+   "size": 514731,
+   "url": "https://edge.forgecdn.net/files/9067/246/smartbrainlib-neoforge-26.1.2-2.0.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/smartbrainlib/files/9067246"
+  },
+  {
+   "name": "SnAssets Library - General",
+   "file": "snassets-1.0.3.jar",
+   "side": "both",
+   "sha1": "7ec3bc42fc78129548c3d873a675add1e05bba92",
+   "size": 35789690,
+   "url": "https://edge.forgecdn.net/files/9094/847/snassets-1.0.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/snassets-library/files/9094847"
+  },
+  {
+   "name": "Sodium",
+   "file": "sodium-neoforge-0.9.2+mc26.1.2.jar",
+   "side": "client",
+   "sha1": "e03e21bf6553fc517241d59c2c116b8e5cc882f8",
+   "size": 1260562,
+   "url": "https://edge.forgecdn.net/files/8859/590/sodium-neoforge-0.9.2%2bmc26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/sodium/files/8859590"
+  },
+  {
+   "name": "spark",
+   "file": "spark-1.10.187-neoforge.jar",
+   "side": "both",
+   "sha1": "be5c8cf137b1bcaa5627a85c7cfe83da846e9e36",
+   "size": 3910570,
+   "url": "https://edge.forgecdn.net/files/8918/574/spark-1.10.187-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/spark/files/8918574"
+  },
+  {
+   "name": "Spice of Life Onion",
+   "file": "Spice of Life Onion_NEOFORGE_v1.5.6_mc26.1.2.jar",
+   "side": "both",
+   "sha1": "92b203691be87731eebc6437cb49b9da3cc70c4b",
+   "size": 291883,
+   "url": "https://edge.forgecdn.net/files/9080/426/Spice%20of%20Life%20Onion_NEOFORGE_v1.5.6_mc26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/spice-of-life-onion/files/9080426"
+  },
+  {
+   "name": "Spider Overhaul",
+   "file": "SpiderOverhaul-0.1.1-NeoForge-v26.1.jar",
+   "side": "both",
+   "sha1": "4f344d9408c3d6ee6ea57229a508cd1aac37865c",
+   "size": 566613,
+   "url": "https://edge.forgecdn.net/files/10322/542/SpiderOverhaul-0.1.1-NeoForge-v26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/spider-overhaul/files/10322542"
+  },
+  {
+   "name": "Squat Grow (Shift / Twerk to grow plants)",
+   "file": "squatgrow-neoforge-26.1.2.2.jar",
+   "side": "both",
+   "sha1": "a81b63d990968e2ce5cf63664570ad9fdc975ab1",
+   "size": 42156,
+   "url": "https://edge.forgecdn.net/files/9045/930/squatgrow-neoforge-26.1.2.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/squat-grow/files/9045930"
+  },
+  {
+   "name": "Stellaris",
+   "file": "stellaris-26.1.2-neoforge-2.0.11.jar",
+   "side": "both",
+   "sha1": "aa1a644bde1e83132aef26d341126f159d377c8e",
+   "size": 9721766,
+   "url": "https://edge.forgecdn.net/files/9651/292/stellaris-26.1.2-neoforge-2.0.11.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/stellaris/files/9651292"
+  },
+  {
+   "name": "Step Crafter",
+   "file": "stepcrafter-neoforge-26.1.2-1.0.6.jar",
+   "side": "both",
+   "sha1": "a91b037b3f9b105fd3eb5ad93c01d46732a7623f",
+   "size": 619610,
+   "url": "https://edge.forgecdn.net/files/9875/135/stepcrafter-neoforge-26.1.2-1.0.6.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/step-crafter/files/9875135"
+  },
+  {
+   "name": "Structure Essentials",
+   "file": "structureessentials-26.1-5.2.jar",
+   "side": "server",
+   "sha1": "314c204f25b88149771f9b12265340fc06b7bba8",
+   "size": 61933,
+   "url": "https://edge.forgecdn.net/files/10116/198/structureessentials-26.1-5.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/structure-essentials-forge-fabric/files/10116198"
+  },
+  {
+   "name": "Structure Layout Optimizer",
+   "file": "structure_layout_optimizer-1.1.5-26.1-neoforge.jar",
+   "side": "server",
+   "sha1": "2cfb959532ef146a2990751559f478b0f3021b0f",
+   "size": 103660,
+   "url": "https://edge.forgecdn.net/files/9619/720/structure_layout_optimizer-1.1.5-26.1-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer/files/9619720"
+  },
+  {
+   "name": "Structurify - Structure Control",
+   "file": "structurify-neoforge-2.0.43+mc26.1.2.jar",
+   "side": "both",
+   "sha1": "ca230a88aa7f4ff15ef0fb9d4770414340cce71e",
+   "size": 522761,
+   "url": "https://edge.forgecdn.net/files/9144/569/structurify-neoforge-2.0.43%2bmc26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/structurify/files/9144569"
+  },
+  {
+   "name": "SuperMartijn642's Config Lib",
+   "file": "supermartijn642configlib-1.1.8-neoforge-mc26.1.jar",
+   "side": "both",
+   "sha1": "1348561a0143b41e6737dd0ca8a7cf4f4be14fa2",
+   "size": 206410,
+   "url": "https://edge.forgecdn.net/files/8306/682/supermartijn642configlib-1.1.8-neoforge-mc26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib/files/8306682"
+  },
+  {
+   "name": "SuperMartijn642's Core Lib",
+   "file": "supermartijn642corelib-1.1.28-neoforge-mc26.1.jar",
+   "side": "both",
+   "sha1": "2ff4f84a45b4b2fa982a8dba88edb0752a726591",
+   "size": 637814,
+   "url": "https://edge.forgecdn.net/files/10289/90/supermartijn642corelib-1.1.28-neoforge-mc26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib/files/10289090"
+  },
+  {
+   "name": "Tectonic",
+   "file": "tectonic-3.0.28-neoforge-26.1.jar",
+   "side": "both",
+   "sha1": "8d08c795d732926831eb7ef7962bd2a54b5841a3",
+   "size": 447700,
+   "url": "https://edge.forgecdn.net/files/8855/46/tectonic-3.0.28-neoforge-26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/tectonic/files/8855046"
+  },
+  {
+   "name": "TerraBlender (NeoForge)",
+   "file": "TerraBlender-neoforge-26.1.2-26.1.2.0.3.jar",
+   "side": "both",
+   "sha1": "a891baf7cad5c0e719bab550a63523bab5c731f8",
+   "size": 139774,
+   "url": "https://edge.forgecdn.net/files/8384/529/TerraBlender-neoforge-26.1.2-26.1.2.0.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge/files/8384529"
+  },
+  {
+   "name": "Terralith",
+   "file": "Terralith_26.1_v2.6.1_Neoforge.jar",
+   "side": "both",
+   "sha1": "eded79445f9a50631e64c9f934d16243af3fac41",
+   "size": 2976720,
+   "url": "https://edge.forgecdn.net/files/7841/479/Terralith_26.1_v2.6.1_Neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/terralith/files/7841479"
+  },
+  {
+   "name": "Tesseract API (NeoForge)",
+   "file": "tesseract-api-neoforge-1.13.7-26.1.2.jar",
+   "side": "both",
+   "sha1": "80800965c920835a7764ba920980c5b16c8847f8",
+   "size": 387193,
+   "url": "https://edge.forgecdn.net/files/9920/484/tesseract-api-neoforge-1.13.7-26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/tesseract-api-neoforge/files/9920484"
+  },
+  {
+   "name": "Thaumaturge",
+   "file": "thaumaturge-26.1.2-NeoForge-1.1.0.jar",
+   "side": "both",
+   "sha1": "a95554503a7cf9d8e6ca6468ce2f8e1032ee7417",
+   "size": 34238094,
+   "url": "https://edge.forgecdn.net/files/9428/45/thaumaturge-26.1.2-NeoForge-1.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/thaumaturge/files/9428045"
+  },
+  {
+   "name": "The Bumblezone (NeoForge/Forge)",
+   "file": "the_bumblezone-7.19.9-26.1.2-neoforge.jar",
+   "side": "both",
+   "sha1": "7eddb313f1565c65e3d8fa4a64c88bb2a4dd8148",
+   "size": 83721944,
+   "url": "https://edge.forgecdn.net/files/9947/135/the_bumblezone-7.19.9-26.1.2-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-forge/files/9947135"
+  },
+  {
+   "name": "Theurgy",
+   "file": "theurgy-26.1.2-neoforge-1.119.0.jar",
+   "side": "both",
+   "sha1": "b2b2f637f3a9581aaeb05e02de13e76243a92e13",
+   "size": 7571356,
+   "url": "https://edge.forgecdn.net/files/9648/857/theurgy-26.1.2-neoforge-1.119.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/theurgy/files/9648857"
+  },
+  {
+   "name": "Thunder Relics",
+   "file": "26.1.2-neoforge-Thunder-Relics-1.5.jar",
+   "side": "both",
+   "sha1": "2254c97c9f0d9ad7c63d4dbe1043a1e1361bc8c7",
+   "size": 2094024,
+   "url": "https://edge.forgecdn.net/files/10062/135/26.1.2-neoforge-Thunder-Relics-1.5.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/thunder-relics/files/10062135"
+  },
+  {
+   "name": "Titanium",
+   "file": "titanium-26.1.2-4.0.16.jar",
+   "side": "both",
+   "sha1": "51d54f16f26299c54bb57708bca146d5e43f8410",
+   "size": 620527,
+   "url": "https://edge.forgecdn.net/files/9341/907/titanium-26.1.2-4.0.16.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/titanium/files/9341907"
+  },
+  {
+   "name": "Tool Kit",
+   "file": "ToolKit-neoforge-26.1.2.2.jar",
+   "side": "both",
+   "sha1": "5008d424da7c45b9adb56df1459772b5f44a13d7",
+   "size": 86907,
+   "url": "https://edge.forgecdn.net/files/7947/677/ToolKit-neoforge-26.1.2.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/tool-kit/files/7947677"
+  },
+  {
+   "name": "Tooltip Overhaul",
+   "file": "tooltipoverhaul-neoforge-26.1.2-2.1.0.jar",
+   "side": "client",
+   "sha1": "2db6843bb04f2b8b4be35476ce25f47049a6bf78",
+   "size": 950060,
+   "url": "https://edge.forgecdn.net/files/9646/160/tooltipoverhaul-neoforge-26.1.2-2.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/tooltip-overhaul/files/9646160"
+  },
+  {
+   "name": "ToroHealth Damage Indicators Continued",
+   "file": "torohealth-continued-neoforge-26.1-1.5.1-beta.jar",
+   "side": "client",
+   "sha1": "f78087b137825c9ff5f485a9c15a2c243ce8a6e7",
+   "size": 108323,
+   "url": "https://edge.forgecdn.net/files/7925/470/torohealth-continued-neoforge-26.1-1.5.1-beta.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/torohealth-continued/files/7925470"
+  },
+  {
+   "name": "Towns and Towers",
+   "file": "t_and_t-fabric-neoforge-1.13.11.jar",
+   "side": "both",
+   "sha1": "4cd47ac4de700ff8dc4d5c0cbfe9d2bf1535a92a",
+   "size": 3566810,
+   "url": "https://edge.forgecdn.net/files/7886/369/t_and_t-fabric-neoforge-1.13.11.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/towns-and-towers/files/7886369"
+  },
+  {
+   "name": "Trample Stopper",
+   "file": "tramplestopper-neo-26.1.1.0+mc26.1.1.jar",
+   "side": "both",
+   "sha1": "0acfae9a355e55d4d114ebc4da947ede04d08228",
+   "size": 60476,
+   "url": "https://edge.forgecdn.net/files/7869/83/tramplestopper-neo-26.1.1.0%2bmc26.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/trample-stopper/files/7869083"
+  },
+  {
+   "name": "Transparent AE2",
+   "file": "transparentae2-26.1.2-1.2.0.jar",
+   "side": "both",
+   "sha1": "038aaf99dbac2a12e8db50deda2fe4b848110ee5",
+   "size": 85536,
+   "url": "https://edge.forgecdn.net/files/9561/367/transparentae2-26.1.2-1.2.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/transparent-ae2/files/9561367"
+  },
+  {
+   "name": "Trash Cans",
+   "file": "trashcans-1.1.2a-neoforge-mc26.1.jar",
+   "side": "both",
+   "sha1": "e0e7481b6b0c0b60a0d7e6887dcd364103324528",
+   "size": 176843,
+   "url": "https://edge.forgecdn.net/files/9389/493/trashcans-1.1.2a-neoforge-mc26.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/trash-cans/files/9389493"
+  },
+  {
+   "name": "TrashSlot",
+   "file": "trashslot-neoforge-26.1.2-26.1.2.5.jar",
+   "side": "both",
+   "sha1": "aab951d3e2a0295cb9d083f4a973a8ba733560db",
+   "size": 147183,
+   "url": "https://edge.forgecdn.net/files/9406/270/trashslot-neoforge-26.1.2-26.1.2.5.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/trashslot/files/9406270"
+  },
+  {
+   "name": "Traveler's Titles (Forge/NeoForge)",
+   "file": "TravelersTitles-26.1.2-NeoForge-6.1.0.jar",
+   "side": "both",
+   "sha1": "f78a6329074a80efd180fc5219ac1e980641a3de",
+   "size": 235610,
+   "url": "https://edge.forgecdn.net/files/8313/874/TravelersTitles-26.1.2-NeoForge-6.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/travelers-titles/files/8313874"
+  },
+  {
+   "name": "Trenzalore",
+   "file": "trenzalore-neo-26.1.2.1+mc26.1.2.jar",
+   "side": "both",
+   "sha1": "5f291368f54ca19707c94fde461739c7d067b444",
+   "size": 48172,
+   "url": "https://edge.forgecdn.net/files/7957/903/trenzalore-neo-26.1.2.1%2bmc26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/trenzalore/files/7957903"
+  },
+  {
+   "name": "TrimsEffects - 2.1 NOW AVAILABLE!",
+   "file": "trimeffects-neoforge-mc26.1.2-2.1.1.jar",
+   "side": "both",
+   "sha1": "24246a5a9b358e13074a42b138eba80b3712151a",
+   "size": 39040,
+   "url": "https://edge.forgecdn.net/files/7950/849/trimeffects-neoforge-mc26.1.2-2.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/trimseffects/files/7950849"
+  },
+  {
+   "name": "Underground Bunkers",
+   "file": "UndergroundBunkers-1.0.7-26.1.2-neoforge.jar",
+   "side": "both",
+   "sha1": "2705044371a5b1760b46815e97c1b40374ad7583",
+   "size": 594182,
+   "url": "https://edge.forgecdn.net/files/9166/809/UndergroundBunkers-1.0.7-26.1.2-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/underground-bunkers/files/9166809"
+  },
+  {
+   "name": "Underwater Village - Oceanic Structures",
+   "file": "underwater_village-1.0.0 Neoforge 26.1.2.jar",
+   "side": "both",
+   "sha1": "51c5c36c1aedbd175b9c19821de5010f66b838e4",
+   "size": 387528,
+   "url": "https://edge.forgecdn.net/files/7952/425/underwater_village-1.0.0%20Neoforge%2026.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/underwater-village/files/7952425"
+  },
+  {
+   "name": "Universal Grid",
+   "file": "universalgrid-neoforge-26.1.2-1.0.3.jar",
+   "side": "both",
+   "sha1": "a86816f16465af8d977483e113c96abcce0f7778",
+   "size": 108726,
+   "url": "https://edge.forgecdn.net/files/9574/65/universalgrid-neoforge-26.1.2-1.0.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/universal-grid/files/9574065"
+  },
+  {
+   "name": "Uranus",
+   "file": "uranus-3.0-alpha.1.jar",
+   "side": "both",
+   "sha1": "ce2febb97f988cfc0ec60dd5151c0e2853080e65",
+   "size": 220789,
+   "url": "https://edge.forgecdn.net/files/8689/800/uranus-3.0-alpha.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/uranus/files/8689800"
+  },
+  {
+   "name": "Valhelsia Core",
+   "file": "valhelsia_core-neoforge-26.1.2-1.1.7.jar",
+   "side": "both",
+   "sha1": "dbd60eb8dd2eefb21408ff3f4da12bffeca9786e",
+   "size": 125372,
+   "url": "https://edge.forgecdn.net/files/9673/997/valhelsia_core-neoforge-26.1.2-1.1.7.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/valhelsia-core/files/9673997"
+  },
+  {
+   "name": "Villages&Pillages",
+   "file": "villagesandpillages-neoforge-2.0.0+mc26.1.2.jar",
+   "side": "both",
+   "sha1": "6d499ea3e1065556671298b618eaf1e24108216a",
+   "size": 154359,
+   "url": "https://edge.forgecdn.net/files/9028/269/villagesandpillages-neoforge-2.0.0%2bmc26.1.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/villages-and-pillages/files/9028269"
+  },
+  {
+   "name": "Volumetrics",
+   "file": "volumetrics-1.0.17.jar",
+   "side": "both",
+   "sha1": "5a0ac7032003773d22dccc34af764f2795caec51",
+   "size": 250346,
+   "url": "https://edge.forgecdn.net/files/8200/785/volumetrics-1.0.17.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/volumetrics/files/8200785"
+  },
+  {
+   "name": "What The Bucket",
+   "file": "WhatTheBucket-neoforge-MC26.1.2-26.1.2.2.jar",
+   "side": "both",
+   "sha1": "d502fd6e98af7a025e55279ac431359f24d1dbb3",
+   "size": 15823,
+   "url": "https://edge.forgecdn.net/files/8269/815/WhatTheBucket-neoforge-MC26.1.2-26.1.2.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/what-the-bucket/files/8269815"
+  },
+  {
+   "name": "When Dungeons Arise - Forge!",
+   "file": "DungeonsArise-26.1.2-2.1.71-release.jar",
+   "side": "both",
+   "sha1": "16e807a3f93f28b729655bf61b88797ff3cd43c8",
+   "size": 11853911,
+   "url": "https://edge.forgecdn.net/files/9166/774/DungeonsArise-26.1.2-2.1.71-release.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise/files/9166774"
+  },
+  {
+   "name": "Wither Skeleton Tweaks",
+   "file": "WitherSkeletonTweaks-26.1.2-11.0.1.jar",
+   "side": "both",
+   "sha1": "3469c27f9109a999df47d8af12b42180b36eb38a",
+   "size": 27062,
+   "url": "https://edge.forgecdn.net/files/8309/233/WitherSkeletonTweaks-26.1.2-11.0.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/wither-skeleton-tweaks/files/8309233"
+  },
+  {
+   "name": "WITS (What Is This Structure?)",
+   "file": "wits-1.4.3+26.1-neoforge.jar",
+   "side": "both",
+   "sha1": "494f4fddc92b8b3c7ccb188b571ec23f717b706c",
+   "size": 12705,
+   "url": "https://edge.forgecdn.net/files/8413/230/wits-1.4.3%2b26.1-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/wits/files/8413230"
+  },
+  {
+   "name": "XNet",
+   "file": "xnet-26.1.2-8.0.4.jar",
+   "side": "both",
+   "sha1": "a7213951be24cb0bbf15533b03888fbd9ea7814f",
+   "size": 649063,
+   "url": "https://edge.forgecdn.net/files/10108/468/xnet-26.1.2-8.0.4.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/xnet/files/10108468"
+  },
+  {
+   "name": "XP Tome",
+   "file": "xptome-neoforge-26.1.2-2.5.1.jar",
+   "side": "both",
+   "sha1": "c0a079fca74baed7bb5c3a1429548d864f47826a",
+   "size": 35912,
+   "url": "https://edge.forgecdn.net/files/8007/17/xptome-neoforge-26.1.2-2.5.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/xp-tome/files/8007017"
+  },
+  {
+   "name": "XyCraft",
+   "file": "xycraft-core-0.9.2.jar",
+   "side": "both",
+   "sha1": "dfdbe56d8a4d09887ba0352c25298fe1f5f3255f",
+   "size": 1563882,
+   "url": "https://edge.forgecdn.net/files/8201/469/xycraft-core-0.9.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/xycraft/files/8201469"
+  },
+  {
+   "name": "XyCraft: Machines",
+   "file": "xycraft-machines-0.9.2.jar",
+   "side": "both",
+   "sha1": "563ec64a732ea79eb65e3fead8b66099a584a6ae",
+   "size": 3225208,
+   "url": "https://edge.forgecdn.net/files/8201/475/xycraft-machines-0.9.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/xycraft-machines/files/8201475"
+  },
+  {
+   "name": "XyCraft: World",
+   "file": "xycraft-world-0.9.2.jar",
+   "side": "both",
+   "sha1": "7ecf6a0a0efb57e97b1b768e264f444259a325d0",
+   "size": 1925258,
+   "url": "https://edge.forgecdn.net/files/8201/472/xycraft-world-0.9.2.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/xycraft-world/files/8201472"
+  },
+  {
+   "name": "YetAnotherConfigLib",
+   "file": "yet_another_config_lib_v3-3.9.12-26.1-neoforge.jar",
+   "side": "client",
+   "sha1": "e440c862e47e23dbc25b08e77e600a3cbd926420",
+   "size": 1118761,
+   "url": "https://edge.forgecdn.net/files/10154/153/yet_another_config_lib_v3-3.9.12-26.1-neoforge.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/yacl/files/10154153"
+  },
+  {
+   "name": "Yung Structures Addon for Loot Integrations",
+   "file": "lootintegrations_yungs-1.6.jar",
+   "side": "server",
+   "sha1": "a0a2a57cb89435048819be14666c2a9f8d956828",
+   "size": 5991,
+   "url": "https://edge.forgecdn.net/files/8323/152/lootintegrations_yungs-1.6.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/yung-structures-addon-for-loot-integrations/files/8323152"
+  },
+  {
+   "name": "YUNG's API (Forge/NeoForge)",
+   "file": "YungsApi-26.1.2-NeoForge-6.1.3.jar",
+   "side": "both",
+   "sha1": "cdbb07baa0e99178d95a85e23ad1d443c2230808",
+   "size": 439024,
+   "url": "https://edge.forgecdn.net/files/8850/510/YungsApi-26.1.2-NeoForge-6.1.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-api/files/8850510"
+  },
+  {
+   "name": "YUNG's Better Caves (Forge/NeoForge)",
+   "file": "YUNGs-Better-Caves-NeoForge-26.1.2-4.1.3.jar",
+   "side": "both",
+   "sha1": "9d0dd3dc5e432bc2ca5d72c31e3cbc5332c90d64",
+   "size": 397724,
+   "url": "https://edge.forgecdn.net/files/10163/567/YUNGs-Better-Caves-NeoForge-26.1.2-4.1.3.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-caves/files/10163567"
+  },
+  {
+   "name": "YUNG's Better Mineshafts (Forge/NeoForge)",
+   "file": "YungsBetterMineshafts-26.1.2-NeoForge-6.1.1.jar",
+   "side": "both",
+   "sha1": "515ca1570e52a9a6c2e77072e886f2b5c6f0d9c2",
+   "size": 493958,
+   "url": "https://edge.forgecdn.net/files/8850/743/YungsBetterMineshafts-26.1.2-NeoForge-6.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge/files/8850743"
+  },
+  {
+   "name": "YUNG's Better Nether Fortresses (Forge/NeoForge)",
+   "file": "YungsBetterNetherFortresses-26.1.2-NeoForge-4.1.1.jar",
+   "side": "both",
+   "sha1": "0ae0d1263f817c1834eba7128b1c25d5901d0a8b",
+   "size": 607168,
+   "url": "https://edge.forgecdn.net/files/8850/714/YungsBetterNetherFortresses-26.1.2-NeoForge-4.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-nether-fortresses/files/8850714"
+  },
+  {
+   "name": "YUNG's Better Strongholds (Forge/NeoForge)",
+   "file": "YungsBetterStrongholds-26.1.2-NeoForge-6.1.1.jar",
+   "side": "both",
+   "sha1": "ded0f3380ee079f643546fba6e4872c7a808f5a2",
+   "size": 459947,
+   "url": "https://edge.forgecdn.net/files/8850/851/YungsBetterStrongholds-26.1.2-NeoForge-6.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds/files/8850851"
+  },
+  {
+   "name": "YUNG's Bridges (Forge/NeoForge)",
+   "file": "YungsBridges-26.1.2-NeoForge-6.1.0.jar",
+   "side": "both",
+   "sha1": "937eea0b9a16c9973f621de429a247c357730502",
+   "size": 136550,
+   "url": "https://edge.forgecdn.net/files/8313/848/YungsBridges-26.1.2-NeoForge-6.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-bridges/files/8313848"
+  },
+  {
+   "name": "YUNG's Cave Biomes (Forge/NeoForge)",
+   "file": "YungsCaveBiomes-26.1.2-NeoForge-4.1.1.jar",
+   "side": "both",
+   "sha1": "4ccb421413dc288a7845e50735e62fe6c8f29f59",
+   "size": 13010092,
+   "url": "https://edge.forgecdn.net/files/8686/283/YungsCaveBiomes-26.1.2-NeoForge-4.1.1.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-cave-biomes/files/8686283"
+  },
+  {
+   "name": "YUNG's Extras (Forge/NeoForge)",
+   "file": "YungsExtras-26.1.2-NeoForge-6.1.0.jar",
+   "side": "both",
+   "sha1": "f37261ebf49f07192d98f1040f8e9750cc50ffcd",
+   "size": 197503,
+   "url": "https://edge.forgecdn.net/files/8313/845/YungsExtras-26.1.2-NeoForge-6.1.0.jar",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-extras/files/8313845"
+  }
+ ],
+ "manualMods": [
+  {
+   "name": "I'm Fast",
+   "file": "imfast-NEOFORGE-26.1.2-1.0.3.jar",
+   "side": "server",
+   "sha1": "d90b905ab45ba4a9eaf3c76a3b4af406a7c978d5",
+   "size": 4607,
+   "url": "",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/im-fast/files/7936868"
+  }
+ ],
+ "own": [
+  {
+   "file": "packforge-0.82.0+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/packforge-0.82.0+mc26.1.2.jar",
+   "sha1": "23028f64679f97137ffcd8fdaff06cf3ddf59490",
+   "size": 7966626
+  },
+  {
+   "file": "pfmachines-0.27.5+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pfmachines-0.27.5+mc26.1.2.jar",
+   "sha1": "5da79d5d23d988e6b529b882d0996e93cfad9a37",
+   "size": 855606
+  },
+  {
+   "file": "pftools-1.3.1+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pftools-1.3.1+mc26.1.2.jar",
+   "sha1": "9d2d11aa77148890da167c6998a0efd78c5c530b",
+   "size": 972364
+  },
+  {
+   "file": "pffarms-0.2.19+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pffarms-0.2.19+mc26.1.2.jar",
+   "sha1": "fc443b19d42e9b1cd8c48ad6de1b827848fa01c3",
+   "size": 842467
+  },
+  {
+   "file": "pfstellar-0.10.14+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pfstellar-0.10.14+mc26.1.2.jar",
+   "sha1": "c4dcdcf80a8d1b3d030b61f3d80fe2a6fda7e912",
+   "size": 1242051
+  },
+  {
+   "file": "pfassembly-0.44.0+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pfassembly-0.44.0+mc26.1.2.jar",
+   "sha1": "af61d3efedaa8a5f1c927ab8049a37f9f723581e",
+   "size": 4243546
+  },
+  {
+   "file": "pfresources-0.6.4+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pfresources-0.6.4+mc26.1.2.jar",
+   "sha1": "673a40744321dfcdab4bff47eb6aa7fc19078d66",
+   "size": 1651775
+  },
+  {
+   "file": "pfdomains-0.6.8+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pfdomains-0.6.8+mc26.1.2.jar",
+   "sha1": "09520a5c58286fe4df589e44e2d828a9e9df6782",
+   "size": 81422
+  },
+  {
+   "file": "pfbuilder-0.2.14+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pfbuilder-0.2.14+mc26.1.2.jar",
+   "sha1": "85f258f37070c145922d947da9f45663422dc4bb",
+   "size": 14092536
+  },
+  {
+   "file": "pfquests-0.7.5+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pfquests-0.7.5+mc26.1.2.jar",
+   "sha1": "5e45fd188ef07ed893f7efb02026063d40162ec8",
+   "size": 578296
+  },
+  {
+   "file": "pfstorage-0.9.1+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pfstorage-0.9.1+mc26.1.2.jar",
+   "sha1": "d2d625c6e393bbc1b55be4fb34618d34a4893e68",
+   "size": 781485
+  },
+  {
+   "file": "pfboss-0.3.1+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pfboss-0.3.1+mc26.1.2.jar",
+   "sha1": "153d380365370d64e22b7d815f7f838c1969a82c",
+   "size": 572778
+  },
+  {
+   "file": "pfmining-0.1.3+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pfmining-0.1.3+mc26.1.2.jar",
+   "sha1": "74f30b8e0bb6437093197d45d41bc31e89cb9bcb",
+   "size": 453753
+  },
+  {
+   "file": "pfcrafting-0.3.3+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pfcrafting-0.3.3+mc26.1.2.jar",
+   "sha1": "642ad5841c1f6459e4331b81d89ed47e29a1c8e8",
+   "size": 1394560
+  },
+  {
+   "file": "pfmorph-0.4.2+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pfmorph-0.4.2+mc26.1.2.jar",
+   "sha1": "3d6a0f7a3ab547bc41fa75daffb5b76d75860cc4",
+   "size": 161711
+  },
+  {
+   "file": "pfprocedes-0.7.2+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pfprocedes-0.7.2+mc26.1.2.jar",
+   "sha1": "92bad2363978de835581cafa4748056d08aeca37",
+   "size": 4294218
+  },
+  {
+   "file": "pfartifact-0.109.5+mc26.1.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/pfartifact-0.109.5+mc26.1.2.jar",
+   "sha1": "5a329ad845cb1fc8a20e0427b0bcf34454d1fd3f",
+   "size": 1541225
+  }
+ ],
+ "overrides": {
+  "url": "https://github.com/mogcid/ntech/releases/download/n-tech-modiverse-2-1.0.0/n-tech-modiverse-2-1.0.0-overrides.zip",
+  "sha1": "b79236e3c83cc43d58bd30f85359eb8af6c7c8c5",
+  "size": 17732936
+ },
+ "license": {
+  "mods": [
+   "accelerateddecay",
+   "advanced_ae",
+   "ae2",
+   "ae2_pattern_restocker",
+   "ae2importexportcard",
+   "ae2netanalyser",
+   "ae2wtlib",
+   "aeinfinitybooster",
+   "allarrowsinfinityfix",
+   "ambientenvironment",
+   "animusnv",
+   "another_config_manager",
+   "apotheosis",
+   "apothic_attributes",
+   "apothic_enchanting",
+   "apothic_spawners",
+   "appflux",
+   "appleskin",
+   "appliedcooking",
+   "appliedflowanalytics",
+   "appliedthaumaturge",
+   "aquaculture",
+   "architectury",
+   "armorposer",
+   "arsmagicalegacy",
+   "artifacts",
+   "athena",
+   "atlas_api",
+   "attributefix",
+   "auroral",
+   "authme",
+   "baguettelib",
+   "balm",
+   "bblcore",
+   "bcc",
+   "beer",
+   "belts",
+   "betteradvancedtooltips",
+   "bettercaves",
+   "betterf3",
+   "betterfortresses",
+   "bettermineshafts",
+   "betterstrongholds",
+   "bhc",
+   "bmaddon",
+   "bookshelf",
+   "bowinfinityfix",
+   "buildinggadgets2",
+   "cabletiers",
+   "carbonconfig",
+   "carryon",
+   "carryonextend",
+   "chunky",
+   "cleanswing",
+   "clickadv",
+   "cloth_config",
+   "clumps",
+   "cobblegengalore",
+   "collective",
+   "colorblindness",
+   "colossal_reactors",
+   "commoncapabilities",
+   "connectedglass",
+   "constructionwand",
+   "context_matters",
+   "controlling",
+   "cookingforblockheads",
+   "corpse",
+   "craftingtweaks",
+   "crashutilities",
+   "creativecore",
+   "cristellib",
+   "ctm",
+   "cucumber",
+   "cupboard",
+   "curios",
+   "cyclopscore",
+   "darkutils",
+   "deimos",
+   "dimstorage",
+   "directorscamera",
+   "drones",
+   "dungeoncrawl",
+   "dungeons_arise",
+   "durabilitytooltip",
+   "easy_npc",
+   "easy_piglins",
+   "easy_villagers",
+   "eccentrictome",
+   "eclipseui",
+   "edivadlib",
+   "elevatorid",
+   "emojiful",
+   "enderio",
+   "enderio_conduit_opt",
+   "enderio_endergy",
+   "enderio_evolution",
+   "energizedpower",
+   "epherolib",
+   "evilcraft",
+   "exoconfig",
+   "explorerscompass",
+   "explosiveenhancement",
+   "extendedae",
+   "extradisks",
+   "extrastorage",
+   "fastbench",
+   "fastfurnace",
+   "ferritecore",
+   "findme",
+   "flatbedrock",
+   "flowerpatch",
+   "fluxnetworks",
+   "forbidden_arcanus",
+   "forgeconfigapiport",
+   "forgeendertech",
+   "fragmentum",
+   "framedblocks",
+   "framework",
+   "ftbbackups3",
+   "ftbchunks",
+   "ftbessentials",
+   "ftbic",
+   "ftblibrary",
+   "ftbranks",
+   "ftbteams",
+   "ftbultimine",
+   "ftbxmodcompat",
+   "fusion",
+   "fzzy_config",
+   "gateways",
+   "geckolib",
+   "generatorgalore",
+   "getittogetherdrops",
+   "glassential",
+   "glitchcore",
+   "glodium",
+   "goblintraders",
+   "graveless",
+   "growthacceleratortiers",
+   "guideme",
+   "heads",
+   "horsingaround",
+   "hpslib",
+   "hugestructureblocks",
+   "iceandfire",
+   "iceberg",
+   "infinity_cave",
+   "integratedcrafting",
+   "integrateddynamics",
+   "integratedterminals",
+   "integratedtunnels",
+   "interdimensionalwirelesstransmitter",
+   "inventoryessentials",
+   "inventorysorter",
+   "inworldrecipes",
+   "ironfurnaces",
+   "ironjetpacks",
+   "irons_artifice",
+   "irons_jewelry",
+   "irons_lib",
+   "iska_lib",
+   "itemcollectors",
+   "jade",
+   "jamlib",
+   "jearchaeology",
+   "jei",
+   "jei_mekanism_multiblocks",
+   "journeymap",
+   "jumpboat",
+   "jupiter",
+   "justdirefuels",
+   "justdirethings",
+   "justenoughbreeding",
+   "justenoughrecipesharing",
+   "konkrete",
+   "laserbridges",
+   "laserio",
+   "libtooltips",
+   "limacore",
+   "lithostitched",
+   "lootr",
+   "ltxi",
+   "magnumtorch",
+   "mahoutsukai",
+   "maxhealthfix",
+   "mcjtylib",
+   "mcwfurnitures",
+   "meinfinitycell",
+   "mekanism",
+   "mekanismgenerators",
+   "melody",
+   "merequester",
+   "mezz_config_gui",
+   "mffs",
+   "modernfix",
+   "modonomicon",
+   "moonlight",
+   "moredragoneggs",
+   "mutantmonsters",
+   "mysticalagradditions",
+   "mysticalagriculture",
+   "mysticalautomation",
+   "mysticalcustomization",
+   "nanitelibrary",
+   "naturalsizes",
+   "naturescompass",
+   "nautec",
+   "neosync",
+   "neovitae",
+   "nerb",
+   "network_tool_plus",
+   "nomorecraters",
+   "nullscape",
+   "nutritional",
+   "nyctography",
+   "occultcooking",
+   "occultedjars",
+   "occultism",
+   "ohthetreesyoullgrow",
+   "packforge",
+   "pantryforblockheads",
+   "paraglider",
+   "patchouli",
+   "peekaboo",
+   "pfartifact",
+   "pfassembly",
+   "pfboss",
+   "pfbuilder",
+   "pfcrafting",
+   "pfdomains",
+   "pffarms",
+   "pfmachines",
+   "pfmining",
+   "pfmorph",
+   "pfprocedes",
+   "pfquests",
+   "pfresources",
+   "pfstellar",
+   "pfstorage",
+   "pftools",
+   "pigpen",
+   "pipe_graph",
+   "pipez",
+   "pipez_optimizer",
+   "placebo",
+   "plonk",
+   "polylib",
+   "potentials",
+   "potionsmaster",
+   "powah",
+   "prickle",
+   "productivefarming",
+   "productivemetalworks",
+   "puzzleslib",
+   "pylons",
+   "railcraft",
+   "rechiseled",
+   "rechiseledae",
+   "recursiveae2patternprovider",
+   "refinedcooking",
+   "refinedflowanalytics",
+   "refinedfluidsubstitution",
+   "refinedstorage",
+   "refinedstorage_curios_integration",
+   "refinedstorage_jei_integration",
+   "refinedstorage_quartz_arsenal",
+   "refinedtypes",
+   "reliquary",
+   "repeatable_trial_vaults",
+   "replication",
+   "resettable_trial_chambers",
+   "resourcefulconfig",
+   "resourcefullib",
+   "rftoolsbase",
+   "rftoolsbuilder",
+   "rftoolspower",
+   "rftoolsutility",
+   "rightclickharvest",
+   "rsinfinitybooster",
+   "rsinsertexportupgrade",
+   "rsrreforged",
+   "runelic",
+   "scannable",
+   "scholar",
+   "sdrp",
+   "searchables",
+   "sgearmetalworks",
+   "shatterlib",
+   "silentgear",
+   "silentgems",
+   "silentlib",
+   "simple_weather",
+   "simplemagnets",
+   "sky_aesthetics",
+   "smartbrainlib",
+   "snassets",
+   "solonion",
+   "spark",
+   "spider_overhaul",
+   "squatgrow",
+   "stellaris",
+   "stepcrafter",
+   "structurify",
+   "supermartijn642configlib",
+   "supermartijn642corelib",
+   "t_and_t",
+   "tectonic",
+   "terrablender",
+   "tesseract_api",
+   "thaumaturge",
+   "the_bumblezone",
+   "theurgy",
+   "thunderrelics",
+   "titanium",
+   "toolkit",
+   "tramplestopper",
+   "transparentae2",
+   "trashcans",
+   "trashslot",
+   "travelerstitles",
+   "trenzalore",
+   "trimeffects",
+   "underground_bunkers",
+   "underwater_village",
+   "universalgrid",
+   "uranus",
+   "valhelsia_core",
+   "villagesandpillages",
+   "volumetrics",
+   "whatthebucket",
+   "witchery",
+   "witchery_forbidden_magic",
+   "wits",
+   "wstweaks",
+   "xnet",
+   "xpbook",
+   "xycraft_core",
+   "xycraft_machines",
+   "xycraft_world",
+   "yungsapi",
+   "yungsbridges",
+   "yungscavebiomes",
+   "yungsextras"
+  ],
+  "pack": "n-tech-modiverse-2",
+  "sig": "fFkFmUhJ3w3bu4kGgSDL4dDv/qFV0M8xcrVOy2sE83vCSUhuefPPZXto3SQp0VNFqJxia+CTLge0eKmy+G4aAg=="
+ },
+ "managedDirs": [
+  "packforge/datapack",
+  "packforge/resourcepack",
+  "packforge/unify",
+  "packforge/branding",
+  "packforge/statues",
+  "packforge/crystals",
+  "packforge/crops",
+  "config/ftbquests/quests",
+  "config/mysticalcustomization/crops"
+ ]
+}
