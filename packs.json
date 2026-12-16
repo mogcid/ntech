@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "- Corrige le crash au clic droit sur un bloc en multijoueur (PF Artifact 0.109.6).\n- La touche M ouvre le Morphe : elle n'est plus prise par la carte FTB Chunks ni la vision nocturne de Stellaris (nouvelles installations).",
-   "changelog_en": "- Fixes the crash when right-clicking a block in multiplayer (PF Artifact 0.109.6).\n- The M key opens the Morph: no longer taken by the FTB Chunks map or Stellaris night vision (new installs).",
-   "date": "2026-12-16T13:21:07+00:00",
+   "changelog": "- Les monstres tués par ton Morphe comptent comme les tiens (défi de la semaine, métiers, argent, butin, XP) quand tu es en ligne (PF Morphe 0.4.3).\n- La Crafting Table se fabrique à nouveau avec 4 planches.",
+   "changelog_en": "- Monsters killed by your Morph count as yours (weekly challenge, jobs, money, loot, XP) while you are online (PF Morph 0.4.3).\n- The Crafting Table is crafted from 4 planks again.",
+   "date": "2026-12-16T13:41:35+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
