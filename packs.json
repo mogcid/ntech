@@ -64,6 +64,18 @@
    "changelog_en": "Naquadah ore added to the Mining dimension (y 70-240): naquadah had no source, which blocked the naquadah crystal and bee.",
    "date": "2026-11-28T07:05:25+00:00",
    "server": "135.125.189.10:25567"
+  },
+  {
+   "slug": "n-tech-modiverse-2",
+   "name": "N-Tech Modiverse 2",
+   "version": "1.0.0",
+   "mc": "26.1.2",
+   "summary": "",
+   "about": "",
+   "manifest": "packs/n-tech-modiverse-2.json",
+   "changelog": "Première version de N-Tech Modiverse 2 (Minecraft 26.1.2, NeoForge).\n- Plus de 500 mods, mode Expert, progression par l'arbre de quêtes (PF Quests).\n- Le Nexus : 50 paliers, un Nexus Ingot par palier.\n- Hall de départ, domaines, monde de minage avec foreuse, Marché des mods.\n- Économie : boutique, Port de vente automatique, compte d'équipe (/banque).\n- PackForge Artifact : stockage, machines et générateurs de tous les mods.\n- Serveur : nuit à 50 % des joueurs, AFK après 10 minutes, coordonnées à la mort.",
+   "changelog_en": "First release of N-Tech Modiverse 2 (Minecraft 26.1.2, NeoForge).\n- 500+ mods, Expert mode, progression through the quest tree (PF Quests).\n- The Nexus: 50 tiers, one Nexus Ingot per tier.\n- Starting hall, domains, mining world with drill, Mod Market.\n- Economy: shop, automatic Sell Port, team bank (/banque).\n- PackForge Artifact: storage, machines and generators from every mod.\n- Server: night skipped at 50 % sleeping, AFK after 10 minutes, death coordinates.",
+   "date": "2026-12-16T09:35:03+00:00"
   }
  ],
  "launcher": {
@@ -80,7 +92,7 @@
    "n-tech-rockblock-3": 0,
    "n-tech-microverse": 0,
    "n-tech-modiverse": 0,
-   "n-tech-modiverse-2": 0
+   "n-tech-modiverse-2": 4
   }
  }
 }
