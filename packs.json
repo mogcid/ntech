@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.9",
+   "version": "1.0.10",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Manual Rolling Machine : 4 Iron Gear (Gear Die dans la Forge Press) au lieu des Bronze Gear. PF Artifact 0.109.12 : Maj + clic sur le résultat du craft fait une pile entière d'un coup.",
-   "changelog_en": "Manual Rolling Machine: 4 Iron Gears (Gear Die in the Forge Press) instead of Bronze Gears. PF Artifact 0.109.12: shift-click on the craft result makes a full stack at once.",
-   "date": "2026-12-17T10:05:55+00:00",
+   "changelog": "Outils : sans la voie Artifact, les outils en main (houe, hache, pioche…) marchent de nouveau normalement (Artifact 0.109.13).",
+   "changelog_en": "Tools: without the Artifact path, held tools (hoe, axe, pickaxe…) work normally again (Artifact 0.109.13).",
+   "date": "2026-12-17T14:14:10+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
