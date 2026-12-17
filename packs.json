@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.7",
+   "version": "1.0.8",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "- Artefact : le « + » de JEI remplit de nouveau la grille pour les recettes avec des cases vides\n- Inferium : les minerais d'Inferium du Nether et de l'End ne se génèrent plus, le Morphe ne les mine plus",
-   "changelog_en": "- Artifact: JEI \"+\" fills the grid again for recipes with empty cells\n- Inferium: Nether and End Inferium ores no longer generate, the Morph no longer mines them",
-   "date": "2026-12-16T20:51:38+00:00",
+   "changelog": "PF Tools 1.3.2 : Gear Die et Rod Die pour la Forge Press (engrenages et tiges au début, Manual Rolling Machine faisable).",
+   "changelog_en": "PF Tools 1.3.2: Gear Die and Rod Die for the Forge Press (early gears and rods, Manual Rolling Machine craftable).",
+   "date": "2026-12-17T09:29:53+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
