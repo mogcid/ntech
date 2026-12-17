@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.11",
+   "version": "1.0.12",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Artifact : la nourriture éternelle (Eternal Steak, Everlasting Beef) est mangée dès qu'on a faim ; en Expert, les recettes remplacées (four vanilla…) ne se font plus à l'établi. Shop : les récoltes de Productive Farming se vendent.",
-   "changelog_en": "Artifact: eternal food (Eternal Steak, Everlasting Beef) is eaten as soon as you are hungry; in Expert, replaced recipes (vanilla furnace…) can no longer be crafted at the table. Shop: Productive Farming crops can be sold.",
-   "date": "2026-12-17T15:13:17+00:00",
+   "changelog": "PF Storage : import et export réglés par faces comme Assembly (Haut, Gauche, Avant, Droite, Bas, Arrière ; clic : off, entrée, sortie, les deux ; plusieurs faces à la fois). Artefact : le « + » de JEI dans l'onglet Craft montre en rouge ce qui manque ; les onglets de l'Éveil (Énergie, Tech, Fluides, Farming, Multibloc) s'ouvrent maintenant sans Marché des mods.",
+   "changelog_en": "PF Storage: import and export set per face like Assembly (Top, Left, Front, Right, Bottom, Back; click: off, input, output, both; several faces at once). Artifact: JEI's \"+\" in the Craft tab shows missing ingredients in red; Awakening tabs (Energy, Tech, Fluids, Farming, Multiblock) now open without the mod market.",
+   "date": "2026-12-17T20:20:03+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
