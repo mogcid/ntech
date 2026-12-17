@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.10",
+   "version": "1.0.11",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Outils : sans la voie Artifact, les outils en main (houe, hache, pioche…) marchent de nouveau normalement (Artifact 0.109.13).",
-   "changelog_en": "Tools: without the Artifact path, held tools (hoe, axe, pickaxe…) work normally again (Artifact 0.109.13).",
-   "date": "2026-12-17T14:14:10+00:00",
+   "changelog": "Artifact : la nourriture éternelle (Eternal Steak, Everlasting Beef) est mangée dès qu'on a faim ; en Expert, les recettes remplacées (four vanilla…) ne se font plus à l'établi. Shop : les récoltes de Productive Farming se vendent.",
+   "changelog_en": "Artifact: eternal food (Eternal Steak, Everlasting Beef) is eaten as soon as you are hungry; in Expert, replaced recipes (vanilla furnace…) can no longer be crafted at the table. Shop: Productive Farming crops can be sold.",
+   "date": "2026-12-17T15:13:17+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
