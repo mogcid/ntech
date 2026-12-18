@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.13",
+   "version": "1.0.14",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Vol autorisé sur le serveur. Livre de quêtes : nouvel arbre de progression lisible (Fait / À faire / Plus tard, nom et objet sur chaque case) et chapitres corrigés (plus de plaques ni de fils impossibles au début : plaques au laminoir de Railcraft, câbles en machine, ordre des quêtes revu). Artifact : les goo donnent directement le Celestigem et les autres minerais de Just Dire Things ; la presse et les autres machines acceptent le même fil, la même plaque ou le même lingot d'un autre mod comme objet voulu. Morphe : argile, boutons Aucun / Minerais, tri du sac, le sac se vide dans le nid.",
-   "changelog_en": "Flight allowed on the server. Quest book: new readable progression tree (Done / To do / Later, name and item on each node) and fixed chapters (no impossible plates or wires early: plates from Railcraft's Rolling Machine, cables made in machines, quest order reviewed). Artifact: goo gives Celestigem and the other Just Dire Things ores directly; the press and other machines accept the same wire, plate or ingot from another mod as the wanted item. Morph: clay, None / Ores buttons, bag sorting, the bag empties into the nest.",
-   "date": "2026-12-18T09:54:43+00:00",
+   "changelog": "Quêtes Energized Power : n'importe quel silicium compte, et en Expert la quête indique le Silicon de PF Assembly (Grinder puis four) demandé par le Basic Machine Frame. Artifact : tous les textes manquants ajoutés (Éveil dans l'onglet Analyse, Stockage, Usine, outils).",
+   "changelog_en": "Energized Power quests: any silicon counts, and in Expert the quest points to the PF Assembly Silicon (Grinder then furnace) needed by the Basic Machine Frame. Artifact: all missing texts added (Awakening in the Analysis tab, Storage, Factory, tools).",
+   "date": "2026-12-18T10:09:55+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
