@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.16",
+   "version": "1.0.17",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Artifact : la Foundry de Productive Metalworks fond et allie comme le vrai mod (fer + charbon : Molten Steel, or + poudre de blaze : Molten Blaze Gold, et tous les autres alliages) ; la Casting Table peut donc faire l'Ingot Cast. Les multiblocs prennent aussi les blocs de l'inventaire. Infobulle de la case d'entrée de l'onglet Tech reformulée. Thaumaturge : plus besoin de dormir pour la recette de la Salis Mundus.",
-   "changelog_en": "Artifact: the Productive Metalworks Foundry melts and alloys like the real mod (iron + coal: Molten Steel, gold + blaze powder: Molten Blaze Gold, and every other alloy), so the Casting Table can make the Ingot Cast. Multiblocks also take blocks from the inventory. Reworded tooltip of the Tech tab input slot. Thaumaturge: no need to sleep for the Salis Mundus recipe anymore.",
-   "date": "2026-12-18T12:40:34+00:00",
+   "changelog": "Artefact : la case d'entrée de l'onglet Tech enregistre bien le clic (objet ou tag) ; une machine qui produit un fluide s'arrête à la quantité demandée ; la Foundry fond les lingots d'or et de fer pour les alliages (Molten Netherite, Blaze Gold). PF Storage : un import ou un export avec une liste vide fait passer tous les objets.",
+   "changelog_en": "Artifact: the Tech tab input slot now saves the click (item or tag); a machine making a fluid stops at the requested amount; the Foundry melts gold and iron ingots for alloys (Molten Netherite, Blaze Gold). PF Storage: an import or export with an empty list moves every item.",
+   "date": "2026-12-18T17:05:47+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
