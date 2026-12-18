@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.12",
+   "version": "1.0.13",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "PF Storage : import et export réglés par faces comme Assembly (Haut, Gauche, Avant, Droite, Bas, Arrière ; clic : off, entrée, sortie, les deux ; plusieurs faces à la fois). Artefact : le « + » de JEI dans l'onglet Craft montre en rouge ce qui manque ; les onglets de l'Éveil (Énergie, Tech, Fluides, Farming, Multibloc) s'ouvrent maintenant sans Marché des mods.",
-   "changelog_en": "PF Storage: import and export set per face like Assembly (Top, Left, Front, Right, Bottom, Back; click: off, input, output, both; several faces at once). Artifact: JEI's \"+\" in the Craft tab shows missing ingredients in red; Awakening tabs (Energy, Tech, Fluids, Farming, Multiblock) now open without the mod market.",
-   "date": "2026-12-17T20:20:03+00:00",
+   "changelog": "Vol autorisé sur le serveur. Livre de quêtes : nouvel arbre de progression lisible (Fait / À faire / Plus tard, nom et objet sur chaque case) et chapitres corrigés (plus de plaques ni de fils impossibles au début : plaques au laminoir de Railcraft, câbles en machine, ordre des quêtes revu). Artifact : les goo donnent directement le Celestigem et les autres minerais de Just Dire Things ; la presse et les autres machines acceptent le même fil, la même plaque ou le même lingot d'un autre mod comme objet voulu. Morphe : argile, boutons Aucun / Minerais, tri du sac, le sac se vide dans le nid.",
+   "changelog_en": "Flight allowed on the server. Quest book: new readable progression tree (Done / To do / Later, name and item on each node) and fixed chapters (no impossible plates or wires early: plates from Railcraft's Rolling Machine, cables made in machines, quest order reviewed). Artifact: goo gives Celestigem and the other Just Dire Things ores directly; the press and other machines accept the same wire, plate or ingot from another mod as the wanted item. Morph: clay, None / Ores buttons, bag sorting, the bag empties into the nest.",
+   "date": "2026-12-18T09:54:43+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
