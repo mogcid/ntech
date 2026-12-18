@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.14",
+   "version": "1.0.15",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Quêtes Energized Power : n'importe quel silicium compte, et en Expert la quête indique le Silicon de PF Assembly (Grinder puis four) demandé par le Basic Machine Frame. Artifact : tous les textes manquants ajoutés (Éveil dans l'onglet Analyse, Stockage, Usine, outils).",
-   "changelog_en": "Energized Power quests: any silicon counts, and in Expert the quest points to the PF Assembly Silicon (Grinder then furnace) needed by the Basic Machine Frame. Artifact: all missing texts added (Awakening in the Analysis tab, Storage, Factory, tools).",
-   "date": "2026-12-18T10:09:55+00:00",
+   "changelog": "Artifact : entrée façon Pipez dans l'onglet Tech (une machine sans objet voulu prend dans le stockage tout ce qui correspond à un objet ou un tag, par exemple #c:raw_materials, et qu'elle sait traiter). PF Morphe : cristaux de vis de Thaumaturge minables ; le nid ouvre l'écran du Morphe avec tout le sac et les tuyaux branchés dessus vident tout le sac. PF Storage : on peut de nouveau taper dans le champ texte des listes (import, export, filtres).",
+   "changelog_en": "Artifact: Pipez-like input in the Tech tab (a machine with no wanted item takes everything matching an item or a tag, e.g. #c:raw_materials, from the storage and processes it). PF Morphe: Thaumaturge vis crystals can be mined; the nest opens the Morph screen with the whole bag and pipes on it empty the whole bag. PF Storage: typing in the list text field works again (import, export, filters).",
+   "date": "2026-12-18T10:35:07+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
