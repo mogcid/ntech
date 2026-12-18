@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.19",
+   "version": "1.0.20",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Correctif : une conduite Pipez branchée (par exemple contre le Nexus) faisait planter le serveur ; c'est réparé (les conduites de chimie ne se branchent plus aux blocs de Mekanism). Artefact : les emplacements de l'onglet Reliques s'affichent même si Curios arrive après l'ouverture. PF Storage : sur la page Export, le premier clic sur une face la met en sortie.",
-   "changelog_en": "Fix: a connected Pipez pipe (for example next to the Nexus) crashed the server; fixed (chemical pipes no longer connect to Mekanism blocks). Artifact: the Relics tab slots show up even when Curios syncs after the window opens. PF Storage: on the Export page, the first click on a face sets it to output.",
-   "date": "2026-12-18T20:03:39+00:00",
+   "changelog": "Artefact : l'onglet Reliques affiche ses emplacements même si le jeu ne reçoit pas ceux de Curios (le serveur vérifie chaque relique) ; l'onglet Farming s'ouvre aussi avec un objet de ferme eu en main (graine trouvée, spawner récupéré, villageois), pas seulement fabriqué.",
+   "changelog_en": "Artifact: the Relics tab shows its slots even when the game does not receive the Curios ones (the server checks each relic); the Farming tab also opens with a farming item held (found seed, picked-up spawner, villager), not only crafted.",
+   "date": "2026-12-18T20:39:03+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
