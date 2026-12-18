@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.17",
+   "version": "1.0.18",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Artefact : la case d'entrée de l'onglet Tech enregistre bien le clic (objet ou tag) ; une machine qui produit un fluide s'arrête à la quantité demandée ; la Foundry fond les lingots d'or et de fer pour les alliages (Molten Netherite, Blaze Gold). PF Storage : un import ou un export avec une liste vide fait passer tous les objets.",
-   "changelog_en": "Artifact: the Tech tab input slot now saves the click (item or tag); a machine making a fluid stops at the requested amount; the Foundry melts gold and iron ingots for alloys (Molten Netherite, Blaze Gold). PF Storage: an import or export with an empty list moves every item.",
-   "date": "2026-12-18T17:05:47+00:00",
+   "changelog": "Correctif : la connexion au serveur plantait (Internal server error) à cause de la fonte des lingots de l'Artefact ; c'est réparé.",
+   "changelog_en": "Fix: joining the server crashed (Internal server error) because of the Artifact ingot melting; fixed.",
+   "date": "2026-12-18T17:12:36+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
