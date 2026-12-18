@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.15",
+   "version": "1.0.16",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Artifact : entrée façon Pipez dans l'onglet Tech (une machine sans objet voulu prend dans le stockage tout ce qui correspond à un objet ou un tag, par exemple #c:raw_materials, et qu'elle sait traiter). PF Morphe : cristaux de vis de Thaumaturge minables ; le nid ouvre l'écran du Morphe avec tout le sac et les tuyaux branchés dessus vident tout le sac. PF Storage : on peut de nouveau taper dans le champ texte des listes (import, export, filtres).",
-   "changelog_en": "Artifact: Pipez-like input in the Tech tab (a machine with no wanted item takes everything matching an item or a tag, e.g. #c:raw_materials, from the storage and processes it). PF Morphe: Thaumaturge vis crystals can be mined; the nest opens the Morph screen with the whole bag and pipes on it empty the whole bag. PF Storage: typing in the list text field works again (import, export, filters).",
-   "date": "2026-12-18T10:35:07+00:00",
+   "changelog": "Artifact : la Foundry de Productive Metalworks fond et allie comme le vrai mod (fer + charbon : Molten Steel, or + poudre de blaze : Molten Blaze Gold, et tous les autres alliages) ; la Casting Table peut donc faire l'Ingot Cast. Les multiblocs prennent aussi les blocs de l'inventaire. Infobulle de la case d'entrée de l'onglet Tech reformulée. Thaumaturge : plus besoin de dormir pour la recette de la Salis Mundus.",
+   "changelog_en": "Artifact: the Productive Metalworks Foundry melts and alloys like the real mod (iron + coal: Molten Steel, gold + blaze powder: Molten Blaze Gold, and every other alloy), so the Casting Table can make the Ingot Cast. Multiblocks also take blocks from the inventory. Reworded tooltip of the Tech tab input slot. Thaumaturge: no need to sleep for the Salis Mundus recipe anymore.",
+   "date": "2026-12-18T12:40:34+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
