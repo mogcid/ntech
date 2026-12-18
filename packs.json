@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.20",
+   "version": "1.0.21",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Artefact : l'onglet Reliques affiche ses emplacements même si le jeu ne reçoit pas ceux de Curios (le serveur vérifie chaque relique) ; l'onglet Farming s'ouvre aussi avec un objet de ferme eu en main (graine trouvée, spawner récupéré, villageois), pas seulement fabriqué.",
-   "changelog_en": "Artifact: the Relics tab shows its slots even when the game does not receive the Curios ones (the server checks each relic); the Farming tab also opens with a farming item held (found seed, picked-up spawner, villager), not only crafted.",
-   "date": "2026-12-18T20:39:03+00:00",
+   "changelog": "Artefact : l'onglet Reliques est enfin branché à Curios (ses emplacements s'affichent et prennent les reliques) ; l'onglet Farming s'ouvre aussi avec un objet de ferme eu en main.",
+   "changelog_en": "Artifact: the Relics tab is now hooked up to Curios (its slots show and take relics); the Farming tab also opens with a farming item held.",
+   "date": "2026-12-18T20:53:10+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
