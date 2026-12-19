@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.28",
+   "version": "1.0.29",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Beau temps permanent : la pluie et l'orage naturels ne commencent plus ; la météo lancée par un mod ou un rituel marche puis s'arrête au bout de 5 minutes. Artefact : une machine qui reprend son propre objet voulu (Crystal Growth Chamber qui multiplie le Crystallized Lapis Lazuli) garde sa graine dans le stockage, les autres machines n'y touchent plus.",
-   "changelog_en": "Permanent clear weather: natural rain and thunder no longer start; weather started by a mod or ritual works, then stops after 5 minutes. Artifact: a machine that reuses its own target (Crystal Growth Chamber multiplying Crystallized Lapis Lazuli) keeps its seed in storage, other machines no longer take it.",
-   "date": "2026-12-19T15:30:16+00:00",
+   "changelog": "Artefact : deux machines réglées sur le même objet qui se multiplie (Crystal Growth Chamber) ne se bloquent plus (« ne fabrique pas ») ; la production d'énergie du tick passe directement aux machines, même avec peu de batteries (Energizer « Out of energy »).",
+   "changelog_en": "Artifact: two machines set to the same self-multiplying item (Crystal Growth Chamber) no longer block each other (\"does not make\"); each tick's energy production goes straight to machines even with few batteries (Energizer \"Out of energy\").",
+   "date": "2026-12-19T15:51:27+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
