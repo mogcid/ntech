@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.25",
+   "version": "1.0.26",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Artefact, onglet Tech : les améliorations des autres mods se posent sur les machines (Speed et Energy Efficiency Upgrade Modules d'Energized Power, Overclocker et Parallel Processing d'FTB IC, augments Speed et Fuel d'Iron Furnaces, condensateurs d'Ender IO, Speed Upgrade de PF Machines).",
-   "changelog_en": "Artifact, Tech tab: other mods' upgrades go on machines (Energized Power Speed and Energy Efficiency Upgrade Modules, FTB IC Overclocker and Parallel Processing, Iron Furnaces Speed and Fuel augments, Ender IO capacitors, PF Machines Speed Upgrade).",
-   "date": "2026-12-19T09:40:01+00:00",
+   "changelog": "Artefact, onglet Tech : la recette de chaque machine au survol (vert : dans le stockage, rouge : manque ; ce qui est gardé ; durée et énergie) ; clic sur une machine : panneau de ses améliorations, clic sur une amélioration pour la retirer ; Crystal Growth Chamber : 2 modules de vitesse et 2 d'énergie comme le vrai mod. Reinforced Obsidian Block : Obsidian à la place des Grains of Infinity.",
+   "changelog_en": "Artifact, Tech tab: each machine's recipe on hover (green: in storage, red: missing; kept items; time and energy); click a machine: panel of its upgrades, click an upgrade to remove it; Crystal Growth Chamber: 2 speed and 2 energy modules like the real mod. Reinforced Obsidian Block: Obsidian instead of Grains of Infinity.",
+   "date": "2026-12-19T10:27:58+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
