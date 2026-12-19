@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.26",
+   "version": "1.0.27",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Artefact, onglet Tech : la recette de chaque machine au survol (vert : dans le stockage, rouge : manque ; ce qui est gardé ; durée et énergie) ; clic sur une machine : panneau de ses améliorations, clic sur une amélioration pour la retirer ; Crystal Growth Chamber : 2 modules de vitesse et 2 d'énergie comme le vrai mod. Reinforced Obsidian Block : Obsidian à la place des Grains of Infinity.",
-   "changelog_en": "Artifact, Tech tab: each machine's recipe on hover (green: in storage, red: missing; kept items; time and energy); click a machine: panel of its upgrades, click an upgrade to remove it; Crystal Growth Chamber: 2 speed and 2 energy modules like the real mod. Reinforced Obsidian Block: Obsidian instead of Grains of Infinity.",
-   "date": "2026-12-19T10:27:58+00:00",
+   "changelog": "Artefact : il continue de tourner quand tu es déconnecté (machines, fermes, générateurs de l'onglet Énergie, crafts auto), tu le reprends à la reconnexion ; clic sur une machine : choix de la recette quand il y en a plusieurs (ex. multiplier le Crystallized Lapis Lazuli). PF Morphe : la Glowstone.",
+   "changelog_en": "Artifact: it keeps running while you are offline (machines, farms, Energy tab generators, auto crafts), you get it back when you reconnect; click a machine: choose the recipe when there are several (e.g. multiply Crystallized Lapis Lazuli). PF Morphe: Glowstone.",
+   "date": "2026-12-19T11:38:57+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
