@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.30",
+   "version": "1.0.31",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Artefact : l'onglet Autocraft est enfin branché à AE2 (encoder des patterns, crafts automatiques) ; avant, la version du pack ne pouvait encoder aucun pattern.",
-   "changelog_en": "Artifact: the Autocraft tab is finally hooked to AE2 (encoding patterns, automatic crafts); before, the pack's version could not encode any pattern.",
-   "date": "2026-12-19T16:21:00+00:00",
+   "changelog": "Artefact : autocraft refait avec nos propres plans (plus rien d'AE2). Pose un Porte-plans dans une machine de l'onglet Tech, clique la machine puis « Encoder un plan » (prend un Plan vierge) ; l'onglet Autocraft lance les crafts vers la machine qui garde le plan. Plan vierge à l'Alloy Furnace, Porte-plans (9/27/81 plans) à l'établi. Growth Accelerator corrigé sur les budding.",
+   "changelog_en": "Artifact: autocrafting rebuilt with our own plans (no more AE2). Put a Plan Holder into a machine on the Tech tab, click the machine then « Encode a plan » (uses a Blank Plan); the Autocraft tab sends crafts to the machine holding the plan. Blank Plan in the Alloy Furnace, Plan Holders (9/27/81 plans) at the crafting table. Growth Accelerator fixed on budding blocks.",
+   "date": "2026-12-19T18:35:45+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
