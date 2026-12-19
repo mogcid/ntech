@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.29",
+   "version": "1.0.30",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Artefact : deux machines réglées sur le même objet qui se multiplie (Crystal Growth Chamber) ne se bloquent plus (« ne fabrique pas ») ; la production d'énergie du tick passe directement aux machines, même avec peu de batteries (Energizer « Out of energy »).",
-   "changelog_en": "Artifact: two machines set to the same self-multiplying item (Crystal Growth Chamber) no longer block each other (\"does not make\"); each tick's energy production goes straight to machines even with few batteries (Energizer \"Out of energy\").",
-   "date": "2026-12-19T15:51:27+00:00",
+   "changelog": "Artefact : l'onglet Autocraft est enfin branché à AE2 (encoder des patterns, crafts automatiques) ; avant, la version du pack ne pouvait encoder aucun pattern.",
+   "changelog_en": "Artifact: the Autocraft tab is finally hooked to AE2 (encoding patterns, automatic crafts); before, the pack's version could not encode any pattern.",
+   "date": "2026-12-19T16:21:00+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
