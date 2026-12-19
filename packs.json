@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.23",
+   "version": "1.0.24",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Artefact : 8 cases de coffre (2 rangées) ; l'amélioration Pile de PF Storage posée dans une case multiplie tous les coffres ; la Foundry accepte les Blaze Rods (et toutes les façons de fondre) ; la liste « ce que la machine sait faire » s'ouvre à droite de la carte ; l'Auto Trader sans métier dit quoi faire. PF Storage : coffres et barils plus grands (or 81, diamant 108, netherite 132 cases).",
-   "changelog_en": "Artifact: 8 chest slots (2 rows); a PF Storage Stack Upgrade placed in a slot multiplies every chest; the Foundry accepts Blaze Rods (and every way to melt); the “what this machine can make” list opens on the right of the map; an Auto Trader without a job says what to do. PF Storage: bigger chests and barrels (gold 81, diamond 108, netherite 132 slots).",
-   "date": "2026-12-18T22:45:10+00:00",
+   "changelog": "Artefact : le Budding Certus Quartz d'AE2 se farme dans l'onglet Farming (Growth Accelerator en option, 4 fois plus vite) ; clic droit dans le vide avec un Mysterious Cube : il s'ouvre et donne les presses de l'Inscriber, sans le poser.",
+   "changelog_en": "Artifact: AE2 Budding Certus Quartz can be farmed in the Farming tab (optional Growth Accelerator, 4 times faster); right-click in the air with a Mysterious Cube: it opens and gives the Inscriber presses, no need to place it.",
+   "date": "2026-12-19T09:09:56+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
