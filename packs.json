@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.32",
+   "version": "1.0.33",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Nouvelle map : le monde repart de zéro.\n- PackForge Atelier : réseau de stockage et d'autocraft ; tes vraies machines tournent dans un monde caché et s'ouvrent depuis le terminal (cellules 1k à 256k, plans, multiblocs).\n- Domaines : chaque joueur a sa propre map pour son domaine ; achats « Jour permanent » et « Pas de météo » dans la boutique.",
-   "changelog_en": "New map: the world starts over.\n- PackForge Atelier: storage and autocrafting network; your real machines run in a hidden world and open from the terminal (1k to 256k cells, plans, multiblocks).\n- Domains: each player gets their own map for their domain; \"Permanent day\" and \"No weather\" purchases in the shop.",
-   "date": "2026-12-21T07:30:55+00:00",
+   "changelog": "- PackForge Atelier ajouté (il manquait dans la 1.0.32).",
+   "changelog_en": "- PackForge Atelier added (it was missing from 1.0.32).",
+   "date": "2026-12-21T07:37:05+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
