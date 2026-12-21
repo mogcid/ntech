@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.37",
+   "version": "1.0.38",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "- Atelier : le réseau garde d'abord son énergie (5 secondes de consommation) avant d'en donner aux machines : le stockage reste ouvert avec un petit générateur.\n- Atelier : en cherchant dans le Stockage, les objets faisables à l'établi (avec un Assembler) apparaissent avec un « + » : clic pour les crafter.\n- Atelier : on peut taper dans la recherche de JEI quand le terminal est ouvert.\n- Atelier : les tables sans inventaire (Part Bench, Stonecutter…) se posent dans l'onglet Machines et font leurs plans dans le réseau.\n- Atelier : si l'écran d'une machine ne s'affiche pas, le terminal n'est plus bloqué.",
-   "changelog_en": "- Atelier: the network keeps its own energy first (5 seconds of use) before giving any to machines: storage stays open with a small generator.\n- Atelier: when searching the Storage, items made at the crafting table (with an Assembler) show with a \"+\": click to craft them.\n- Atelier: you can type in JEI's search while the terminal is open.\n- Atelier: tables without inventory (Part Bench, Stonecutter...) go in the Machines tab and run their plans in the network.\n- Atelier: if a machine's screen fails to show, the terminal no longer gets stuck.",
-   "date": "2026-12-21T10:27:11+00:00",
+   "changelog": "Atelier : établi intégré (le « + » marche sans rien poser), les machines ouvertes depuis le terminal ne se referment plus, recettes mieux lues (réactions et infusion avec chemical, ingrédients au choix ou composés, bonne couleur des pigments, sciure ; une recette illisible n'est plus proposée), Stonecutter, Smithing Table et Part Bench comme tables vérifiées, une pièce de multibloc seule est refusée, les réglages des multiblocs sont gardés.",
+   "changelog_en": "Atelier: built-in workbench (the « + » works without placing anything), machines opened from the terminal no longer close, recipes read better (reactions and infusion with chemicals, choice or compound ingredients, correct pigment colours, sawdust; unreadable recipes are no longer offered), Stonecutter, Smithing Table and Part Bench as verified tables, lone multiblock parts are refused, multiblock settings are kept.",
+   "date": "2026-12-21T12:22:13+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
