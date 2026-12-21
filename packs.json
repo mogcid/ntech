@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.31",
+   "version": "1.0.32",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Artefact : autocraft refait avec nos propres plans (plus rien d'AE2). Pose un Porte-plans dans une machine de l'onglet Tech, clique la machine puis « Encoder un plan » (prend un Plan vierge) ; l'onglet Autocraft lance les crafts vers la machine qui garde le plan. Plan vierge à l'Alloy Furnace, Porte-plans (9/27/81 plans) à l'établi. Growth Accelerator corrigé sur les budding.",
-   "changelog_en": "Artifact: autocrafting rebuilt with our own plans (no more AE2). Put a Plan Holder into a machine on the Tech tab, click the machine then « Encode a plan » (uses a Blank Plan); the Autocraft tab sends crafts to the machine holding the plan. Blank Plan in the Alloy Furnace, Plan Holders (9/27/81 plans) at the crafting table. Growth Accelerator fixed on budding blocks.",
-   "date": "2026-12-19T18:35:45+00:00",
+   "changelog": "Nouvelle map : le monde repart de zéro.\n- PackForge Atelier : réseau de stockage et d'autocraft ; tes vraies machines tournent dans un monde caché et s'ouvrent depuis le terminal (cellules 1k à 256k, plans, multiblocs).\n- Domaines : chaque joueur a sa propre map pour son domaine ; achats « Jour permanent » et « Pas de météo » dans la boutique.",
+   "changelog_en": "New map: the world starts over.\n- PackForge Atelier: storage and autocrafting network; your real machines run in a hidden world and open from the terminal (1k to 256k cells, plans, multiblocks).\n- Domains: each player gets their own map for their domain; \"Permanent day\" and \"No weather\" purchases in the shop.",
+   "date": "2026-12-21T07:30:55+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
