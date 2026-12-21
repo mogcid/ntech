@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.35",
+   "version": "1.0.36",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "- Atelier : grille d'établi 3x3 dans l'onglet Stockage (les ingrédients viennent du réseau, Maj + clic sur le résultat pour en faire le plus possible).\n- Atelier : avec un Assembler posé, toutes les recettes d'établi se craftent toutes seules, sans plan (énergie et un processeur par craft).\n- Atelier : le réseau consomme de l'énergie (selon le Cœur, les cellules et les machines) ; sans énergie, stockage et crafts en pause.\n- Voie Atelier : le kit donne un Coal Engine et 16 charbons (plus d'Etcher).",
-   "changelog_en": "- Atelier: 3x3 crafting grid in the Storage tab (ingredients come from the network, Shift + click the result to craft as many as possible).\n- Atelier: with an Assembler installed, every crafting table recipe is crafted automatically, no plan needed (energy and one processor per craft).\n- Atelier: the network uses energy (core, cells and machines); without energy, storage and crafts are paused.\n- Atelier path: the kit gives a Coal Engine and 16 coal (no more Etcher).",
-   "date": "2026-12-21T09:27:55+00:00",
+   "changelog": "- Atelier : sans énergie, on peut quand même ranger dans le stockage (le charbon peut entrer pour le générateur) ; seuls sortir et crafter demandent de l'énergie.\n- Atelier : la priorité des machines s'affiche et se règle avec + et -.",
+   "changelog_en": "- Atelier: without energy you can still store items (coal can go in for the generator); only taking out and crafting need energy.\n- Atelier: machine priority is shown and changes with + and -.",
+   "date": "2026-12-21T09:39:49+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
