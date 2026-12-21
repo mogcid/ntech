@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.38",
+   "version": "1.0.39",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : établi intégré (le « + » marche sans rien poser), les machines ouvertes depuis le terminal ne se referment plus, recettes mieux lues (réactions et infusion avec chemical, ingrédients au choix ou composés, bonne couleur des pigments, sciure ; une recette illisible n'est plus proposée), Stonecutter, Smithing Table et Part Bench comme tables vérifiées, une pièce de multibloc seule est refusée, les réglages des multiblocs sont gardés.",
-   "changelog_en": "Atelier: built-in workbench (the « + » works without placing anything), machines opened from the terminal no longer close, recipes read better (reactions and infusion with chemicals, choice or compound ingredients, correct pigment colours, sawdust; unreadable recipes are no longer offered), Stonecutter, Smithing Table and Part Bench as verified tables, lone multiblock parts are refused, multiblock settings are kept.",
-   "date": "2026-12-21T12:22:13+00:00",
+   "changelog": "Atelier : établi intégré avec le « + » sur les objets en stock que le réseau sait faire ; chaque machine s'ouvre avec ses propres données d'écran (fini la déconnexion du Four à minerais) ; un écran de machine illisible se referme avec un message au lieu de déconnecter ; les sources d'eau infinie se reprennent ; une machine qui plante ne bloque plus le réseau ; recettes mieux lues (pigments de la bonne couleur).",
+   "changelog_en": "Atelier: built-in workbench with « + » on stocked items the network can make; every machine opens with its own screen data (no more Ore Furnace disconnect); an unreadable machine screen closes with a message instead of disconnecting; infinite water sources can be taken back; a crashing machine no longer blocks the network; recipes read better (correct pigment colours).",
+   "date": "2026-12-21T13:48:10+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
