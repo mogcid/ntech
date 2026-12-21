@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.40",
+   "version": "1.0.41",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : les clics dans l'écran d'une machine ouverte depuis le terminal comptent enfin (poser du charbon, des minerais, prendre le résultat, ses boutons) : avant, le serveur les ignorait.",
-   "changelog_en": "Atelier: clicks in the screen of a machine opened from the terminal now count (placing fuel, ores, taking the result, its buttons): the server used to ignore them.",
-   "date": "2026-12-21T14:08:27+00:00",
+   "changelog": "Atelier : revenir d'une machine au terminal fonctionne de nouveau (le stockage et les ouvertures de machines répondent sans refermer le terminal) ; le « + » de JEI retrouve le terminal pour préremplir un plan.",
+   "changelog_en": "Atelier: going back from a machine to the terminal works again (storage and machine opening respond without reopening the terminal); the JEI \"+\" finds the terminal to prefill a plan.",
+   "date": "2026-12-21T15:54:08+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
