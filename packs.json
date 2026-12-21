@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.34",
+   "version": "1.0.35",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "- L'Artefact est retiré : PackForge Atelier le remplace (voie de stockage « PackForge Atelier » dans le livre de quêtes, avec son kit de départ).",
-   "changelog_en": "- The Artifact is removed: PackForge Atelier replaces it (\"PackForge Atelier\" storage path in the quest book, with its starter kit).",
-   "date": "2026-12-21T08:38:35+00:00",
+   "changelog": "- Atelier : grille d'établi 3x3 dans l'onglet Stockage (les ingrédients viennent du réseau, Maj + clic sur le résultat pour en faire le plus possible).\n- Atelier : avec un Assembler posé, toutes les recettes d'établi se craftent toutes seules, sans plan (énergie et un processeur par craft).\n- Atelier : le réseau consomme de l'énergie (selon le Cœur, les cellules et les machines) ; sans énergie, stockage et crafts en pause.\n- Voie Atelier : le kit donne un Coal Engine et 16 charbons (plus d'Etcher).",
+   "changelog_en": "- Atelier: 3x3 crafting grid in the Storage tab (ingredients come from the network, Shift + click the result to craft as many as possible).\n- Atelier: with an Assembler installed, every crafting table recipe is crafted automatically, no plan needed (energy and one processor per craft).\n- Atelier: the network uses energy (core, cells and machines); without energy, storage and crafts are paused.\n- Atelier path: the kit gives a Coal Engine and 16 coal (no more Etcher).",
+   "date": "2026-12-21T09:27:55+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
