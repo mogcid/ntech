@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.36",
+   "version": "1.0.37",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "- Atelier : sans énergie, on peut quand même ranger dans le stockage (le charbon peut entrer pour le générateur) ; seuls sortir et crafter demandent de l'énergie.\n- Atelier : la priorité des machines s'affiche et se règle avec + et -.",
-   "changelog_en": "- Atelier: without energy you can still store items (coal can go in for the generator); only taking out and crafting need energy.\n- Atelier: machine priority is shown and changes with + and -.",
-   "date": "2026-12-21T09:39:49+00:00",
+   "changelog": "- Atelier : le réseau garde d'abord son énergie (5 secondes de consommation) avant d'en donner aux machines : le stockage reste ouvert avec un petit générateur.\n- Atelier : en cherchant dans le Stockage, les objets faisables à l'établi (avec un Assembler) apparaissent avec un « + » : clic pour les crafter.\n- Atelier : on peut taper dans la recherche de JEI quand le terminal est ouvert.\n- Atelier : les tables sans inventaire (Part Bench, Stonecutter…) se posent dans l'onglet Machines et font leurs plans dans le réseau.\n- Atelier : si l'écran d'une machine ne s'affiche pas, le terminal n'est plus bloqué.",
+   "changelog_en": "- Atelier: the network keeps its own energy first (5 seconds of use) before giving any to machines: storage stays open with a small generator.\n- Atelier: when searching the Storage, items made at the crafting table (with an Assembler) show with a \"+\": click to craft them.\n- Atelier: you can type in JEI's search while the terminal is open.\n- Atelier: tables without inventory (Part Bench, Stonecutter...) go in the Machines tab and run their plans in the network.\n- Atelier: if a machine's screen fails to show, the terminal no longer gets stuck.",
+   "date": "2026-12-21T10:27:11+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
