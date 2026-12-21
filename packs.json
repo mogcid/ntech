@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.33",
+   "version": "1.0.34",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "- PackForge Atelier ajouté (il manquait dans la 1.0.32).",
-   "changelog_en": "- PackForge Atelier added (it was missing from 1.0.32).",
-   "date": "2026-12-21T07:37:05+00:00",
+   "changelog": "- L'Artefact est retiré : PackForge Atelier le remplace (voie de stockage « PackForge Atelier » dans le livre de quêtes, avec son kit de départ).",
+   "changelog_en": "- The Artifact is removed: PackForge Atelier replaces it (\"PackForge Atelier\" storage path in the quest book, with its starter kit).",
+   "date": "2026-12-21T08:38:35+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
