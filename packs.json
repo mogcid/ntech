@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.42",
+   "version": "1.0.43",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : le « + » de JEI sur une recette de craft remplit l'établi du terminal avec les objets du réseau (Maj : un stack par case), sans choisir de machine ; message si un ingrédient manque.",
-   "changelog_en": "Atelier: the JEI \"+\" on a crafting recipe fills the terminal crafting grid from the network (Shift: a stack per slot), no machine needed; message when an ingredient is missing.",
-   "date": "2026-12-21T17:39:03+00:00",
+   "changelog": "Atelier : ce que tu poses toi-même dans une machine (quartz dans un four, die ou fer dans la Forge Press) y reste, seuls les résultats reviennent au réseau ; Maj + « + » de JEI met la même quantité dans chaque case ; les ingrédients manquants sont en rouge dans JEI.",
+   "changelog_en": "Atelier: what you put yourself in a machine (quartz in a furnace, die or iron in the Forge Press) stays there, only results go back to the network; Shift + JEI \"+\" puts the same amount in each slot; missing ingredients are shown in red in JEI.",
+   "date": "2026-12-22T09:40:37+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
