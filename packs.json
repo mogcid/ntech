@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.45",
+   "version": "1.0.46",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : liste des multiblocs du pack dans l'onglet Machines (on choisit, le réseau le construit avec les blocs du stockage) ; le scanner refuse une structure incomplète ; la recherche du stockage se fait sur le nom ; les écrans ouverts depuis le terminal reçoivent les données de leur mod (Press Mold Maker). Le shuriken t'attend si tu meurs pendant son vol.",
-   "changelog_en": "Atelier: the pack's multiblock list in the Machines tab (pick one, the network builds it from storage); the scanner refuses an incomplete structure; storage search matches names; screens opened from the terminal get their mod's data (Press Mold Maker). The shuriken waits for you if you die while it flies.",
-   "date": "2026-12-22T15:28:04+00:00",
+   "changelog": "Atelier : la recherche du stockage ne montre plus les centaines d'objets jamais vus (seulement ton stock et ce que tes machines savent faire) ; dans la liste des multiblocs, chaque multibloc a sa fiche : couleur et type de pièce au choix (Fire Bricks, Heating Coil…), puis Construire.",
+   "changelog_en": "Atelier: storage search no longer lists hundreds of never-seen items (only your stock and what your machines can make); in the multiblock list each multiblock has a sheet: pick color and part type (Fire Bricks, Heating Coil…), then Build.",
+   "date": "2026-12-22T15:56:27+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
