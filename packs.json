@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.46",
+   "version": "1.0.47",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : la recherche du stockage ne montre plus les centaines d'objets jamais vus (seulement ton stock et ce que tes machines savent faire) ; dans la liste des multiblocs, chaque multibloc a sa fiche : couleur et type de pièce au choix (Fire Bricks, Heating Coil…), puis Construire.",
-   "changelog_en": "Atelier: storage search no longer lists hundreds of never-seen items (only your stock and what your machines can make); in the multiblock list each multiblock has a sheet: pick color and part type (Fire Bricks, Heating Coil…), then Build.",
-   "date": "2026-12-22T15:56:27+00:00",
+   "changelog": "Atelier : la fiche d'un multibloc permet d'enlever les couches de murs en trop et les pièces en plus (robinets, table…) ; elle montre le nombre de blocs et ce qui manque pour la version choisie.",
+   "changelog_en": "Atelier: a multiblock's sheet can remove extra wall layers and extra parts (taps, table…); it shows the block count and what is missing for the chosen version.",
+   "date": "2026-12-22T16:48:44+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
