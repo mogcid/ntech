@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.43",
+   "version": "1.0.44",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : ce que tu poses toi-même dans une machine (quartz dans un four, die ou fer dans la Forge Press) y reste, seuls les résultats reviennent au réseau ; Maj + « + » de JEI met la même quantité dans chaque case ; les ingrédients manquants sont en rouge dans JEI.",
-   "changelog_en": "Atelier: what you put yourself in a machine (quartz in a furnace, die or iron in the Forge Press) stays there, only results go back to the network; Shift + JEI \"+\" puts the same amount in each slot; missing ingredients are shown in red in JEI.",
-   "date": "2026-12-22T09:40:37+00:00",
+   "changelog": "Dragons, cyclopes et serpents de mer ne cassent plus les blocs ; le Morph attaque aussi ce qui s'en prend à toi (dragons compris) ; le shuriken t'attend si tu meurs pendant son vol ; Atelier : la goo de Just Dire Things se pose comme une machine (Block Placer, Block Breaker et pioche du stockage, réanimée au Sculk) ; le scanner n'ouvre plus l'écran des blocs.",
+   "changelog_en": "Dragons, cyclopes and sea serpents no longer break blocks; Morph also attacks whatever attacks you (dragons included); the shuriken waits for you if you die while it flies; Atelier: Just Dire Things goo installs as a machine (Block Placer, Block Breaker and pickaxe from storage, revived with Sculk); the scanner no longer opens block screens.",
+   "date": "2026-12-22T11:33:20+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
