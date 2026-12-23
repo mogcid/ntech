@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.58",
+   "version": "1.0.59",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : correctif Foundry / Casting Table / Casting Basin (structure vérifiée, moules posés sur la bonne table, métal fondu repris entre les étapes, chauffage électrique sans lave).",
-   "changelog_en": "Atelier: Foundry / Casting Table / Casting Basin fixes.",
-   "date": "2026-12-23T14:12:14+00:00",
+   "changelog": "Atelier 0.2.26 : correctifs Foundry.",
+   "changelog_en": "Atelier 0.2.26: Foundry fixes.",
+   "date": "2026-12-23T14:25:59+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
