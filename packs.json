@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.55",
+   "version": "1.0.56",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : dans « Ce qu'il faut », clique sur une ligne marquée < 1/3 > : la liste de toutes les façons de la faire s'ouvre (icônes, ✔ si tout est en stock), tu cliques celle que tu veux.",
-   "changelog_en": "Atelier: in the crafting preview, click a line marked < 1/3 > to open the list of every way to make it and pick one.",
-   "date": "2026-12-23T11:12:27+00:00",
+   "changelog": "Atelier : la liste des choix ne montre plus que les façons de faire avec ce que tu as en stock (plus de boucle : fondre un bloc qu'il faudrait d'abord couler).",
+   "changelog_en": "Atelier: the choice list now only shows ways you can make with what is in stock.",
+   "date": "2026-12-23T11:22:49+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
