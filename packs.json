@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.50",
+   "version": "1.0.51",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : liste des multiblocs construits avec ce que tu as ; la Foundry prend sa lave toute seule et garde ses métaux fondus pour les alliages ; Casting Table et Basin se posent comme des machines et mettent tout seuls le bon moule.",
-   "changelog_en": "Atelier: multiblock list built from what you have; the Foundry fills its own lava and keeps molten metals for alloys; Casting Table and Basin are placed like machines and set the right cast by themselves.",
-   "date": "2026-12-23T09:03:49+00:00",
+   "changelog": "Atelier : tu demandes un lingot, un moule ou un bloc et le réseau le fait sans plan : la Foundry fond ce que tu as, la Casting Table et le Basin coulent avec le bon moule. Un fluide n'est plus compté deux fois avec le « + » de JEI (720 mB au lieu de 360).",
+   "changelog_en": "Atelier: ask for an ingot, a cast or a block and the network makes it without a pattern: the Foundry melts what you have, the Casting Table and Basin pour with the right cast. A fluid is no longer counted twice with JEI's \"+\" (720 mB instead of 360).",
+   "date": "2026-12-23T09:34:28+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
