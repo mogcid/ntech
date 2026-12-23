@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.53",
+   "version": "1.0.54",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : la Foundry vide toute seule les Lava Bucket du stockage dans son tank (seau vide rendu) ; sans plan, le réseau prend ce que tu as le plus (tes lingots, pas ton unique Iron Gear) ; « Ce qu'il faut » montre en rouge la lave qui manque.",
-   "changelog_en": "Atelier: the Foundry empties Lava Buckets from storage into its tank (empty bucket returned); without a pattern, the network uses what you have most of (your ingots, not your only Iron Gear); \"What you need\" shows missing lava in red.",
-   "date": "2026-12-23T09:57:52+00:00",
+   "changelog": "Atelier : dans « Ce qu'il faut », clique sur une ligne marquée < 1/3 > pour choisir une autre recette ou un autre objet (lingot pour un moule, lingot ou bloc à fondre).",
+   "changelog_en": "Atelier: in the crafting preview, click a line marked < 1/3 > to pick another recipe or item.",
+   "date": "2026-12-23T11:02:27+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
