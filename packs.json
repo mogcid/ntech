@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.65",
+   "version": "1.0.66",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : le bouton « Garder » demande une confirmation (deuxième clic), pour ne plus créer de règle qui relance des crafts tout seul par erreur.",
-   "changelog_en": "Atelier: the Keep button now asks for confirmation.",
-   "date": "2026-12-23T16:37:56+00:00",
+   "changelog": "Atelier : l'Ingot Cast se fait de bout en bout sans plan (fonte, alliage Molten Steel, coulée, rangement) ; le réseau choisit la chaîne dont il a tout ; un craft annulé rend son métal fondu à la Foundry ; un fluide à garder sans cellule de fluide ne relance plus de craft sans fin.",
+   "changelog_en": "Atelier: Ingot Cast works end to end without a plan; cancelled crafts give molten metal back to the Foundry; fluid keep rules without a fluid cell no longer loop.",
+   "date": "2026-12-23T18:05:22+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
