@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.63",
+   "version": "1.0.64",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : les recettes de fonte des lingots (fer, or, argent, bronze, acier) reviennent dans la Foundry, l'Iron Ingot est proposé.",
-   "changelog_en": "Atelier: ingot melting recipes (iron, gold, silver, bronze, steel) are back in the Foundry.",
-   "date": "2026-12-23T16:16:53+00:00",
+   "changelog": "Atelier : la Foundry reçoit les métaux fondus pour faire l'alliage (Molten Steel) ; l'onglet Crafts affiche l'étape en cours ou ce qui bloque, sans survoler.",
+   "changelog_en": "Atelier: the Foundry now receives molten metals for alloying; the Crafts tab shows the current step or what blocks it.",
+   "date": "2026-12-23T16:27:06+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
