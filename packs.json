@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.49",
+   "version": "1.0.50",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : l'éditeur de multibloc devient un espace 3D de 32 × 32 × 32 : tu choisis un bloc dans la liste (pas besoin de l'avoir) et tu cliques pour le poser, molette pour zoomer. L'écran de la Steam Turbine s'ouvre depuis le terminal.",
-   "changelog_en": "Atelier: the multiblock editor is now a 32 × 32 × 32 3D space: pick a block from the list (no need to own it) and click to place it, wheel to zoom. The Steam Turbine screen opens from the terminal.",
-   "date": "2026-12-22T20:17:07+00:00",
+   "changelog": "Atelier : liste des multiblocs construits avec ce que tu as ; la Foundry prend sa lave toute seule et garde ses métaux fondus pour les alliages ; Casting Table et Basin se posent comme des machines et mettent tout seuls le bon moule.",
+   "changelog_en": "Atelier: multiblock list built from what you have; the Foundry fills its own lava and keeps molten metals for alloys; Casting Table and Basin are placed like machines and set the right cast by themselves.",
+   "date": "2026-12-23T09:03:49+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
