@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.51",
+   "version": "1.0.52",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : tu demandes un lingot, un moule ou un bloc et le réseau le fait sans plan : la Foundry fond ce que tu as, la Casting Table et le Basin coulent avec le bon moule. Un fluide n'est plus compté deux fois avec le « + » de JEI (720 mB au lieu de 360).",
-   "changelog_en": "Atelier: ask for an ingot, a cast or a block and the network makes it without a pattern: the Foundry melts what you have, the Casting Table and Basin pour with the right cast. A fluid is no longer counted twice with JEI's \"+\" (720 mB instead of 360).",
-   "date": "2026-12-23T09:34:28+00:00",
+   "changelog": "Atelier : sans plan, le réseau prend l'objet que tu as (n'importe quel lingot pour un moule, tes lingots de fer pour la fonte) et la recette la plus simple : le Molten Iron se fait par lingot, plus par nugget.",
+   "changelog_en": "Atelier: without a pattern, the network uses the item you have (any ingot for a cast, your iron ingots for melting) and the simplest recipe: Molten Iron is made from ingots, not nuggets.",
+   "date": "2026-12-23T09:45:55+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
