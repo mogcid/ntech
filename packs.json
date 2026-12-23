@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.70",
+   "version": "1.0.71",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : un plan fait avec le « + » de JEI sur la Casting Table ne compte plus le moule comme consommé (128 lingots = 1 Ingot Cast).",
-   "changelog_en": "Atelier: JEI-made casting plans keep the cast as a tool.",
-   "date": "2026-12-23T21:22:07+00:00",
+   "changelog": "Atelier : la Foundry fond 4 objets à la fois par étape au lieu de 2.",
+   "changelog_en": "Atelier: Foundry melts 4 items at a time per step.",
+   "date": "2026-12-23T21:37:39+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
