@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.67",
+   "version": "1.0.68",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : l'onglet Crafts dit quand une machine est bloquée, pleine d'un fluide que le réseau ne peut pas ranger (Creosote de la Coke Oven sans cellule de fluide).",
-   "changelog_en": "Atelier: the Crafts tab tells when a machine is stuck full of a by-product fluid.",
-   "date": "2026-12-23T18:15:56+00:00",
+   "changelog": "Atelier : un moule gardé (Ingot Cast) n'est plus compté comme consommé, 128 lingots = 1 seul moule ; bouton « Vider le métal fondu » sur la Foundry (coulé en lingots et rangé) ; les restes d'un craft annulé sont coulés en lingots.",
+   "changelog_en": "Atelier: kept casts are tools, not ingredients; Foundry 'Empty molten metal' button; cancelled crafts cast their leftovers into ingots.",
+   "date": "2026-12-23T20:48:27+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
