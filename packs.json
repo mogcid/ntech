@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.72",
+   "version": "1.0.73",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : l'objet demandé arrive au stockage dès qu'il sort, pas tout à la fin ; l'alliage de la Foundry démarre dès qu'il y a assez de métal fondu ; l'onglet Crafts dit quand la Foundry n'a plus de lave.",
-   "changelog_en": "Atelier: requested items reach storage as they are made; Foundry alloys as soon as enough metal is molten; Crafts tab shows when the Foundry is out of lava.",
-   "date": "2026-12-23T22:04:41+00:00",
+   "changelog": "Atelier : la Metal Press reçoit son moule (Wire Press Mold…) même si le plan JEI ne l'a pas ; l'Alloy Furnace ne reçoit plus le même objet dans deux cases (sa recette ne démarrait pas).",
+   "changelog_en": "Atelier: Metal Press gets its press mold; Alloy Furnace no longer gets the same item in two slots.",
+   "date": "2026-12-23T22:20:12+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
