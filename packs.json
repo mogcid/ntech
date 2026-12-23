@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.62",
+   "version": "1.0.63",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : la liste des choix montre toutes les façons de faire (Iron Ingot compris), ce qui est en stock en premier, sans boucle.",
-   "changelog_en": "Atelier: the choice list shows every way to make it (Iron Ingot included), in-stock first, no loops.",
-   "date": "2026-12-23T15:13:42+00:00",
+   "changelog": "Atelier : les recettes de fonte des lingots (fer, or, argent, bronze, acier) reviennent dans la Foundry, l'Iron Ingot est proposé.",
+   "changelog_en": "Atelier: ingot melting recipes (iron, gold, silver, bronze, steel) are back in the Foundry.",
+   "date": "2026-12-23T16:16:53+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
