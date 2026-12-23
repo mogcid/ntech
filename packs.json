@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.64",
+   "version": "1.0.65",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : la Foundry reçoit les métaux fondus pour faire l'alliage (Molten Steel) ; l'onglet Crafts affiche l'étape en cours ou ce qui bloque, sans survoler.",
-   "changelog_en": "Atelier: the Foundry now receives molten metals for alloying; the Crafts tab shows the current step or what blocks it.",
-   "date": "2026-12-23T16:27:06+00:00",
+   "changelog": "Atelier : le bouton « Garder » demande une confirmation (deuxième clic), pour ne plus créer de règle qui relance des crafts tout seul par erreur.",
+   "changelog_en": "Atelier: the Keep button now asks for confirmation.",
+   "date": "2026-12-23T16:37:56+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
