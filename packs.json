@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.59",
+   "version": "1.0.60",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier 0.2.26 : correctifs Foundry.",
-   "changelog_en": "Atelier 0.2.26: Foundry fixes.",
-   "date": "2026-12-23T14:25:59+00:00",
+   "changelog": "Atelier 0.2.27 : correctif import de la Foundry.",
+   "changelog_en": "Atelier 0.2.27: Foundry import fix.",
+   "date": "2026-12-23T14:38:54+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
