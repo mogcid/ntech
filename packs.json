@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.61",
+   "version": "1.0.62",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier 0.2.27 : version finale du correctif Foundry.",
-   "changelog_en": "Atelier 0.2.27: final Foundry fix build.",
-   "date": "2026-12-23T14:53:24+00:00",
+   "changelog": "Atelier : la liste des choix montre toutes les façons de faire (Iron Ingot compris), ce qui est en stock en premier, sans boucle.",
+   "changelog_en": "Atelier: the choice list shows every way to make it (Iron Ingot included), in-stock first, no loops.",
+   "date": "2026-12-23T15:13:42+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
