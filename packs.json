@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.76",
+   "version": "1.0.77",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : le carburant gardé dans une machine va dans sa case de carburant (l'Alloy Furnace restait éteinte) ; ce qui sort d'une machine revient au craft qui l'a remplie (deux crafts sur la même machine ne se volent plus).",
-   "changelog_en": "Atelier: kept fuel goes to the fuel slot; machine outputs go back to the craft that fed them.",
-   "date": "2026-12-24T10:56:26+00:00",
+   "changelog": "Atelier : les ingrédients d'un craft ne sont plus répartis dans deux cases de la machine (l'Alloy Furnace s'arrêtait).",
+   "changelog_en": "Atelier: craft ingredients no longer spread over two machine slots.",
+   "date": "2026-12-24T11:07:13+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
