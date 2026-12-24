@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.78",
+   "version": "1.0.79",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : bouton « Utiliser l'objet tenu » dans l'onglet Machines : une amélioration (Iron Furnaces…) ou un objet tenu au curseur s'utilise sur la machine comme un clic droit.",
-   "changelog_en": "Atelier: 'Use held item' button in the Machines tab applies upgrades (Iron Furnaces…) like a right-click.",
-   "date": "2026-12-24T11:22:57+00:00",
+   "changelog": "Atelier : un augment, une amélioration ou un module posé dans une machine (Iron Furnaces…) y reste, le réseau ne le reprend plus.",
+   "changelog_en": "Atelier: augments, upgrades and modules placed in a machine stay there.",
+   "date": "2026-12-24T11:32:46+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
