@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.75",
+   "version": "1.0.76",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : l'établi du terminal crafte plus vite (la recette n'est plus recherchée à chaque fois) et le shift-clic sur le résultat ne fait plus ramer.",
-   "changelog_en": "Atelier: terminal crafting grid is faster and shift-click crafting no longer lags.",
-   "date": "2026-12-24T10:47:04+00:00",
+   "changelog": "Atelier : le carburant gardé dans une machine va dans sa case de carburant (l'Alloy Furnace restait éteinte) ; ce qui sort d'une machine revient au craft qui l'a remplie (deux crafts sur la même machine ne se volent plus).",
+   "changelog_en": "Atelier: kept fuel goes to the fuel slot; machine outputs go back to the craft that fed them.",
+   "date": "2026-12-24T10:56:26+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
