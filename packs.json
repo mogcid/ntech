@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.79",
+   "version": "1.0.80",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : un augment, une amélioration ou un module posé dans une machine (Iron Furnaces…) y reste, le réseau ne le reprend plus.",
-   "changelog_en": "Atelier: augments, upgrades and modules placed in a machine stay there.",
-   "date": "2026-12-24T11:32:46+00:00",
+   "changelog": "Atelier : l'Extractor de XyCraft marche dans le réseau. L'Atelier construit le décor de la recette (bloc visé, eau, lave, catalyseur) ; le bloc visé est pris dans le stockage et rendu quand on change de recette.",
+   "changelog_en": "Atelier: the XyCraft Extractor works in the network; the Atelier builds the recipe's surroundings.",
+   "date": "2026-12-24T12:04:25+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
