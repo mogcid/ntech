@@ -1,7 +1,7 @@
 {
  "slug": "n-tech-nexus",
  "name": "N-Tech Nexus",
- "version": "1.0.17",
+ "version": "1.0.18",
  "mc": "1.21.1",
  "loader": "neoforge-21.1.256",
  "summary": "N-Tech Nexus est un modpack Minecraft 1.21.1 sous NeoForge, inspiré d’Enigmatica 2: Expert, qui mêle technologie, magie et exploration dans une progression exigeante.",
@@ -1633,46 +1633,46 @@
  ],
  "own": [
   {
-   "file": "packforge-0.37.1.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-nexus-1.0.17/packforge-0.37.1.jar",
-   "sha1": "45c09bb13df2f90288b8f08ca1c708e33d240e7d",
-   "size": 557712
+   "file": "packforge-0.83.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-nexus-1.0.18/packforge-0.83.2.jar",
+   "sha1": "a385ca6bc6aa1916c05bd5f22566afb994f0a72e",
+   "size": 8051716
   },
   {
-   "file": "pfmachines-0.26.0.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-nexus-1.0.17/pfmachines-0.26.0.jar",
-   "sha1": "6694e799779f55c4a8a3efa9414885fb8f2890c4",
-   "size": 819407
+   "file": "pfmachines-0.27.5.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-nexus-1.0.18/pfmachines-0.27.5.jar",
+   "sha1": "ea56cce033a339b159d327f260c0b78248ba1ca2",
+   "size": 900760
   },
   {
    "file": "pftools-0.10.7.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-nexus-1.0.17/pftools-0.10.7.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-nexus-1.0.18/pftools-0.10.7.jar",
    "sha1": "f4aad5fdc9a0cf4fd35cb7cc192d1601785cbdad",
    "size": 300960
   },
   {
    "file": "n-tech-polyglot-0.6.0.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-nexus-1.0.17/n-tech-polyglot-0.6.0.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-nexus-1.0.18/n-tech-polyglot-0.6.0.jar",
    "sha1": "75a75120735a26515145b40514309dbffca8b41a",
    "size": 545680133
   },
   {
    "file": "pfassembly-0.41.1.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-nexus-1.0.17/pfassembly-0.41.1.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-nexus-1.0.18/pfassembly-0.41.1.jar",
    "sha1": "ad70028ecf7f4aaca476f753edddad5ceff2026f",
    "size": 5014579
   },
   {
    "file": "pfstellar-0.10.1.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-nexus-1.0.17/pfstellar-0.10.1.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-nexus-1.0.18/pfstellar-0.10.1.jar",
    "sha1": "c77f53545c358baf37681558571669008870fe7b",
    "size": 1157784
   }
  ],
  "overrides": {
-  "url": "https://github.com/mogcid/ntech/releases/download/n-tech-nexus-1.0.17/n-tech-nexus-1.0.17-overrides.zip",
-  "sha1": "aa8b4952500b7e552545a1b3527b8f3b6681e97f",
-  "size": 7854318
+  "url": "https://github.com/mogcid/ntech/releases/download/n-tech-nexus-1.0.18/n-tech-nexus-1.0.18-overrides.zip",
+  "sha1": "0027ea1ca9a94c28f57b9938d8cff455fa6f4f0c",
+  "size": 7860836
  },
  "license": {
   "mods": [
