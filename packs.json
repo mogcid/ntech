@@ -53,19 +53,6 @@
    "server": "135.125.189.10:25567"
   },
   {
-   "slug": "n-tech-modiverse-2",
-   "name": "N-Tech Modiverse 2",
-   "version": "1.0.80",
-   "mc": "26.1.2",
-   "summary": "",
-   "about": "",
-   "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : l'Extractor de XyCraft marche dans le réseau. L'Atelier construit le décor de la recette (bloc visé, eau, lave, catalyseur) ; le bloc visé est pris dans le stockage et rendu quand on change de recette.",
-   "changelog_en": "Atelier: the XyCraft Extractor works in the network; the Atelier builds the recipe's surroundings.",
-   "date": "2026-12-24T12:04:25+00:00",
-   "server": "135.125.189.10:25570"
-  },
-  {
    "slug": "n-tech-nexus",
    "name": "N-Tech Nexus",
    "version": "1.0.18",
@@ -77,6 +64,19 @@
    "changelog_en": "Fix: the Immersive Engineering manual opens again (the Garden Cloche Thermionic Fabricator recipe crashed it).",
    "date": "2026-12-24T15:44:11+00:00",
    "server": "135.125.189.10:25566"
+  },
+  {
+   "slug": "n-tech-modiverse-2",
+   "name": "N-Tech Modiverse 2",
+   "version": "1.0.81",
+   "mc": "26.1.2",
+   "summary": "",
+   "about": "",
+   "manifest": "packs/n-tech-modiverse-2.json",
+   "changelog": "Atelier 0.2.45 : les objets que les machines savent faire seules apparaissent dans les craftables (même à 0 en stock) ; l'Extractor pose le feu tout seul.",
+   "changelog_en": "Atelier 0.2.45: items machines can make on their own now show as craftable (even with 0 in stock); the Extractor places fire by itself.",
+   "date": "2026-12-24T16:02:53+00:00",
+   "server": "135.125.189.10:25570"
   }
  ],
  "launcher": {
