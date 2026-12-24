@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.77",
+   "version": "1.0.78",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : les ingrédients d'un craft ne sont plus répartis dans deux cases de la machine (l'Alloy Furnace s'arrêtait).",
-   "changelog_en": "Atelier: craft ingredients no longer spread over two machine slots.",
-   "date": "2026-12-24T11:07:13+00:00",
+   "changelog": "Atelier : bouton « Utiliser l'objet tenu » dans l'onglet Machines : une amélioration (Iron Furnaces…) ou un objet tenu au curseur s'utilise sur la machine comme un clic droit.",
+   "changelog_en": "Atelier: 'Use held item' button in the Machines tab applies upgrades (Iron Furnaces…) like a right-click.",
+   "date": "2026-12-24T11:22:57+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
