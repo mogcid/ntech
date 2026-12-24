@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.81",
+   "version": "1.0.82",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier 0.2.45 : les objets que les machines savent faire seules apparaissent dans les craftables (même à 0 en stock) ; l'Extractor pose le feu tout seul.",
-   "changelog_en": "Atelier 0.2.45: items machines can make on their own now show as craftable (even with 0 in stock); the Extractor places fire by itself.",
-   "date": "2026-12-24T16:02:53+00:00",
+   "changelog": "Atelier 0.2.46 : l'Extractor pose un Netherrack sous le feu pour qu'il ne s'éteigne pas (Grains of Infinity).",
+   "changelog_en": "Atelier 0.2.46: the Extractor places Netherrack under the fire so it stays lit (Grains of Infinity).",
+   "date": "2026-12-24T16:14:57+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
