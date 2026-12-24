@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.73",
+   "version": "1.0.74",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier : la Metal Press reçoit son moule (Wire Press Mold…) même si le plan JEI ne l'a pas ; l'Alloy Furnace ne reçoit plus le même objet dans deux cases (sa recette ne démarrait pas).",
-   "changelog_en": "Atelier: Metal Press gets its press mold; Alloy Furnace no longer gets the same item in two slots.",
-   "date": "2026-12-23T22:20:12+00:00",
+   "changelog": "Atelier : une machine d'un autre type qui a la même recette (Induction Smelter à côté de l'Alloy Furnace) prend aussi les crafts du plan, sans le refaire.",
+   "changelog_en": "Atelier: machines of another type with the same recipe (Induction Smelter next to an Alloy Furnace) share the plan's crafts.",
+   "date": "2026-12-24T10:41:21+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
