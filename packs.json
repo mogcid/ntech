@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.86",
+   "version": "1.0.87",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier 0.2.50 : ce qui sort d'un craft remonte en haut du stockage une minute ; « @mod » marche dans la liste des plans ; plus d'objets à 0 en trop dans la recherche",
-   "changelog_en": "Atelier 0.2.50: crafted items go to the top of storage for a minute; @mod works in the plan list; no more extra zero-count items in search",
-   "date": "2026-12-25T11:14:04+00:00",
+   "changelog": "Atelier 0.2.51 : l'hévéa démarre avec une simple Hevea Sapling (plus besoin de Hevea Log)",
+   "changelog_en": "Atelier 0.2.51: hevea starts from a Hevea Sapling (no Hevea Log needed)",
+   "date": "2026-12-25T15:11:07+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
