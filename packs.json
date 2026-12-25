@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.84",
+   "version": "1.0.85",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier 0.2.48 : les Item Cell affichent leur vraie taille (1k, 4k, 16k, 64k, 256k)",
-   "changelog_en": "Atelier 0.2.48: Item Cells show their real size (1k, 4k, 16k, 64k, 256k)",
-   "date": "2026-12-25T10:45:21+00:00",
+   "changelog": "Atelier 0.2.49 : un craft affiché complet se lance (le surplus d'une étape n'est plus réclamé au stockage)",
+   "changelog_en": "Atelier 0.2.49: a craft shown as complete now starts (a step's surplus is no longer taken from storage)",
+   "date": "2026-12-25T10:57:19+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
