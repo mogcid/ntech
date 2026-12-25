@@ -68,14 +68,14 @@
   {
    "slug": "n-tech-modiverse-2",
    "name": "N-Tech Modiverse 2",
-   "version": "1.0.83",
+   "version": "1.0.84",
    "mc": "26.1.2",
    "summary": "",
    "about": "",
    "manifest": "packs/n-tech-modiverse-2.json",
-   "changelog": "Atelier 0.2.47 : l'hévéa s'automatise (tronc + Latex Tap posés par l'Atelier pour le Coagulation Basin et le Latex Extractor)",
-   "changelog_en": "Atelier 0.2.47: hevea automation (trunk + Latex Tap placed by the Atelier for the Coagulation Basin and Latex Extractor)",
-   "date": "2026-12-25T01:12:49+00:00",
+   "changelog": "Atelier 0.2.48 : les Item Cell affichent leur vraie taille (1k, 4k, 16k, 64k, 256k)",
+   "changelog_en": "Atelier 0.2.48: Item Cells show their real size (1k, 4k, 16k, 64k, 256k)",
+   "date": "2026-12-25T10:45:21+00:00",
    "server": "135.125.189.10:25570"
   }
  ],
