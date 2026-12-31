@@ -81,14 +81,14 @@
   {
    "slug": "n-tech-voyager",
    "name": "N-Tech Voyager",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "mc": "1.21.1",
    "summary": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "about": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "manifest": "packs/n-tech-voyager.json",
-   "changelog": "Première version de N-Tech Voyager.\n- Tu te réveilles dans une épave, avec un petit robot et un monde par ressource.\n- Chaque joueur a son propre vaisseau. Une équipe FTB partage celui de son chef.\n- Livre de quêtes complet, arbre de talents, boss et vraie fin.",
-   "changelog_en": "First version of N-Tech Voyager.\n- You wake up in a wreck, with a small robot and one world per resource.\n- Every player has their own ship. An FTB party shares the ship of its leader.\n- Complete quest book, talent tree, bosses and a real ending.",
-   "date": "2026-12-31T13:30:34+00:00"
+   "changelog": "- Quêtes : agrandir le vaisseau compte dans n'importe quel ordre (une Salle vide avant la Serre est validée tout de suite).\n- Débris : 8 tombent à chaque sortie au lieu de 4, et 2 par Survey Beacon au lieu de 1.\n- Caisses : 3 Glass Shards au lieu de 1.\n- Cryo Pods : 4 animaux au lieu de 2, dont toujours 2 animaux de ferme.",
+   "changelog_en": "- Quests: ship rooms now count in any order (an Empty room before the Greenhouse is validated right away).\n- Debris: 8 pieces fall on every trip instead of 4, and 2 per Survey Beacon instead of 1.\n- Crates: 3 Glass Shards instead of 1.\n- Cryo Pods: 4 animals instead of 2, always including 2 farm animals.",
+   "date": "2026-12-31T15:54:59+00:00"
   }
  ],
  "launcher": {
