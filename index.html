@@ -37,9 +37,28 @@
   #launcher-count { color: var(--muted); font-size: 13px; margin-top: 6px; min-height: 1em; }
   ol { color: var(--muted); }
   ol b { color: var(--fg); }
+  nav { display: flex; gap: 18px; justify-content: center; padding: 14px 16px 0; font-size: 14px; flex-wrap: wrap; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a:hover { color: var(--fg); }
+  .forge { background: var(--panel); border-radius: 14px; padding: 24px; margin-top: 40px; }
+  .forge h2 { margin-top: 0; }
+  .forge .dl { margin-top: 12px; }
+  .ghost { background: transparent; border: 1px solid #2c3040; color: var(--fg); }
+  .features { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; margin-top: 16px; }
+  .feature { background: var(--bg); border-radius: 10px; padding: 14px; font-size: 14px; }
+  .feature b { display: block; margin-bottom: 4px; }
+  .tutos details { background: var(--panel); border-radius: 10px; padding: 12px 16px; margin-bottom: 8px; }
+  .tutos summary { cursor: pointer; font-weight: 600; }
+  .tutos ol { margin: 10px 0 0; }
+  .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-bottom: 16px; }
+  .video { margin-bottom: 16px; }
+  .video video { width: 100%; border-radius: 12px; background: #000; display: block; }
+  footer { color: var(--muted); font-size: 13px; text-align: center; padding: 0 16px 32px; }
 </style>
 </head>
 <body>
+<nav><a href="#packs-title">Modpacks</a><a href="#jouer">Comment jouer</a><a href="#packforge">PackForge</a>
+  <a href="#tutos">Tutoriels</a><a href="soutenir.html">💛 Soutenir</a><a href="https://atelier.ntech-mc.fr">Atelier ↗</a></nav>
 <header>
   <h1><span>N-TECH</span> MODPACKS</h1>
   <div class="tag">Des modpacks techniques, avec nos propres machines, outils et quêtes.</div>
@@ -50,20 +69,260 @@
   <div class="small">Windows peut afficher « éditeur inconnu » : clique sur <b>Informations complémentaires</b> puis <b>Exécuter quand même</b>.</div>
 </header>
 <main>
-  <h2>Les modpacks</h2>
+  <h2 id="packs-title">Les modpacks</h2>
   <div class="packs" id="packs"><div class="pack">Chargement…</div></div>
-  <h2>Comment jouer</h2>
+  <h2 id="jouer">Comment jouer</h2>
   <ol>
     <li><b>Télécharge</b> le N-Tech Launcher et ouvre-le : il s'installe tout seul et crée un raccourci sur le Bureau.</li>
     <li><b>Connecte-toi</b> avec ton compte Microsoft (Minecraft Java).</li>
     <li><b>Choisis</b> un modpack, clique sur Installer, puis sur Jouer.</li>
   </ol>
+
+  <section class="forge" id="packforge">
+    <h2>PackForge : fais ton propre modpack</h2>
+    <p>L'atelier avec lequel on fabrique les packs N-Tech, directement dans ton navigateur. Rien à installer pour créer :
+      le jeu se lance sur ton PC avec le N-Tech Launcher, en un clic.</p>
+    <div class="features">
+      <div class="feature"><b>🧩 Mods</b>Cherche et ajoute les mods de CurseForge, les dépendances suivent toutes seules.</div>
+      <div class="feature"><b>🛠 Recettes et objets</b>Modifie les crafts, crée tes objets, blocs et textures.</div>
+      <div class="feature"><b>📜 Quêtes</b>Un livre de quêtes FTB complet, avec récompenses et multiblocs.</div>
+      <div class="feature"><b>⚙ Machines</b>Tes propres machines multiblocs, avec énergie, fluides, stress Create…</div>
+      <div class="feature"><b>🌍 Monde et butins</b>Minerais, dimensions, coffres des structures.</div>
+      <div class="feature"><b>▶ Jouer</b>Teste ton pack sur ton PC en un clic, puis exporte-le pour CurseForge.</div>
+    </div>
+    <a class="dl" href="https://atelier.ntech-mc.fr">🔨 Ouvrir l'atelier PackForge</a>
+    <div class="small">Sur invitation pour l'instant : demande la tienne sur le Discord.</div>
+  </section>
+
+  <h2 id="tutos">Tutoriels</h2>
+  <div class="videos">
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-01-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-01.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-01.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 01 : crée ton premier objet (un lingot de rubis), sa texture et sa recette.</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-02-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-02-quetes.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-02.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 02 : tes premières quêtes (un chapitre, trois quêtes reliées, objectifs et récompenses).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-03-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-03-multibloc.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-03.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 03 : ta première machine multibloc (une presse à rubis : structure, ports, recette).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-04-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-04-menus.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-04.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 04 : l'identité de ton pack (titre, menus, écran de chargement).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-05-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-05-preparer-export.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-05.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 05 : prépare la sortie de ton pack (état du pack, infos, versions, vérifications, export).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-06-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-06-historique.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-06.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 06 : garde un point de retour (créer un repère dans l'Historique, revenir en arrière, récupérer une modification annulée).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-07-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-07-butins.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-07.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 07 : crée une récompense avec une part de hasard (table de butin, groupes de tirage, quantités et poids).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-08-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-08-minerais.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-08.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 08 : décide où trouver une ressource (minerais : hauteur, fréquence, taille des gisements, dimensions).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-09-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-09-dimensions.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-09.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 09 : organise les voyages de ton pack (gâteaux de dimension, portail du Nether fermé, retour à la Surface).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-10-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-10-progression.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-10.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 10 : repère ce qui bloque une quête (vérificateur de progression : objets impossibles à obtenir, établi manquant).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-11-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-11-fluides.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-11.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 11 : comprends ce qui bloque un circuit de fluides (audit des fluides : fluide sans source, recette bloquée).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-12-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-12-configurations.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-12.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 12 : règle ton pack avec les configurations (retrouver une option, modifier une valeur, revenir à la valeur par défaut).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-13-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-13-skyblock.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-13.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 13 : prépare les premiers pas sur ton île (éditeur Skyblock : choisir une île, inventaire de départ, réglages du monde).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-14-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-14-microverse.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-14.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 14 : configure tes salles de poche (Microverse : salles ouvertes avec des clés).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-15-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-15-unification.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-15.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 15 : choisis quelle variante conserver quand plusieurs mods proposent le même matériau.</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-16-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-16-marteaux.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-16.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 16 : crée une chaîne de ressources au marteau (pierre, gravier, sable, terre).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-17-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-17-graines.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-17.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 17 : transforme une culture en ressource (graine de fer, essences, première graine).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-18-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-18-mutations.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-18.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 18 : débloque une graine par mutation (deux plants de fer donnent une graine de redstone).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-19-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-19-cristaux.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-19.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 19 : ajoute une ressource sous forme de cristal (croissance, géodes).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-20-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-20-peche.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-20.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 20 : fais de la pêche une voie de ressources (poissons de matériaux, fréquence, océans).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-21-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-21-marche.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-21.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 21 : règle l'économie de pêche (marché, boutique, pièces).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-22-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-22-statues.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-22.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 22 : crée une statue qui produit une ressource (statue de poule et plumes).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-23-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-23-outils.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-23.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 23 : personnalise les matériaux de tes outils à pièces (fer, cuivre).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-24-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-24-abeilles.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-24.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 24 : crée une abeille de ressource pour Productive Bees.</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-25-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-25-reseaux.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-25.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 25 : prépare un modèle de données pour Hostile Neural Networks.</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-26-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-26-contrats.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-26.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 26 : règle les Contrats du Gardien (objectifs de fin de progression).</div>
+  </div>
+  <div class="video">
+    <video controls preload="none" crossorigin="anonymous" poster="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-27-affiche.jpg">
+      <source src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-27-recettes-machine.mp4" type="video/mp4">
+      <track kind="subtitles" src="https://atelier.ntech-mc.fr/tutos/packforge-tutoriel-27.vtt" srclang="fr" label="Français" default>
+    </video>
+    <div class="small">Tutoriel 27 : va plus loin avec une recette de machine (catalyseur, sortie bonus, conditions).</div>
+  </div>
+  </div>
+  <div class="tutos">
+    <details><summary>Créer ton premier pack</summary><ol>
+      <li><b>Connecte-toi</b> à l'atelier avec ton lien d'invitation (il ne sert qu'une fois).</li>
+      <li>Dans <b>⚙ Réglages</b>, ajoute ta clé API CurseForge (gratuite sur console.curseforge.com).</li>
+      <li>Clique sur <b>+ Nouveau pack</b>, choisis la version de Minecraft et NeoForge.</li>
+      <li>Cherche des mods et clique sur <b>Ajouter</b> : leurs dépendances arrivent avec eux.</li>
+    </ol></details>
+    <details><summary>Jouer à ton pack</summary><ol>
+      <li><b>Installe</b> le N-Tech Launcher et ouvre-le une fois (il se connecte à ton compte Microsoft).</li>
+      <li>Dans l'atelier, clique sur <b>▶ Jouer</b> et accepte « Ouvrir N-Tech Launcher ».</li>
+      <li>Le lanceur met ton pack à jour avec tes derniers changements et lance le jeu.</li>
+    </ol></details>
+    <details><summary>Recettes, objets et quêtes</summary><ol>
+      <li><b>Fais l'inventaire du jeu</b> une fois (onglet <b>Résumé et état</b>) : l'atelier connaît alors tous les objets et recettes.</li>
+      <li>Onglet <b>Recettes</b> : change un craft ou ajoute-en un. Onglet <b>Objets et blocs</b> : crée tes objets et textures.</li>
+      <li>Onglet <b>Quêtes</b> : construis ton livre de quêtes, puis teste-le avec ▶ Jouer.</li>
+    </ol></details>
+    <details><summary>Textures par IA</summary><ol>
+      <li>Ajoute ta clé OpenAI dans <b>⚙ Réglages</b> : les images sont facturées sur ton compte OpenAI (environ 1 centime).</li>
+      <li>Ouvre un objet, clique sur <b>Générer avec l'IA</b>, décris la texture et choisis ta préférée.</li>
+    </ol></details>
+    <details><summary>Publier ton pack</summary><ol>
+      <li>Onglet <b>Publier et exporter</b> : télécharge le .zip prêt pour CurseForge.</li>
+      <li>Envoie-le sur CurseForge depuis ton compte auteur.</li>
+    </ol></details>
+  </div>
 </main>
+<footer>N-Tech · <a href="https://discord.gg/6bSGk2SyXJ" style="color:inherit">Discord</a> ·
+  <a href="https://atelier.ntech-mc.fr" style="color:inherit">Atelier PackForge</a> ·
+  <a href="soutenir.html" style="color:inherit">💛 Soutenir PackForge</a></footer>
 <script>
   // Compteurs : GitHub compte les téléchargements de chaque fichier publié (releases du dépôt)
   const fmt = (n) => n.toLocaleString("fr-FR");
   // packs.json garde les téléchargements des fichiers remplacés (GitHub remet à zéro un fichier republié)
-  const index = fetch("packs.json", { cache: "no-store" }).then(r => r.json());
+  // sur ntech-mc.fr, la liste des packs reste celle du dépôt GitHub (le lanceur lit la même)
+  const DATA = location.hostname.endsWith("github.io") ? "packs.json" : "https://mogcid.github.io/ntech/packs.json";
+  const index = fetch(DATA, { cache: "no-store" }).then(r => r.json());
   // installations : notre compteur (le lanceur ajoute 1 à chaque installation ou mise à jour réussie) ;
   // téléchargements du lanceur : GitHub (ceux-là sont bien comptés)
   const COUNTER = "https://abacus.jasoncameron.dev/get/ntech-mc/";
