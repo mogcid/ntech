@@ -1618,19 +1618,18 @@
    "size": 763725,
    "url": "https://edge.forgecdn.net/files/7980/10/Zeta-1.1-40.jar",
    "page": "https://www.curseforge.com/minecraft/mc-mods/zeta/files/7980010"
-  }
- ],
- "manualMods": [
+  },
   {
    "name": "Timber Enchantment (Fabric/Forge/NeoForge/Quilt)",
    "file": "timber-enchantment-1.2.1-1.21.1.jar",
    "side": "server",
    "sha1": "9f3940e712a4e4174b3992575c061a8012a4adc6",
    "size": 60994,
-   "url": "",
+   "url": "https://cdn.modrinth.com/data/niwEgO5W/versions/yAkzrvG1/timber-enchantment-1.2.1.jar",
    "page": "https://www.curseforge.com/minecraft/mc-mods/timber-enchantment/files/9151141"
   }
  ],
+ "manualMods": [],
  "own": [
   {
    "file": "packforge-0.83.2.jar",
