@@ -4471,19 +4471,18 @@
    "size": 198183,
    "url": "https://edge.forgecdn.net/files/5812/546/YungsExtras-1.21.1-NeoForge-5.1.1.jar",
    "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-extras-neoforge/files/5812546"
-  }
- ],
- "manualMods": [
+  },
   {
    "name": "I'm Fast",
    "file": "imfast-NEOFORGE-1.21.1-1.0.3.jar",
    "side": "server",
    "sha1": "f8e92ef61de3751f619238eed5ae9952b5a049d0",
    "size": 4193,
-   "url": "",
+   "url": "https://cdn.modrinth.com/data/PaUMOeP0/versions/FWI4gJ6y/imfast-NEOFORGE-1.21.1-1.0.3.jar",
    "page": "https://www.curseforge.com/minecraft/mc-mods/im-fast/files/8747159"
   }
  ],
+ "manualMods": [],
  "own": [
   {
    "file": "packforge-0.67.6.jar",
