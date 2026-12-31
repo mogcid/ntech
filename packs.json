@@ -77,6 +77,18 @@
    "changelog_en": "Atelier 0.2.51: hevea starts from a Hevea Sapling (no Hevea Log needed)",
    "date": "2026-12-25T15:11:07+00:00",
    "server": "135.125.189.10:25570"
+  },
+  {
+   "slug": "n-tech-voyager",
+   "name": "N-Tech Voyager",
+   "version": "1.0.0",
+   "mc": "1.21.1",
+   "summary": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
+   "about": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
+   "manifest": "packs/n-tech-voyager.json",
+   "changelog": "Première version de N-Tech Voyager.\n- Tu te réveilles dans une épave, avec un petit robot et un monde par ressource.\n- Chaque joueur a son propre vaisseau. Une équipe FTB partage celui de son chef.\n- Livre de quêtes complet, arbre de talents, boss et vraie fin.",
+   "changelog_en": "First version of N-Tech Voyager.\n- You wake up in a wreck, with a small robot and one world per resource.\n- Every player has their own ship. An FTB party shares the ship of its leader.\n- Complete quest book, talent tree, bosses and a real ending.",
+   "date": "2026-12-31T13:30:34+00:00"
   }
  ],
  "launcher": {
@@ -93,7 +105,8 @@
    "n-tech-rockblock-3": 0,
    "n-tech-microverse": 0,
    "n-tech-modiverse": 0,
-   "n-tech-modiverse-2": 4
+   "n-tech-modiverse-2": 4,
+   "n-tech-voyager": 0
   }
  }
 }
