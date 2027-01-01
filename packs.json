@@ -81,14 +81,14 @@
   {
    "slug": "n-tech-voyager",
    "name": "N-Tech Voyager",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "mc": "1.21.1",
    "summary": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "about": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "manifest": "packs/n-tech-voyager.json",
-   "changelog": "- Quêtes : agrandir le vaisseau compte dans n'importe quel ordre (une Salle vide avant la Serre est validée tout de suite).\n- Débris : 8 tombent à chaque sortie au lieu de 4, et 2 par Survey Beacon au lieu de 1.\n- Caisses : 3 Glass Shards au lieu de 1.\n- Cryo Pods : 4 animaux au lieu de 2, dont toujours 2 animaux de ferme.",
-   "changelog_en": "- Quests: ship rooms now count in any order (an Empty room before the Greenhouse is validated right away).\n- Debris: 8 pieces fall on every trip instead of 4, and 2 per Survey Beacon instead of 1.\n- Crates: 3 Glass Shards instead of 1.\n- Cryo Pods: 4 animals instead of 2, always including 2 farm animals.",
-   "date": "2026-12-31T15:54:59+00:00"
+   "changelog": "- Ship Table : les objets restent dans la grille quand tu la quittes. Chaque joueur a sa propre grille.\n- Ship Table : le + de JEI place les objets dans la grille.\n- Livre de quêtes : cliquer sur une quête « À accomplir » ouvre la recette de son objet.\n- Auto Assembler : la liste des plans ne dépasse plus du cadre.",
+   "changelog_en": "- Ship Table: items stay in the grid when you leave it. Every player has their own grid.\n- Ship Table: the JEI + button places the items in the grid.\n- Quest book: clicking a \"To achieve\" quest opens the recipe of its item.\n- Auto Assembler: the list of plans no longer goes out of its frame.",
+   "date": "2027-01-01T10:52:58+00:00"
   }
  ],
  "launcher": {
