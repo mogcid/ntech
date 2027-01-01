@@ -81,14 +81,14 @@
   {
    "slug": "n-tech-voyager",
    "name": "N-Tech Voyager",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "mc": "1.21.1",
    "summary": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "about": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "manifest": "packs/n-tech-voyager.json",
-   "changelog": "- Ship Table : les objets restent dans la grille quand tu la quittes. Chaque joueur a sa propre grille.\n- Ship Table : le + de JEI place les objets dans la grille.\n- Livre de quêtes : cliquer sur une quête « À accomplir » ouvre la recette de son objet.\n- Auto Assembler : la liste des plans ne dépasse plus du cadre.",
-   "changelog_en": "- Ship Table: items stay in the grid when you leave it. Every player has their own grid.\n- Ship Table: the JEI + button places the items in the grid.\n- Quest book: clicking a \"To achieve\" quest opens the recipe of its item.\n- Auto Assembler: the list of plans no longer goes out of its frame.",
-   "date": "2027-01-01T10:52:58+00:00"
+   "changelog": "- Serveur : plus de plantage quand on tue un boss (Wither, Ender Dragon, Warden, Elder Guardian)\n- Un seul robot te suit dehors : les robots en double disparaissent\n- Prise réseau : elle ne retire plus les augments des fours ni les améliorations des machines\n- Chip Fab : 3 cases de cartes (Speed Card, Efficiency Card, Parallel Card)",
+   "changelog_en": "- Server: no more crash when a boss is killed (Wither, Ender Dragon, Warden, Elder Guardian)\n- Only one robot follows you outside: duplicate robots disappear\n- Network port: it no longer pulls augments out of furnaces or upgrades out of machines\n- Chip Fab: 3 card slots (Speed Card, Efficiency Card, Parallel Card)",
+   "date": "2027-01-01T23:22:02+00:00"
   }
  ],
  "launcher": {
