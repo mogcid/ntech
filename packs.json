@@ -81,14 +81,14 @@
   {
    "slug": "n-tech-voyager",
    "name": "N-Tech Voyager",
-   "version": "1.0.7",
+   "version": "1.0.8",
    "mc": "1.21.1",
    "summary": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "about": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "manifest": "packs/n-tech-voyager.json",
-   "changelog": "- La tête de Wither Skeleton tombe environ 1 fois sur 10, à la main comme dans un bocal de PackForge Farms, même sans Player Blade Module",
-   "changelog_en": "- Wither Skeleton Skulls drop about 1 time in 10, by hand and in a PackForge Farms jar, even without the Player Blade Module",
-   "date": "2027-01-02T13:20:39+00:00"
+   "changelog": "- Datacenter : en ouvrant la Network Tablet ou le Network Screen, le curseur est déjà dans la recherche\n- Datacenter : dans Réserves, on choisit l'objet puis la quantité, et un clic sur une réserve change son chiffre\n- Le Player Blade Module de PackForge Farms est de retour, avec un craft en Diamond Blades",
+   "changelog_en": "- Datacenter: when the Network Tablet or Network Screen opens, the cursor is already in the search bar\n- Datacenter: in Reserves, pick the item then the amount, and click a reserve to change its number\n- The Player Blade Module from PackForge Farms is back, crafted with Diamond Blades",
+   "date": "2027-01-02T14:04:13+00:00"
   }
  ],
  "launcher": {
