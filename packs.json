@@ -81,14 +81,14 @@
   {
    "slug": "n-tech-voyager",
    "name": "N-Tech Voyager",
-   "version": "1.0.3",
+   "version": "1.0.4",
    "mc": "1.21.1",
    "summary": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "about": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "manifest": "packs/n-tech-voyager.json",
-   "changelog": "- Serveur : plus de plantage quand on tue un boss (Wither, Ender Dragon, Warden, Elder Guardian)\n- Un seul robot te suit dehors : les robots en double disparaissent\n- Prise réseau : elle ne retire plus les augments des fours ni les améliorations des machines\n- Chip Fab : 3 cases de cartes (Speed Card, Efficiency Card, Parallel Card)",
-   "changelog_en": "- Server: no more crash when a boss is killed (Wither, Ender Dragon, Warden, Elder Guardian)\n- Only one robot follows you outside: duplicate robots disappear\n- Network port: it no longer pulls augments out of furnaces or upgrades out of machines\n- Chip Fab: 3 card slots (Speed Card, Efficiency Card, Parallel Card)",
-   "date": "2027-01-01T23:22:02+00:00"
+   "changelog": "- Hangar : une grande salle dans l'espace pour tes machines, de 32x32 à 64x64 blocs (Hangar Door, Hangar Extension)\n- Hangar Link : fait passer les objets, les fluides et l'énergie entre le vaisseau et le hangar\n- Décor du vaisseau : accroupi + clic gauche ramasse les sièges, les casiers et les bras robots\n- Monde de deepslate : les Sculk Shriekers appellent le Warden\n- Les Lurkers lâchent parfois un Echo Shard\n- Livre de quêtes : 4 quêtes sur le hangar",
+   "changelog_en": "- Hangar: a big hall in space for your machines, from 32x32 to 64x64 blocks (Hangar Door, Hangar Extension)\n- Hangar Link: moves items, fluids and energy between the ship and the hangar\n- Ship decoration: sneak and left-click to pick up seats, lockers and work arms\n- Deep World: Sculk Shriekers now call the Warden\n- Lurkers sometimes drop an Echo Shard\n- Quest book: 4 quests about the hangar",
+   "date": "2027-01-02T10:29:30+00:00"
   }
  ],
  "launcher": {
