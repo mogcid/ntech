@@ -81,14 +81,14 @@
   {
    "slug": "n-tech-voyager",
    "name": "N-Tech Voyager",
-   "version": "1.0.4",
+   "version": "1.0.5",
    "mc": "1.21.1",
    "summary": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "about": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "manifest": "packs/n-tech-voyager.json",
-   "changelog": "- Hangar : une grande salle dans l'espace pour tes machines, de 32x32 à 64x64 blocs (Hangar Door, Hangar Extension)\n- Hangar Link : fait passer les objets, les fluides et l'énergie entre le vaisseau et le hangar\n- Décor du vaisseau : accroupi + clic gauche ramasse les sièges, les casiers et les bras robots\n- Monde de deepslate : les Sculk Shriekers appellent le Warden\n- Les Lurkers lâchent parfois un Echo Shard\n- Livre de quêtes : 4 quêtes sur le hangar",
-   "changelog_en": "- Hangar: a big hall in space for your machines, from 32x32 to 64x64 blocks (Hangar Door, Hangar Extension)\n- Hangar Link: moves items, fluids and energy between the ship and the hangar\n- Ship decoration: sneak and left-click to pick up seats, lockers and work arms\n- Deep World: Sculk Shriekers now call the Warden\n- Lurkers sometimes drop an Echo Shard\n- Quest book: 4 quests about the hangar",
-   "date": "2027-01-02T10:29:30+00:00"
+   "changelog": "- Faux plancher : accroupi + clic gauche ramasse une dalle du sol, et un vide d'un bloc en dessous cache les câbles et les tuyaux\n- Il passe sous le cockpit, toutes les pièces et le hangar, même dans les vaisseaux déjà commencés\n- Les blocs du vaisseau que tu poses toi-même se ramassent partout",
+   "changelog_en": "- Raised floor: sneak and left-click to pick up a floor tile, a gap of one block below hides cables and pipes\n- It runs under the cockpit, every room and the hangar, even in ships already started\n- Ship blocks you placed yourself can be picked up anywhere",
+   "date": "2027-01-02T10:51:50+00:00"
   }
  ],
  "launcher": {
