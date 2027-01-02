@@ -1,7 +1,7 @@
 {
  "slug": "n-tech-voyager",
  "name": "N-Tech Voyager",
- "version": "1.0.6",
+ "version": "1.0.7",
  "mc": "1.21.1",
  "loader": "neoforge-21.1.269",
  "summary": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
@@ -1516,80 +1516,80 @@
  "own": [
   {
    "file": "packforge-0.83.8.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.6/packforge-0.83.8.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.7/packforge-0.83.8.jar",
    "sha1": "d95d8c4140930328c389b1a1e84df2cbc2c399c7",
    "size": 8063884
   },
   {
    "file": "pfmachines-0.27.5.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.6/pfmachines-0.27.5.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.7/pfmachines-0.27.5.jar",
    "sha1": "ea56cce033a339b159d327f260c0b78248ba1ca2",
    "size": 900760
   },
   {
    "file": "pftools-1.3.7.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.6/pftools-1.3.7.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.7/pftools-1.3.7.jar",
    "sha1": "9492a95e0ba2cb2cebe8fe4bb8b956acdeeb5827",
    "size": 964719
   },
   {
    "file": "pffarms-0.2.19.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.6/pffarms-0.2.19.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.7/pffarms-0.2.19.jar",
    "sha1": "ab6711e05081fb4fe47d0dcb105d7030f026e0cb",
    "size": 826710
   },
   {
    "file": "pfassembly-0.44.0.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.6/pfassembly-0.44.0.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.7/pfassembly-0.44.0.jar",
    "sha1": "6df29c75b8e707b9a432f7467b9f1b750436974d",
    "size": 4202425
   },
   {
    "file": "pfresources-0.7.2.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.6/pfresources-0.7.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.7/pfresources-0.7.2.jar",
    "sha1": "9d558aab0b9ce9c99a772fdff3984ae50ec1a8da",
    "size": 1680391
   },
   {
    "file": "pfbuilder-0.2.15.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.6/pfbuilder-0.2.15.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.7/pfbuilder-0.2.15.jar",
    "sha1": "2f10304ab6ec94d47a4eb2f20aa210914d5557be",
    "size": 14246070
   },
   {
    "file": "pfquests-0.9.5.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.6/pfquests-0.9.5.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.7/pfquests-0.9.5.jar",
    "sha1": "3238c73d881442448f733627a62250d6ff1bff68",
    "size": 587717
   },
   {
    "file": "pftalents-0.4.0.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.6/pftalents-0.4.0.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.7/pftalents-0.4.0.jar",
    "sha1": "ac07faa1d83a64a3a60f5223fef33ad8f5c654ef",
    "size": 1434116
   },
   {
    "file": "pfdatacenter-0.6.5.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.6/pfdatacenter-0.6.5.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.7/pfdatacenter-0.6.5.jar",
    "sha1": "5b63e1e2200ad11000fd18ed02b0b589d89baf35",
    "size": 2588528
   },
   {
-   "file": "pfvoyager-1.22.1.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.6/pfvoyager-1.22.1.jar",
-   "sha1": "49eba67e81a9aae97e65345213f05c8db925477f",
-   "size": 27227547
+   "file": "pfvoyager-1.22.2.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.7/pfvoyager-1.22.2.jar",
+   "sha1": "9315a3ac71bab41ff12c4023c41979b045679a7f",
+   "size": 27228390
   },
   {
    "file": "pfstorage-0.9.7.jar",
-   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.6/pfstorage-0.9.7.jar",
+   "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.7/pfstorage-0.9.7.jar",
    "sha1": "720be3bde5cf341e9fb826b43c4ebbfb4a88424a",
    "size": 764438
   }
  ],
  "overrides": {
-  "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.6/n-tech-voyager-1.0.6-overrides.zip",
-  "sha1": "e89c0649364d86258938fae188c9a1824895f193",
+  "url": "https://github.com/mogcid/ntech/releases/download/n-tech-voyager-1.0.7/n-tech-voyager-1.0.7-overrides.zip",
+  "sha1": "9491d1df4ca057c2d93470c85e855bcb9d411fa4",
   "size": 5605024
  },
  "license": {
