@@ -81,14 +81,14 @@
   {
    "slug": "n-tech-voyager",
    "name": "N-Tech Voyager",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "mc": "1.21.1",
    "summary": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "about": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "manifest": "packs/n-tech-voyager.json",
-   "changelog": "- Faux plancher : accroupi + clic gauche ramasse une dalle du sol, et un vide d'un bloc en dessous cache les câbles et les tuyaux\n- Il passe sous le cockpit, toutes les pièces et le hangar, même dans les vaisseaux déjà commencés\n- Les blocs du vaisseau que tu poses toi-même se ramassent partout",
-   "changelog_en": "- Raised floor: sneak and left-click to pick up a floor tile, a gap of one block below hides cables and pipes\n- It runs under the cockpit, every room and the hangar, even in ships already started\n- Ship blocks you placed yourself can be picked up anywhere",
-   "date": "2027-01-02T10:51:50+00:00"
+   "changelog": "- Datacenter : un pattern déjà écrit se remet dans l'onglet Encoder, son craft se recharge et se réécrit sans Blank Pattern\n- Datacenter : une machine peut toujours garder un objet dedans, en plus de ses patterns (Enriched Redstone dans le Metallurgic Infuser)\n- Datacenter : le + de JEI prépare aussi les patterns du Metallurgic Infuser\n- Datacenter : le Network Screen se pose à plat dans le sol, en regardant vers le bas\n- Coolant Maker, Oxygen Maker, Auto Assembler et Planter se posent aussi dans le hangar",
+   "changelog_en": "- Datacenter: a written pattern can go back in the Encode tab, its craft is loaded and rewritten without a Blank Pattern\n- Datacenter: a machine can always keep an item inside, on top of its patterns (Enriched Redstone in the Metallurgic Infuser)\n- Datacenter: the + of JEI also prepares Metallurgic Infuser patterns\n- Datacenter: the Network Screen can lie flat in the floor, look down when placing it\n- Coolant Maker, Oxygen Maker, Auto Assembler and Planter can also be placed in the hangar",
+   "date": "2027-01-02T13:12:28+00:00"
   }
  ],
  "launcher": {
