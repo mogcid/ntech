@@ -81,14 +81,14 @@
   {
    "slug": "n-tech-voyager",
    "name": "N-Tech Voyager",
-   "version": "1.0.6",
+   "version": "1.0.7",
    "mc": "1.21.1",
    "summary": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "about": "Une épave dans l'espace, un petit robot, et un monde par ressource.",
    "manifest": "packs/n-tech-voyager.json",
-   "changelog": "- Datacenter : un pattern déjà écrit se remet dans l'onglet Encoder, son craft se recharge et se réécrit sans Blank Pattern\n- Datacenter : une machine peut toujours garder un objet dedans, en plus de ses patterns (Enriched Redstone dans le Metallurgic Infuser)\n- Datacenter : le + de JEI prépare aussi les patterns du Metallurgic Infuser\n- Datacenter : le Network Screen se pose à plat dans le sol, en regardant vers le bas\n- Coolant Maker, Oxygen Maker, Auto Assembler et Planter se posent aussi dans le hangar",
-   "changelog_en": "- Datacenter: a written pattern can go back in the Encode tab, its craft is loaded and rewritten without a Blank Pattern\n- Datacenter: a machine can always keep an item inside, on top of its patterns (Enriched Redstone in the Metallurgic Infuser)\n- Datacenter: the + of JEI also prepares Metallurgic Infuser patterns\n- Datacenter: the Network Screen can lie flat in the floor, look down when placing it\n- Coolant Maker, Oxygen Maker, Auto Assembler and Planter can also be placed in the hangar",
-   "date": "2027-01-02T13:12:28+00:00"
+   "changelog": "- La tête de Wither Skeleton tombe environ 1 fois sur 10, à la main comme dans un bocal de PackForge Farms, même sans Player Blade Module",
+   "changelog_en": "- Wither Skeleton Skulls drop about 1 time in 10, by hand and in a PackForge Farms jar, even without the Player Blade Module",
+   "date": "2027-01-02T13:20:39+00:00"
   }
  ],
  "launcher": {
